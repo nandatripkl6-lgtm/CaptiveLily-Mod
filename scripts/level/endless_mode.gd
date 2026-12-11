@@ -870,7 +870,7 @@ func _spawn_red_valkyrie_boss() -> void :
         return
     var boss_unit := packed.instantiate()
     boss_unit.name = "RedValkyrieBoss"
-    boss_unit.global_position = _pick_spawn_pos()
+    boss_unit.global_position = _arena_center_pos()
 
     var facing_node := boss_unit.get_node_or_null("Facing") as CanvasItem
     if facing_node != null:
