@@ -1,0 +1,308 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Captive Lili"
+config/version="1.3.0"
+run/main_scene="uid://c6x2mv8gk265e"
+config/quit_on_go_back=false
+config/features=PackedStringArray("4.4", "Mobile")
+run/max_fps=120
+boot_splash/show_image=false
+config/icon="uid://d4g07mpfrtxvb"
+
+[autoload]
+
+PhantomCameraManager="*res://addons/phantom_camera/scripts/managers/phantom_camera_manager.gd"
+Game="*res://globals/game.tscn"
+SoundManager="*res://globals/sound_manager.tscn"
+Config="*res://scripts/save_and_load/config.gd"
+Dialogic="*res://addons/dialogic/Core/DialogicGameHandler.gd"
+MobileInput="*res://scripts/mobile/mobile_input.gd"
+
+[debug]
+
+gdscript/warnings/unused_parameter=0
+
+[dialogic]
+
+directories/dch_directory={
+"Evelyn": "res://dialogic_char/Evelyn.dch",
+"Girl": "res://dialogic_char/Girl.dch",
+"Keiko": "res://dialogic_char/Keiko.dch",
+"Lili1": "res://dialogic_char/Lili1.dch",
+"Liliane": "res://dialogic_char/Liliane.dch",
+"Noa": "res://dialogic_char/Noa.dch",
+"PreEvelyn": "res://dialogic_char/PreEvelyn.dch",
+"PreLiliane": "res://dialogic_char/PreLiliane.dch",
+"PreValette": "res://dialogic_char/PreValette.dch",
+"ShopMaster": "res://dialogic_char/ShopMaster.dch",
+"Sui": "res://dialogic_char/Sui.dch",
+"Valette": "res://dialogic_char/Valette.dch"
+}
+directories/dtl_directory={
+"chapter1": "res://timeline/chapter1.dtl",
+"chapter2": "res://timeline/chapter2.dtl",
+"chapter3": "res://timeline/chapter3.dtl",
+"chapter4": "res://timeline/chapter4.dtl",
+"gallary": "res://timeline/gallary.dtl",
+"hscene": "res://timeline/hscene.dtl",
+"notice": "res://timeline/notice.dtl"
+}
+extensions_folder="res://addons/dialogic_additions"
+text/letter_speed=0.01
+text/initial_text_reveal_skippable=true
+text/text_reveal_skip_delay=0.1
+text/advance_delay=0.1
+text/autoadvance_per_character_delay=0.1
+text/autoadvance_ignored_characters_enabled=true
+animations/join_default_length=0.5
+animations/join_default_wait=true
+animations/leave_default_length=0.5
+animations/leave_default_wait=true
+animations/cross_fade_default_length=0.5
+choices/autofocus_first=true
+choices/delay=0.2
+choices/reveal_delay=0
+choices/reveal_by_input=false
+save/autosave_delay=60.0
+save/encryption_on_exports_only=true
+text/autopauses={}
+audio/channel_defaults={
+"": {
+"audio_bus": "",
+"fade_length": 0.0,
+"loop": false,
+"volume": 0.0
+},
+"music": {
+"audio_bus": "",
+"fade_length": 0.0,
+"loop": true,
+"volume": 0.0
+}
+}
+audio/max_channels=4.0
+variables={}
+layout/style_list=["res://UI/dialogic_style.tres"]
+layout/default_style="res://UI/dialogic_style.tres"
+glossary/default_case_sensitive=true
+audio/type_sound_bus="SFX"
+translation/enabled=true
+translation/original_locale="ja"
+translation/file_mode=1
+translation/translation_folder="res://translation"
+translation/save_mode=0
+translation/add_separator=false
+translation/intern/save_mode=0
+translation/intern/file_mode=1
+translation/intern/translation_folder="res://translation"
+translation/id_counter=1862
+translation/locales=["en", "ja", "ko", "zh_CN", "zh_TW", "id"]
+
+[display]
+
+window/size/window_width_override=1920
+window/size/window_height_override=1080
+window/stretch/mode="canvas_items"
+mouse_cursor/custom_image="uid://d2geqpmw32ymv"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/dialogic/plugin.cfg", "res://addons/phantom_camera/plugin.cfg")
+
+[global_group]
+
+Player=""
+shop_master=""
+attachment_slot=""
+Maou=""
+campfire=""
+enemies=""
+7th=""
+3rd=""
+HideObject=""
+1st=""
+Parryable=""
+BossSummon=""
+mana=""
+RecollectionButton=""
+
+[gui]
+
+theme/custom_font="uid://bxqlwl0l8x1ti"
+theme/default_font_multichannel_signed_distance_field=true
+
+[input]
+
+dialogic_default_action={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":4194309,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"button_mask":0,"position":Vector2(0, 0),"global_position":Vector2(0, 0),"factor":1.0,"button_index":1,"canceled":false,"pressed":true,"double_click":false,"script":null)
+, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":32,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":88,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":0,"button_index":0,"pressure":0.0,"pressed":false,"script":null)
+]
+}
+move_left={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":65,"key_label":0,"unicode":97,"location":0,"echo":false,"script":null)
+]
+}
+move_right={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":68,"key_label":0,"unicode":100,"location":0,"echo":false,"script":null)
+]
+}
+move_up={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":87,"key_label":0,"unicode":119,"location":0,"echo":false,"script":null)
+]
+}
+move_down={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":83,"key_label":0,"unicode":115,"location":0,"echo":false,"script":null)
+]
+}
+shoot={
+"deadzone": 0.2,
+"events": [Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"button_mask":0,"position":Vector2(0, 0),"global_position":Vector2(0, 0),"factor":1.0,"button_index":1,"canceled":false,"pressed":false,"double_click":false,"script":null)
+]
+}
+roll={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":32,"key_label":0,"unicode":32,"location":0,"echo":false,"script":null)
+]
+}
+weapon_slot_1={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":49,"key_label":0,"unicode":49,"location":0,"echo":false,"script":null)
+]
+}
+weapon_slot_2={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":50,"key_label":0,"unicode":50,"location":0,"echo":false,"script":null)
+]
+}
+weapon_slot_3={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":51,"key_label":0,"unicode":51,"location":0,"echo":false,"script":null)
+]
+}
+weapon_slot_4={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":52,"key_label":0,"unicode":52,"location":0,"echo":false,"script":null)
+]
+}
+reload={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":82,"key_label":0,"unicode":114,"location":0,"echo":false,"script":null)
+]
+}
+interact={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":70,"key_label":0,"unicode":102,"location":0,"echo":false,"script":null)
+]
+}
+swith_weapon_previous={
+"deadzone": 0.2,
+"events": [Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"button_mask":0,"position":Vector2(0, 0),"global_position":Vector2(0, 0),"factor":1.0,"button_index":4,"canceled":false,"pressed":false,"double_click":false,"script":null)
+]
+}
+swith_weapon_next={
+"deadzone": 0.2,
+"events": [Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"button_mask":0,"position":Vector2(0, 0),"global_position":Vector2(0, 0),"factor":1.0,"button_index":5,"canceled":false,"pressed":false,"double_click":false,"script":null)
+]
+}
+melee_attack={
+"deadzone": 0.2,
+"events": [Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"button_mask":0,"position":Vector2(0, 0),"global_position":Vector2(0, 0),"factor":1.0,"button_index":2,"canceled":false,"pressed":false,"double_click":false,"script":null)
+]
+}
+escape={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":4194305,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+]
+}
+all_up={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":4194320,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"button_mask":0,"position":Vector2(0, 0),"global_position":Vector2(0, 0),"factor":1.0,"button_index":4,"canceled":false,"pressed":false,"double_click":false,"script":null)
+]
+}
+all_down={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":4194322,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"button_mask":0,"position":Vector2(0, 0),"global_position":Vector2(0, 0),"factor":1.0,"button_index":5,"canceled":false,"pressed":false,"double_click":false,"script":null)
+]
+}
+skill_q={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":81,"key_label":0,"unicode":113,"location":0,"echo":false,"script":null)
+]
+}
+skill_e={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":69,"key_label":0,"unicode":101,"location":0,"echo":false,"script":null)
+]
+}
+skill_t={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":84,"key_label":0,"unicode":116,"location":0,"echo":false,"script":null)
+]
+}
+skip={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":4194326,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+]
+}
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=false
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://translation/system_translation.en.translation", "res://translation/system_translation.ja.translation", "res://translation/system_translation.ko.translation", "res://translation/system_translation.zh_CN.translation", "res://translation/system_translation.zh_TW.translation", "res://translation/system_translation.id.translation", "res://translation/dialogic_chapter1_translation.en.translation", "res://translation/dialogic_chapter1_translation.ja.translation", "res://translation/dialogic_chapter1_translation.ko.translation", "res://translation/dialogic_chapter1_translation.zh_CN.translation", "res://translation/dialogic_chapter1_translation.zh_TW.translation", "res://translation/dialogic_chapter1_translation.id.translation", "res://translation/dialogic_chapter2_translation.en.translation", "res://translation/dialogic_chapter2_translation.ja.translation", "res://translation/dialogic_chapter2_translation.ko.translation", "res://translation/dialogic_chapter2_translation.zh_CN.translation", "res://translation/dialogic_chapter2_translation.zh_TW.translation", "res://translation/dialogic_chapter2_translation.id.translation", "res://translation/dialogic_chapter3_translation.en.translation", "res://translation/dialogic_chapter3_translation.ja.translation", "res://translation/dialogic_chapter3_translation.ko.translation", "res://translation/dialogic_chapter3_translation.zh_CN.translation", "res://translation/dialogic_chapter3_translation.zh_TW.translation", "res://translation/dialogic_chapter3_translation.id.translation", "res://translation/dialogic_chapter4_translation.en.translation", "res://translation/dialogic_chapter4_translation.ja.translation", "res://translation/dialogic_chapter4_translation.ko.translation", "res://translation/dialogic_chapter4_translation.zh_CN.translation", "res://translation/dialogic_chapter4_translation.zh_TW.translation", "res://translation/dialogic_chapter4_translation.id.translation", "res://translation/dialogic_character_translations.en.translation", "res://translation/dialogic_character_translations.ja.translation", "res://translation/dialogic_character_translations.ko.translation", "res://translation/dialogic_character_translations.zh_CN.translation", "res://translation/dialogic_character_translations.zh_TW.translation", "res://translation/dialogic_character_translations.id.translation", "res://translation/dialogic_gallary_translation.en.translation", "res://translation/dialogic_gallary_translation.ja.translation", "res://translation/dialogic_gallary_translation.ko.translation", "res://translation/dialogic_gallary_translation.zh_CN.translation", "res://translation/dialogic_gallary_translation.zh_TW.translation", "res://translation/dialogic_gallary_translation.id.translation", "res://translation/dialogic_hscene_translation.en.translation", "res://translation/dialogic_hscene_translation.ja.translation", "res://translation/dialogic_hscene_translation.ko.translation", "res://translation/dialogic_hscene_translation.zh_CN.translation", "res://translation/dialogic_hscene_translation.zh_TW.translation", "res://translation/dialogic_hscene_translation.id.translation", "res://translation/dialogic_notice_translation.en.translation", "res://translation/dialogic_notice_translation.ja.translation", "res://translation/dialogic_notice_translation.ko.translation", "res://translation/dialogic_notice_translation.zh_CN.translation", "res://translation/dialogic_notice_translation.zh_TW.translation", "res://translation/dialogic_notice_translation.id.translation")
+locale/include_text_server_data=true
+
+[layer_names]
+
+2d_physics/layer_1="player"
+2d_physics/layer_2="maou"
+2d_physics/layer_3="enemy"
+2d_physics/layer_4="valkyrie"
+2d_physics/layer_5="player_hurt"
+2d_physics/layer_6="enemy_hurt"
+2d_physics/layer_7="maou_hurt"
+2d_physics/layer_8="valkyrie_hurt"
+2d_physics/layer_9="wall"
+2d_physics/layer_10="object"
+2d_physics/layer_11="attack"
+2d_physics/layer_12="low_wall"
+2d_physics/layer_13="shell"
+2d_physics/layer_14="explosion"
+2d_physics/layer_15="fly_enemy"
+2d_physics/layer_16="player_hurt_2"
+2d_physics/layer_17="parryable"
+
+[physics]
+
+common/physics_interpolation=true
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+rendering_device/driver="opengl3"
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+rendering_device/driver.mobile="opengl3"

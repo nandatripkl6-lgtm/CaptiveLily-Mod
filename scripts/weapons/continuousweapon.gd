@@ -1,0 +1,2 @@
+extends WeaponBase
+class_name CountinuousWeapon

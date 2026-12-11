@@ -1,0 +1,101 @@
+[gd_scene load_steps=10 format=3 uid="uid://yr4b10x63hd6"]
+
+[ext_resource type="PackedScene" uid="uid://crww7r7yivibf" path="res://weapons_system/rangedweapon.tscn" id="1"]
+[ext_resource type="Script" uid="uid://cxd51jablvhwr" path="res://scripts/weapons/rocket_launcher.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://nnmmxvgt0h87" path="res://weapons_system/weapon_sprites/weapons.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://dcebkokv4sio4" path="res://weapons_system/rocket.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://cjq1mspco6j6o" path="res://weapons_system/ThrowBullet_Muzzle/[FULL MUZZLE FLASH] Bazooka - M20.png" id="5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dx0sc"]
+atlas = ExtResource("3")
+region = Rect2(7, 173, 79, 23)
+
+[sub_resource type="Animation" id="Animation_w1ox8"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Muzzle/MuzzleFlashEffect:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Muzzle/MuzzleFlashLight:energy")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_r6rh6"]
+resource_name = "fire"
+length = 0.12
+step = 0.02
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Muzzle/MuzzleFlashEffect:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.02, 0.06, 0.1, 0.12),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Muzzle/MuzzleFlashLight:energy")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.02, 0.04),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 5.0, 0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_7pdvh"]
+_data = {
+&"RESET": SubResource("Animation_w1ox8"),
+&"fire": SubResource("Animation_r6rh6")
+}
+
+[node name="RocketLauncher" instance=ExtResource("1")]
+script = ExtResource("2")
+is_heavy_weapon = true
+weapon_type = "RocketLauncher"
+weapon_icon = SubResource("AtlasTexture_dx0sc")
+projectile_scene = ExtResource("4")
+
+[node name="WeaponSprite" parent="." index="0"]
+position = Vector2(9, 3)
+texture = ExtResource("3")
+region_enabled = true
+region_rect = Rect2(142, 180, 73, 15)
+
+[node name="Muzzle" parent="." index="1"]
+position = Vector2(25, 0)
+
+[node name="MuzzleFlashEffect" parent="Muzzle" index="0"]
+position = Vector2(19, 3)
+texture = ExtResource("5")
+hframes = 4
+region_enabled = true
+region_rect = Rect2(-64, 0, 256, 32)
+
+[node name="FireAnimation" parent="." index="2"]
+libraries = {
+&"": SubResource("AnimationLibrary_7pdvh")
+}

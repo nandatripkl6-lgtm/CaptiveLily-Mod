@@ -1,0 +1,30 @@
+[gd_scene load_steps=6 format=3 uid="uid://bdqisdsyxl0vq"]
+
+[ext_resource type="Script" uid="uid://rkdns362kf05" path="res://scripts/interactable_objects/level9_startroom_item.gd" id="1"]
+[ext_resource type="Shader" uid="uid://nxjv12sgo3sp" path="res://shaders/sprite_outline.gdshader" id="2"]
+[ext_resource type="Texture2D" uid="uid://cs78rwftyed0w" path="res://resources/props/atlas-props-old prison.png" id="3"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_j6gyv"]
+resource_local_to_scene = true
+shader = ExtResource("2")
+shader_parameter/outline_width = 0.0
+shader_parameter/outline_color = Color(1, 1, 1, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pnq0c"]
+size = Vector2(137, 88)
+
+[node name="StartRoomItem" type="Area2D" node_paths=PackedStringArray("sprite")]
+y_sort_enabled = true
+script = ExtResource("1")
+sprite = NodePath("Sprite2D")
+metadata/_custom_type_script = "uid://btmqu34lfjigc"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+material = SubResource("ShaderMaterial_j6gyv")
+texture = ExtResource("3")
+region_enabled = true
+region_rect = Rect2(1697, 936, 30, 21)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+visible = false
+shape = SubResource("RectangleShape2D_pnq0c")

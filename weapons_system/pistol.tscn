@@ -1,0 +1,98 @@
+[gd_scene load_steps=11 format=3 uid="uid://cqwos7oks4lhj"]
+
+[ext_resource type="PackedScene" uid="uid://crww7r7yivibf" path="res://weapons_system/rangedweapon.tscn" id="1"]
+[ext_resource type="Script" uid="uid://io68r41lafs8" path="res://scripts/weapons/pistol.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://hso6e8nd3e4i" path="res://weapons_system/weapon_sprites/shell_small.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://pdywayxrm64k" path="res://weapons_system/weapon_sprites/Pistol.png" id="4"]
+[ext_resource type="PackedScene" uid="uid://betto5kvwitc4" path="res://weapons_system/bullet.tscn" id="5"]
+[ext_resource type="Texture2D" uid="uid://cgibsqsp18vop" path="res://weapons_system/weapon_sprites/Lili_weapon.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://cb5wbcflks610" path="res://weapons_system/ThrowBullet_Muzzle/[FULL MUZZLE FLASH] Glock - P80.png" id="7"]
+
+[sub_resource type="Animation" id="Animation_n6573"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Muzzle/MuzzleFlashEffect:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Muzzle/MuzzleFlashLight:energy")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_om6ie"]
+resource_name = "fire"
+length = 0.12
+step = 0.02
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Muzzle/MuzzleFlashEffect:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.02, 0.06, 0.1, 0.12),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Muzzle/MuzzleFlashLight:energy")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.02, 0.04),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 5.0, 0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2lxt0"]
+_data = {
+&"RESET": SubResource("Animation_n6573"),
+&"fire": SubResource("Animation_om6ie")
+}
+
+[node name="Pistol" instance=ExtResource("1")]
+script = ExtResource("2")
+shell_sprite = ExtResource("3")
+kick_max = 10.0
+weapon_type = "Pistol"
+weapon_icon = ExtResource("4")
+projectile_scene = ExtResource("5")
+
+[node name="WeaponSprite" parent="." index="0"]
+position = Vector2(21, 3)
+texture = ExtResource("6")
+
+[node name="Muzzle" parent="." index="1"]
+position = Vector2(29, 0)
+
+[node name="MuzzleFlashEffect" parent="Muzzle" index="0"]
+position = Vector2(-15, 14)
+texture = ExtResource("7")
+hframes = 4
+region_enabled = true
+region_rect = Rect2(-64, 0, 256, 49)
+
+[node name="FireAnimation" parent="." index="2"]
+libraries = {
+&"": SubResource("AnimationLibrary_2lxt0")
+}

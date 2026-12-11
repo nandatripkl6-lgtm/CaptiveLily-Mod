@@ -1,0 +1,571 @@
+[gd_scene load_steps=112 format=3 uid="uid://ci57nrpwsi31u"]
+
+[ext_resource type="Script" uid="uid://culocny1l2okh" path="res://scripts/globals/sound_manager.gd" id="1"]
+[ext_resource type="AudioStream" uid="uid://dkjspjrsxfd81" path="res://Voice/E198echo.ogg" id="2"]
+[ext_resource type="AudioStream" uid="uid://dy2d0iy5v82y2" path="res://Voice/E199echo.ogg" id="3"]
+[ext_resource type="AudioStream" uid="uid://dcichhwabn6gs" path="res://Voice/E200echo.ogg" id="4"]
+[ext_resource type="AudioStream" uid="uid://c3sy0io1rrdgr" path="res://sound/SFX/boss1_attack.ogg" id="5"]
+[ext_resource type="AudioStream" uid="uid://bqtp5m5gggcmh" path="res://sound/SFX/boss1_project.ogg" id="6"]
+[ext_resource type="AudioStream" uid="uid://bwow2axq3nenu" path="res://sound/SFX/char_slash.ogg" id="7"]
+[ext_resource type="AudioStream" uid="uid://ch0llerxakguc" path="res://sound/SFX/snd_pee.ogg" id="8"]
+[ext_resource type="AudioStream" uid="uid://dscyqiqnu1m0w" path="res://sound/SFX/boss1_skill1.ogg" id="9"]
+[ext_resource type="AudioStream" uid="uid://rhwnl00k16jt" path="res://sound/SFX/boss1_skill2.ogg" id="10"]
+[ext_resource type="AudioStream" uid="uid://c31bj7lx3si1w" path="res://sound/SFX/boss3_attack1.ogg" id="11"]
+[ext_resource type="AudioStream" uid="uid://cm5by2etgaq3l" path="res://sound/SFX/boss3_attack2.ogg" id="12"]
+[ext_resource type="AudioStream" uid="uid://sn0qa4yvrtrp" path="res://sound/SFX/boss3_attack3.ogg" id="13"]
+[ext_resource type="AudioStream" uid="uid://d164ibawkcf7k" path="res://sound/SFX/Boss5_explode.ogg" id="14"]
+[ext_resource type="AudioStream" uid="uid://cedd1srw46hrc" path="res://sound/SFX/Boss5_explode2.ogg" id="15"]
+[ext_resource type="AudioStream" uid="uid://yx4sd1magxms" path="res://sound/SFX/buy_ammo.ogg" id="16"]
+[ext_resource type="AudioStream" uid="uid://bhf0xcoy2ryvw" path="res://sound/SFX/hit_groud.ogg" id="17"]
+[ext_resource type="AudioStream" uid="uid://ds8twul6s7vyt" path="res://sound/hvoice/skill_laser.ogg" id="18"]
+[ext_resource type="AudioStream" uid="uid://c03esqr17wn8h" path="res://sound/SFX/skill_recharged.ogg" id="19"]
+[ext_resource type="AudioStream" uid="uid://m7wto8a3tglm" path="res://sound/SFX/cursor_move_a.ogg" id="20"]
+[ext_resource type="AudioStream" uid="uid://bn5ma4crlllpr" path="res://sound/SFX/cursor_move_b.ogg" id="21"]
+[ext_resource type="AudioStream" uid="uid://c7gn14eprmuwa" path="res://sound/SFX/lighting1.ogg" id="22"]
+[ext_resource type="AudioStream" uid="uid://5syl0a3uwydt" path="res://sound/SFX/7th_death.ogg" id="23"]
+[ext_resource type="AudioStream" uid="uid://2v2ccalnwa5" path="res://sound/SFX/take_of_cloth.ogg" id="24"]
+[ext_resource type="AudioStream" uid="uid://jndpq88tkf26" path="res://sound/SFX/eye.ogg" id="25"]
+[ext_resource type="AudioStream" uid="uid://c66ss01ij3iq3" path="res://sound/SFX/lock_on.ogg" id="26"]
+[ext_resource type="AudioStream" uid="uid://dn6sj28yoonkw" path="res://sound/SFX/magic_ball.ogg" id="27"]
+[ext_resource type="AudioStream" uid="uid://c4lkf1wqobsey" path="res://sound/SFX/sheild_block.ogg" id="28"]
+[ext_resource type="AudioStream" uid="uid://ce0luroyld4mo" path="res://sound/SFX/equip_weapon.ogg" id="29"]
+[ext_resource type="AudioStream" uid="uid://c7klgesrhj8g5" path="res://sound/SFX/equip_attach.ogg" id="30"]
+[ext_resource type="AudioStream" uid="uid://cywhvqgblahcv" path="res://sound/SFX/buy_weapon.ogg" id="31"]
+[ext_resource type="AudioStream" uid="uid://pecahelor1fn" path="res://sound/SFX/unequip_wepaon.ogg" id="32"]
+[ext_resource type="AudioStream" uid="uid://b031is26l7plk" path="res://sound/SFX/item_get.ogg" id="33"]
+[ext_resource type="AudioStream" uid="uid://s7xhr8ug0bmh" path="res://sound/SFX/chest_reveal.ogg" id="34"]
+[ext_resource type="AudioStream" uid="uid://rw6sgve6stt5" path="res://sound/SFX/open_chest.ogg" id="35"]
+[ext_resource type="AudioStream" uid="uid://w4tp0jv6m82r" path="res://sound/SFX/groudspine.ogg" id="36"]
+[ext_resource type="AudioStream" uid="uid://cbkyvlrjulvxq" path="res://sound/SFX/ding.ogg" id="37"]
+[ext_resource type="AudioStream" uid="uid://cqyu6nkh85esp" path="res://sound/SFX/slash_hit.ogg" id="38"]
+[ext_resource type="AudioStream" uid="uid://wm3jyodf0nqd" path="res://sound/SFX/parry1.ogg" id="39"]
+[ext_resource type="AudioStream" uid="uid://bu23td28fa27q" path="res://sound/SFX/parry2.ogg" id="40"]
+[ext_resource type="AudioStream" uid="uid://dg02bgl6gg48u" path="res://sound/SFX/parry3.ogg" id="41"]
+[ext_resource type="AudioStream" uid="uid://c6e5bfu37u3po" path="res://sound/SFX/3rd_skill1.ogg" id="42"]
+[ext_resource type="AudioStream" uid="uid://de11sgvhbypmy" path="res://sound/SFX/3rd_skill2.ogg" id="43"]
+[ext_resource type="AudioStream" uid="uid://blghc2wspas1i" path="res://sound/SFX/3rd_skill3_hit.ogg" id="44"]
+[ext_resource type="AudioStream" uid="uid://c185nr8j5wh3" path="res://sound/SFX/3rd_skill3.ogg" id="45"]
+[ext_resource type="AudioStream" uid="uid://daa7hmvnvayak" path="res://sound/SFX/3rd_skill3_charge.ogg" id="46"]
+[ext_resource type="AudioStream" uid="uid://nvpkncd2lknw" path="res://sound/SFX/time_stop.ogg" id="47"]
+[ext_resource type="AudioStream" uid="uid://dbraryf0uyt7v" path="res://sound/SFX/time_restart.ogg" id="48"]
+[ext_resource type="AudioStream" uid="uid://d1xxfjhxq4leq" path="res://sound/SFX/sword_slash.ogg" id="49"]
+[ext_resource type="AudioStream" uid="uid://df7g3lyt57gc4" path="res://sound/SFX/sword_normal.ogg" id="50"]
+[ext_resource type="AudioStream" uid="uid://ceowq38n3sojd" path="res://sound/SFX/SlashLevel0.ogg" id="51"]
+[ext_resource type="AudioStream" uid="uid://b3a0wlencwn1w" path="res://sound/SFX/SlashLevel1.ogg" id="52"]
+[ext_resource type="AudioStream" uid="uid://bli606ge0xuce" path="res://sound/SFX/revolver-reload-finish.ogg" id="53"]
+[ext_resource type="AudioStream" uid="uid://bpxcsd48o4oi7" path="res://sound/SFX/ManaAbsorb.ogg" id="54"]
+[ext_resource type="AudioStream" uid="uid://xqjfwxe8h0a5" path="res://sound/SFX/revolver-reload.ogg" id="55"]
+[ext_resource type="AudioStream" uid="uid://bywdgpwciglb8" path="res://sound/SFX/damaged.ogg" id="56"]
+[ext_resource type="AudioStream" uid="uid://ny6wbvfch81d" path="res://sound/SFX/down_to_floor.ogg" id="57"]
+[ext_resource type="AudioStream" uid="uid://bhws4ja27ekcy" path="res://sound/SFX/glock_fire.ogg" id="58"]
+[ext_resource type="AudioStream" uid="uid://fcjc0myf3ni5" path="res://sound/SFX/chain.ogg" id="59"]
+[ext_resource type="AudioStream" uid="uid://cbrnogh5vo06y" path="res://sound/SFX/heal.ogg" id="60"]
+[ext_resource type="AudioStream" uid="uid://bi75bm0oony07" path="res://sound/SFX/revive.ogg" id="61"]
+[ext_resource type="AudioStream" uid="uid://dsvhqcnmle2fj" path="res://sound/SFX/gear.ogg" id="62"]
+[ext_resource type="AudioStream" uid="uid://duni0bageodf0" path="res://sound/SFX/teleport.ogg" id="63"]
+[ext_resource type="AudioStream" uid="uid://ki4icm6b71q6" path="res://sound/SFX/door_open.ogg" id="64"]
+[ext_resource type="AudioStream" uid="uid://d2i8xiitkikmo" path="res://sound/SFX/footstep.ogg" id="65"]
+[ext_resource type="AudioStream" uid="uid://wjll563r0adg" path="res://sound/SFX/footstep2.ogg" id="66"]
+[ext_resource type="AudioStream" uid="uid://cmojspb8ig7as" path="res://sound/SFX/footstep3.ogg" id="67"]
+[ext_resource type="AudioStream" uid="uid://cldkfordtx44" path="res://sound/SFX/save_success.ogg" id="68"]
+[ext_resource type="AudioStream" uid="uid://c5x1sfkftjpxh" path="res://sound/SFX/gate_open.ogg" id="69"]
+[ext_resource type="AudioStream" uid="uid://boc611utkqago" path="res://sound/SFX/roll.ogg" id="70"]
+[ext_resource type="AudioStream" uid="uid://didcn7k6dd66d" path="res://sound/SFX/open_bag.ogg" id="71"]
+[ext_resource type="AudioStream" uid="uid://dxuobn500ufry" path="res://sound/SFX/popup.ogg" id="72"]
+[ext_resource type="AudioStream" uid="uid://bac2k3i1lov7c" path="res://sound/SFX/logo1.ogg" id="73"]
+[ext_resource type="AudioStream" uid="uid://yde6le6030iq" path="res://sound/SFX/logo2.ogg" id="74"]
+[ext_resource type="AudioStream" uid="uid://crmkuyyh5tjbf" path="res://sound/SFX/pistol_fire.ogg" id="75"]
+[ext_resource type="AudioStream" uid="uid://0liicdhwubja" path="res://sound/SFX/rifle_fire.ogg" id="76"]
+[ext_resource type="AudioStream" uid="uid://j3bfkjm80o15" path="res://sound/SFX/shotgun_fire_noreload.ogg" id="77"]
+[ext_resource type="AudioStream" uid="uid://de3vy20y1qped" path="res://sound/SFX/stone_punch.ogg" id="78"]
+[ext_resource type="AudioStream" uid="uid://jiy6775p0utb" path="res://sound/SFX/power_of_maou.ogg" id="79"]
+[ext_resource type="AudioStream" uid="uid://bpcvnybku0pps" path="res://sound/SFX/matter_creation.ogg" id="80"]
+[ext_resource type="AudioStream" uid="uid://dcbx72gd6gxmx" path="res://sound/SFX/switch_weapon.ogg" id="81"]
+[ext_resource type="AudioStream" uid="uid://cmamlieernmhs" path="res://sound/SFX/reload.ogg" id="82"]
+[ext_resource type="AudioStream" uid="uid://bnbf5g5tmgv2l" path="res://sound/SFX/snd_menu_click.ogg" id="83"]
+[ext_resource type="AudioStream" uid="uid://f7rqpk1ekamg" path="res://sound/SFX/snd_menu_choose.ogg" id="84"]
+[ext_resource type="AudioStream" uid="uid://co1veoluimgml" path="res://sound/SFX/SMG.ogg" id="85"]
+[ext_resource type="AudioStream" uid="uid://3xcnnths14sc" path="res://sound/SFX/sniper.ogg" id="86"]
+[ext_resource type="AudioStream" uid="uid://bi5dcqxly4lgt" path="res://sound/SFX/empty_magazine.ogg" id="87"]
+[ext_resource type="AudioStream" uid="uid://deb87dgbyhsj1" path="res://sound/SFX/7th_appear.ogg" id="88"]
+[ext_resource type="AudioStream" uid="uid://dpxkr34bvt4i3" path="res://sound/SFX/7th_skill1.ogg" id="89"]
+[ext_resource type="AudioStream" uid="uid://bq45aiyijts1p" path="res://sound/SFX/explosion.ogg" id="90"]
+[ext_resource type="AudioStream" uid="uid://d0bpr1a6m10dp" path="res://sound/SFX/grenade-launcher.ogg" id="91"]
+[ext_resource type="AudioStream" uid="uid://cgtlac3jpepaq" path="res://sound/SFX/rpg.ogg" id="92"]
+[ext_resource type="AudioStream" uid="uid://bk0htii7f0vgh" path="res://sound/SFX/skill_alarm.ogg" id="93"]
+[ext_resource type="AudioStream" uid="uid://dbi51nebtxal7" path="res://sound/SFX/rpg_explosion.ogg" id="94"]
+[ext_resource type="AudioStream" uid="uid://nditl1l38hfl" path="res://sound/SFX/death.ogg" id="95"]
+[ext_resource type="AudioStream" uid="uid://bk6sh3mvgpbo2" path="res://sound/SFX/chain_movement.ogg" id="96"]
+[ext_resource type="AudioStream" uid="uid://c6vbmtxu57myp" path="res://sound/SFX/chain_movement_2.ogg" id="97"]
+[ext_resource type="AudioStream" uid="uid://8xd1yjv5islf" path="res://sound/SFX/7th_skill3.ogg" id="98"]
+[ext_resource type="AudioStream" uid="uid://fckbkccb6cyx" path="res://sound/SFX/7th_skill2.ogg" id="99"]
+[ext_resource type="AudioStream" uid="uid://bixw1ydhxguvl" path="res://sound/SFX/7th_ultra.ogg" id="100"]
+[ext_resource type="AudioStream" uid="uid://0qel5tdrx6yo" path="res://sound/SFX/heart_beat.ogg" id="101"]
+[ext_resource type="AudioStream" uid="uid://cmp1erms78efg" path="res://sound/SFX/pendant_shining.ogg" id="102"]
+[ext_resource type="AudioStream" uid="uid://bc5o1nd1foeri" path="res://sound/SFX/rpg_fly.ogg" id="103"]
+[ext_resource type="AudioStream" uid="uid://bidupc2yhqxx6" path="res://sound/SFX/snd_page.ogg" id="104"]
+[ext_resource type="AudioStream" uid="uid://5dyvtdj2j6r" path="res://sound/SFX/medkit.ogg" id="105"]
+[ext_resource type="AudioStream" uid="uid://ddhovvoy8g3km" path="res://sound/SFX/open_shop.ogg" id="106"]
+[ext_resource type="AudioStream" uid="uid://bkppsj4ow3gdf" path="res://sound/SFX/close_box.ogg" id="107"]
+[ext_resource type="AudioStream" uid="uid://bux21iuyoaqwm" path="res://sound/SFX/open_box.ogg" id="108"]
+[ext_resource type="AudioStream" uid="uid://dhegkaetn43fg" path="res://sound/SFX/enemy_generate.ogg" id="109"]
+[ext_resource type="AudioStream" uid="uid://cuedcc6flpook" path="res://sound/SFX/poison_potion.ogg" id="110"]
+[ext_resource type="AudioStream" uid="uid://ck6tg73njprij" path="res://sound/SFX/start_cutin.ogg" id="111"]
+
+[node name="SoundManager" type="Node"]
+process_mode = 3
+script = ExtResource("1")
+
+[node name="SFX" type="Node" parent="."]
+
+[node name="E198Echo" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("2")
+bus = &"Voice"
+
+[node name="E199Echo" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("3")
+bus = &"Voice"
+
+[node name="E200Echo" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("4")
+bus = &"Voice"
+
+[node name="Boss1Attack" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("5")
+bus = &"SFX"
+
+[node name="Boss1Project" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("6")
+bus = &"SFX"
+
+[node name="CharSlash" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("7")
+bus = &"SFX"
+
+[node name="SndPee" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("8")
+bus = &"SFX"
+
+[node name="Boss1Skill1" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("9")
+bus = &"SFX"
+
+[node name="Boss1Skill2" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("10")
+bus = &"SFX"
+
+[node name="Boss3Attack1" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("11")
+bus = &"SFX"
+
+[node name="Boss3Attack2" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("12")
+bus = &"SFX"
+
+[node name="Boss3Attack3" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("13")
+bus = &"SFX"
+
+[node name="Boss5Explode" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("14")
+bus = &"SFX"
+
+[node name="Boss5Explode2" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("15")
+bus = &"SFX"
+
+[node name="BuyAmmo" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("16")
+bus = &"SFX"
+
+[node name="HitGroud" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("17")
+bus = &"SFX"
+
+[node name="SkillLaser" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("18")
+bus = &"SFX"
+
+[node name="SkillRecharged" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("19")
+bus = &"SFX"
+
+[node name="CursorMoveA" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("20")
+bus = &"SFX"
+
+[node name="CursorMoveB" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("21")
+bus = &"SFX"
+
+[node name="Lighting1" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("22")
+bus = &"SFX"
+
+[node name="7ThDeath" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("23")
+bus = &"SFX"
+
+[node name="TakeOfCloth" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("24")
+bus = &"SFX"
+
+[node name="Eye" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("25")
+bus = &"SFX"
+
+[node name="LockOn" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("26")
+bus = &"SFX"
+
+[node name="MagicBall" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("27")
+bus = &"SFX"
+
+[node name="SheildBlock" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("28")
+bus = &"SFX"
+
+[node name="EquipWeapon" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("29")
+bus = &"SFX"
+
+[node name="EquipAttach" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("30")
+bus = &"SFX"
+
+[node name="BuyWeapon" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("31")
+bus = &"SFX"
+
+[node name="UnequipWeapon" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("32")
+volume_db = -5.0
+bus = &"SFX"
+
+[node name="ItemGet" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("33")
+volume_db = -5.0
+bus = &"SFX"
+
+[node name="ChestReveal" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("34")
+bus = &"SFX"
+
+[node name="OpenChest" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("35")
+bus = &"SFX"
+
+[node name="Groudspine" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("36")
+bus = &"SFX"
+
+[node name="Ding" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("37")
+bus = &"SFX"
+
+[node name="SlashHit" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("38")
+bus = &"SFX"
+
+[node name="Parry1" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("39")
+bus = &"SFX"
+
+[node name="Parry2" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("40")
+bus = &"SFX"
+
+[node name="Parry3" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("41")
+bus = &"SFX"
+
+[node name="3RdSkill1" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("42")
+bus = &"SFX"
+
+[node name="3RdSkill2" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("43")
+bus = &"SFX"
+
+[node name="3RdSkill3Hit" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("44")
+bus = &"SFX"
+
+[node name="3RdSkill3" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("45")
+bus = &"SFX"
+
+[node name="3RdSkill3Charge" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("46")
+bus = &"SFX"
+
+[node name="TimeStop" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("47")
+bus = &"SFX"
+
+[node name="TimeRestart" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("48")
+bus = &"SFX"
+
+[node name="SwordSlash" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("49")
+volume_db = -5.0
+bus = &"SFX"
+
+[node name="SwordNormal" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("50")
+bus = &"SFX"
+
+[node name="SlashLevel0" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("51")
+bus = &"SFX"
+
+[node name="SlashLevel1" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("52")
+bus = &"SFX"
+
+[node name="Revolver-reload-finish" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("53")
+bus = &"SFX"
+
+[node name="ManaAbsorb" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("54")
+bus = &"SFX"
+
+[node name="Revolver-reload" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("55")
+bus = &"SFX"
+
+[node name="Damaged" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("56")
+bus = &"SFX"
+
+[node name="DownToFloor" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("57")
+bus = &"SFX"
+
+[node name="GlockFire" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("58")
+bus = &"SFX"
+
+[node name="Chain" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("59")
+bus = &"SFX"
+
+[node name="Heal" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("60")
+bus = &"SFX"
+
+[node name="Revive" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("61")
+bus = &"SFX"
+
+[node name="Gear" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("62")
+bus = &"SFX"
+
+[node name="Teleport" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("63")
+bus = &"SFX"
+
+[node name="DoorOpen" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("64")
+bus = &"SFX"
+
+[node name="footstep" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("65")
+bus = &"SFX"
+
+[node name="Footstep2" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("66")
+volume_db = -10.0
+bus = &"SFX"
+
+[node name="Footstep3" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("67")
+volume_db = -10.0
+bus = &"SFX"
+
+[node name="SaveSuccess" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("68")
+volume_db = -5.0
+bus = &"SFX"
+
+[node name="GateOpen" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("69")
+bus = &"SFX"
+
+[node name="Roll" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("70")
+volume_db = -5.0
+bus = &"SFX"
+
+[node name="open_bag" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("71")
+bus = &"SFX"
+
+[node name="popup" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("72")
+volume_db = -5.0
+bus = &"SFX"
+
+[node name="logo1" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("73")
+bus = &"SFX"
+
+[node name="logo2" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("74")
+volume_db = 5.0
+bus = &"SFX"
+
+[node name="pistol_fire" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("75")
+bus = &"SFX"
+
+[node name="rifle_fire" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("76")
+bus = &"SFX"
+
+[node name="shotgun_fire" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("77")
+bus = &"SFX"
+
+[node name="StonePunch" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("78")
+bus = &"SFX"
+
+[node name="PowerOfMaou" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("79")
+bus = &"SFX"
+
+[node name="MatterCreation" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("80")
+bus = &"SFX"
+
+[node name="switch_weapon" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("81")
+bus = &"SFX"
+
+[node name="reload" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("82")
+bus = &"SFX"
+
+[node name="UIPress" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("83")
+bus = &"SFX"
+
+[node name="UIFocus" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("84")
+bus = &"SFX"
+
+[node name="SMG_fire" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("85")
+bus = &"SFX"
+
+[node name="sniper_fire" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("86")
+bus = &"SFX"
+
+[node name="empty_magazine" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("87")
+bus = &"SFX"
+
+[node name="7ThAppear" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("88")
+bus = &"SFX"
+
+[node name="7ThSkill1" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("89")
+bus = &"SFX"
+
+[node name="explosion" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("90")
+bus = &"SFX"
+
+[node name="grenadelauncher_fire" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("91")
+bus = &"SFX"
+
+[node name="rpg" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("92")
+bus = &"SFX"
+
+[node name="SkillAlarm" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("93")
+bus = &"SFX"
+
+[node name="rpg_explosion" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("94")
+bus = &"SFX"
+
+[node name="Death" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("95")
+bus = &"SFX"
+
+[node name="ChainMovement" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("96")
+bus = &"SFX"
+
+[node name="ChainMovement2" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("97")
+bus = &"SFX"
+
+[node name="7ThSkill3" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("98")
+bus = &"SFX"
+
+[node name="7ThSkill2" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("99")
+volume_db = 3.0
+bus = &"SFX"
+
+[node name="7ThUltra" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("100")
+
+[node name="HeartBeat" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("101")
+bus = &"SFX"
+
+[node name="PendantShining" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("102")
+bus = &"SFX"
+
+[node name="rpg_fly" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("103")
+bus = &"SFX"
+
+[node name="page" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("104")
+bus = &"SFX"
+
+[node name="Medkit" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("105")
+bus = &"SFX"
+
+[node name="OpenShop" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("106")
+bus = &"SFX"
+
+[node name="CloseBox" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("107")
+bus = &"SFX"
+
+[node name="OpenBox" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("108")
+bus = &"SFX"
+
+[node name="EnemyGenerate" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("109")
+bus = &"SFX"
+
+[node name="PoisonPotion" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("110")
+bus = &"SFX"
+
+[node name="StartCutin" type="AudioStreamPlayer" parent="SFX"]
+stream = ExtResource("111")
+bus = &"SFX"
+
+[node name="BGMPlayer" type="AudioStreamPlayer" parent="."]
+bus = &"BGM"

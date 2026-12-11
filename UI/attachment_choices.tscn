@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3 uid="uid://bea38aujdh51m"]
+
+[ext_resource type="Texture2D" uid="uid://cfbg5sjmyxrys" path="res://resources/UI/Inventory/Panel/panel-015.png" id="1"]
+[ext_resource type="Script" uid="uid://id6havjmlyui" path="res://scripts/UI/attachment_choices.gd" id="2"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_x0fce"]
+texture = ExtResource("1")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+modulate_color = Color(0, 0, 0, 0.752941)
+
+[node name="AttachmentChoices" type="PanelContainer"]
+theme_override_styles/panel = SubResource("StyleBoxTexture_x0fce")
+script = ExtResource("2")
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 2
+mouse_filter = 2
+
+[connection signal="mouse_entered" from="Button" to="." method="_on_button_mouse_entered"]
+[connection signal="mouse_exited" from="Button" to="." method="_on_button_mouse_exited"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

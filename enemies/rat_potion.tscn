@@ -1,0 +1,76 @@
+[gd_scene load_steps=11 format=3 uid="uid://c3arnbnehcqx2"]
+
+[ext_resource type="Script" uid="uid://bvn0exl2lac8s" path="res://scripts/enemies/boss_5_projectile.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://d0f6vru0qtgvo" path="res://resources/enemies/Mutant Rat/mutant rat - bubble-projectile.png" id="2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mfv04"]
+radius = 6.03692
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_76omm"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 37, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ilp43"]
+atlas = ExtResource("2")
+region = Rect2(37, 0, 37, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gnlav"]
+atlas = ExtResource("2")
+region = Rect2(74, 0, 37, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2naft"]
+atlas = ExtResource("2")
+region = Rect2(111, 0, 37, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ddkqg"]
+atlas = ExtResource("2")
+region = Rect2(148, 0, 37, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lcwdo"]
+atlas = ExtResource("2")
+region = Rect2(185, 0, 37, 37)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_d8n5s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_76omm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ilp43")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gnlav")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2naft")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ddkqg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lcwdo")
+}],
+"loop": true,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="RatPotion" type="Area2D"]
+scale = Vector2(1.5, 1.5)
+collision_layer = 32
+collision_mask = 0
+script = ExtResource("1")
+metadata/_custom_type_script = "uid://cltch0brvas1j"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_mfv04")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_d8n5s")
+autoplay = "default"
+frame = 5
+frame_progress = 0.676936
+
+[connection signal="hurt" from="." to="." method="_on_hurt"]
+[connection signal="tree_exited" from="." to="." method="_on_tree_exited"]

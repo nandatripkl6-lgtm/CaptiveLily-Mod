@@ -1,0 +1,91 @@
+[gd_scene load_steps=13 format=3 uid="uid://d3ky3jkyvhtor"]
+
+[ext_resource type="Script" uid="uid://bqpdhiuogqssf" path="res://scripts/classes/enemy.gd" id="1"]
+[ext_resource type="Script" uid="uid://xhtso5wvlmq7" path="res://scripts/classes/hitbox.gd" id="2"]
+[ext_resource type="Script" uid="uid://cltch0brvas1j" path="res://scripts/classes/hurtbox.gd" id="3"]
+[ext_resource type="Script" uid="uid://hkggh42s4pxe" path="res://scripts/states/simple_enemy_limbo_hsm.gd" id="4"]
+[ext_resource type="Script" uid="uid://dcd67a5kmh5hp" path="res://scripts/states/simple_enemy_chase_state.gd" id="5"]
+[ext_resource type="Script" uid="uid://dd553g2273u7k" path="res://scripts/states/simple_enemy_idle_state.gd" id="6"]
+[ext_resource type="Script" uid="uid://yf2descdrima" path="res://scripts/states/simple_enemy_move_state.gd" id="7"]
+[ext_resource type="Script" uid="uid://dcid0w50av0rg" path="res://scripts/states/simple_enemy_attack_state.gd" id="8"]
+[ext_resource type="Script" uid="uid://bklu6ebtsf234" path="res://scripts/states/simple_enemy_hurt_state.gd" id="9"]
+[ext_resource type="Script" uid="uid://bkpqp60ahwluw" path="res://scripts/states/simple_enemy_dead_state.gd" id="10"]
+[ext_resource type="Script" uid="uid://pq1hnvlyggu7" path="res://scripts/classes/Stats.gd" id="11"]
+[ext_resource type="PackedScene" uid="uid://bwtw6wrfntc5w" path="res://UI/health_bar.tscn" id="12"]
+
+[node name="Enemy" type="CharacterBody2D" node_paths=PackedStringArray("animation_player")]
+scale = Vector2(1.5, 1.5)
+collision_layer = 4
+collision_mask = 2830
+motion_mode = 1
+script = ExtResource("1")
+animation_player = NodePath("AnimationPlayer")
+separation_radius = 150.0
+lateral_bias = 0.3
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="Hitbox" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 16
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://xhtso5wvlmq7"
+
+[node name="Hurtbox" type="Area2D" parent="."]
+process_mode = 3
+collision_layer = 32
+collision_mask = 0
+script = ExtResource("3")
+metadata/_custom_type_script = "uid://cltch0brvas1j"
+
+[node name="BodyCollision" type="CollisionShape2D" parent="."]
+
+[node name="FloatPosition" type="Marker2D" parent="."]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+
+[node name="LimboHSM" type="LimboHSM" parent="."]
+script = ExtResource("4")
+
+[node name="ChaseState" type="LimboState" parent="LimboHSM"]
+script = ExtResource("5")
+
+[node name="IdleState" type="LimboState" parent="LimboHSM"]
+script = ExtResource("6")
+
+[node name="MoveState" type="LimboState" parent="LimboHSM"]
+script = ExtResource("7")
+
+[node name="AttackState" type="LimboState" parent="LimboHSM"]
+script = ExtResource("8")
+
+[node name="HurtState" type="LimboState" parent="LimboHSM"]
+script = ExtResource("9")
+
+[node name="DeadState" type="LimboState" parent="LimboHSM"]
+script = ExtResource("10")
+
+[node name="Stats" type="Node" parent="." node_paths=PackedStringArray("hurt_box")]
+process_mode = 3
+script = ExtResource("11")
+hurt_box = NodePath("../Hurtbox")
+metadata/_custom_type_script = "uid://pq1hnvlyggu7"
+
+[node name="HealthBar" parent="." node_paths=PackedStringArray("stats") instance=ExtResource("12")]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -15.0
+offset_top = 11.0
+offset_right = 17.0
+offset_bottom = 19.0
+grow_horizontal = 2
+grow_vertical = 2
+stats = NodePath("../Stats")
+
+[connection signal="hit" from="Hitbox" to="." method="_on_hitbox_hit"]
+[connection signal="hurt" from="Hurtbox" to="." method="_on_hurtbox_hurt"]
+[connection signal="died" from="Stats" to="." method="_on_stats_died"]

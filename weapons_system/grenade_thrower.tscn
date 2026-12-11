@@ -1,0 +1,21 @@
+[gd_scene load_steps=6 format=3 uid="uid://dnm0elwlbbqyw"]
+
+[ext_resource type="PackedScene" uid="uid://cohkn2j2ku2q" path="res://weapons_system/throwable_weapon.tscn" id="1"]
+[ext_resource type="Texture2D" uid="uid://nnmmxvgt0h87" path="res://weapons_system/weapon_sprites/weapons.png" id="2"]
+[ext_resource type="PackedScene" uid="uid://b4ckbb657w0r1" path="res://weapons_system/grenade.tscn" id="3"]
+[ext_resource type="Texture2D" uid="uid://d1qpfmck33bj1" path="res://weapons_system/weapon_sprites/grenade_hand.png" id="4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0kbdn"]
+atlas = ExtResource("2")
+region = Rect2(49, 221, 17, 23)
+
+[node name="GrenadeThrower" instance=ExtResource("1")]
+weapon_type = "Grenade"
+weapon_icon = SubResource("AtlasTexture_0kbdn")
+projectile_scene = ExtResource("3")
+
+[node name="Sprite2D" parent="." index="0"]
+position = Vector2(-15, 0)
+texture = ExtResource("4")
+region_enabled = false
+region_rect = Rect2(179, 230, 15, 11)

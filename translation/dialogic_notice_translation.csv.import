@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://ckjksxr14jbs6"
+
+[deps]
+
+files=["res://translation/dialogic_notice_translation.en.translation", "res://translation/dialogic_notice_translation.ja.translation", "res://translation/dialogic_notice_translation.ko.translation", "res://translation/dialogic_notice_translation.zh_CN.translation", "res://translation/dialogic_notice_translation.zh_TW.translation", "res://translation/dialogic_notice_translation.id.translation"]
+
+source_file="res://translation/dialogic_notice_translation.csv"
+dest_files=["res://translation/dialogic_notice_translation.en.translation", "res://translation/dialogic_notice_translation.ja.translation", "res://translation/dialogic_notice_translation.ko.translation", "res://translation/dialogic_notice_translation.zh_CN.translation", "res://translation/dialogic_notice_translation.zh_TW.translation", "res://translation/dialogic_notice_translation.id.translation"]
+
+[params]
+
+compress=true
+delimiter=0

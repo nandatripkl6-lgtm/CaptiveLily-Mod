@@ -1,0 +1,516 @@
+label 1-9-start #id:11
+（……冷たい床……） #id:12
+（天井は……暗くてよく見えない……） #id:13
+[signal arg="light"]
+（なぜ……俺はこんなところに倒れているんだ？） #id:14
+（頭が痛い……何も思い出せない……） #id:15
+[signal arg="start_finish"]
+[end_timeline]
+label 1-9-Lili #id:16
+[voice path="res://Voice/L001.ogg" volume="0.0" bus="Voice"]
+Girl: ……ここは？ #id:17
+[voice path="res://Voice/L002b.ogg" volume="0.0" bus="Voice"]
+Girl: どうして、わたし……鎖で？ #id:18
+[voice path="res://Voice/L003.ogg" volume="0.0" bus="Voice"]
+Girl: あなたは……誰？ #id:19
+[voice path="res://Voice/L004.ogg" volume="0.0" bus="Voice"]
+Girl: 鎖を外してくれるの？ #id:1a
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="break_chain"]
+[background fade="0.5"]
+join Girl (1) center
+[voice path="res://Voice/L005.ogg" volume="0.0" bus="Voice"]
+Girl: ……助かったわ、ありがとう #id:1b
+[voice path="res://Voice/L006.ogg" volume="0.0" bus="Voice"]
+Girl: どうして、わたしはこんなところに…… #id:1c
+- いや……俺にもなにがなんだか #id:1d
+- とりあえず、ここから出ないか？ #id:1e
+[voice path="res://Voice/L007.ogg" volume="0.0" bus="Voice"]
+Girl: わたしを連れていってくれるの？ #id:1f
+[voice path="res://Voice/L008.ogg" volume="0.0" bus="Voice"]
+Girl: ……わかった、一緒に行くわ #id:20
+leave Girl
+[signal arg="touch_heroin_finish"]
+[end_timeline]
+label 1-8-Lili #id:21
+join Girl (1) center
+[voice path="res://Voice/L009.ogg" volume="0.0" bus="Voice"]
+Girl: ……待って #id:22
+[voice path="res://Voice/L010.ogg" volume="0.0" bus="Voice"]
+Girl: この先から、魔物の気配がする #id:23
+[voice path="res://Voice/L011.ogg" volume="0.0" bus="Voice"]
+Girl: あなた、戦えるの？ #id:24
+[voice path="res://Voice/L012.ogg" volume="0.0" bus="Voice"]
+Girl: わたしは戦えないけど、足を引っ張らないように頑張るわ #id:25
+leave Girl
+[end_timeline]
+label 1-7-Sui1 #id:26
+join Girl (7) center
+[voice path="res://Voice/L013.ogg" volume="0.0" bus="Voice"]
+Girl: お店……？ #id:27
+join ShopMaster (1) center
+[voice path="res://Voice/S001.ogg" volume="0.0" bus="Voice"]
+ShopMaster: ……いらっしゃい #id:28
+[voice path="res://Voice/L014.ogg" volume="0.0" bus="Voice"]
+Girl (1): 不思議ね……地下牢の中に、こんな場所があるなんて #id:29
+[voice path="res://Voice/L015.ogg" volume="0.0" bus="Voice"]
+Girl: 魔物もここまでは入ってこないようね #id:2a
+[voice path="res://Voice/S002.ogg" volume="0.0" bus="Voice"]
+ShopMaster: 君たち、ここに来るのは初めてみたいだね #id:2b
+[voice path="res://Voice/S003.ogg" volume="0.0" bus="Voice"]
+ShopMaster: ここは私の店。お嬢さんの言う通り、ここは安全だよ #id:2c
+[voice path="res://Voice/S004.ogg" volume="0.0" bus="Voice"]
+ShopMaster: 店では様々な武器を扱っている。必要なら見ていくといい #id:2d
+[voice path="res://Voice/L016.ogg" volume="0.0" bus="Voice"]
+Girl: 武器、ね……。わたしにも扱えるものがあるといいんだけど…… #id:2e
+[voice path="res://Voice/S005.ogg" volume="0.0" bus="Voice"]
+ShopMaster: ……ふむ、なるほど。確かに君の体からは、ほとんど魔力を感じないね #id:2f
+[voice path="res://Voice/S006.ogg" volume="0.0" bus="Voice"]
+ShopMaster: 安心して。うちには魔力がない者でも扱える武器がある #id:30
+[voice path="res://Voice/S007.ogg" volume="0.0" bus="Voice"]
+ShopMaster: たとえば、この「グロック」 #id:31
+[voice path="res://Voice/L017.ogg" volume="0.0" bus="Voice"]
+Girl (7): ……これは？ #id:32
+[voice path="res://Voice/S008.ogg" volume="0.0" bus="Voice"]
+ShopMaster: 「銃」と呼ばれる武器だよ。魔力を介さず、弾を込めて引き金を引くだけで攻撃できる #id:33
+[voice path="res://Voice/L018.ogg" volume="0.0" bus="Voice"]
+Girl (1): ……こんな武器もあるんだ #id:34
+[voice path="res://Voice/S009.ogg" volume="0.0" bus="Voice"]
+ShopMaster: この世界の技術じゃないからな #id:35
+[voice path="res://Voice/S010.ogg" volume="0.0" bus="Voice"]
+ShopMaster: これは百年前、「外より来たりし渡り人」から教えてもらった機構だ #id:36
+…… #id:37
+[voice path="res://Voice/L019.ogg" volume="0.0" bus="Voice"]
+Girl: そういえば……あなたも、さっきの戦いでこれを使ってたわよね？ #id:38
+[voice path="res://Voice/S011.ogg" volume="0.0" bus="Voice"]
+ShopMaster: ……ほう、君も持っているのか。なら、君も渡り人ということかな #id:39
+[voice path="res://Voice/L020.ogg" volume="0.0" bus="Voice"]
+Girl: 渡り人……？ #id:3a
+leave --All--
+[sound path="res://sound/SFX/snd_money_change.ogg" volume="0.0" bus="SFX"]
+（少女は「グロック」を購入した） #id:3b
+[wait time="1.0"]
+join ShopMaster (1) center
+[voice path="res://Voice/S012.ogg" volume="0.0" bus="Voice"]
+ShopMaster: 休める場所を探しているなら……廊下の奥の部屋を使うがいい #id:3c
+join Girl (1) center
+[voice path="res://Voice/L021.ogg" volume="0.0" bus="Voice"]
+Girl: ありがとう #id:3d
+leave --All--
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="heroin_gone"]
+[background fade="0.5"]
+[end_timeline]
+label 1-7-Sui2 #id:3e
+join Sui (1) center
+- あの…… #id:3f
+[voice path="res://Voice/S013.ogg" volume="0.0" bus="Voice"]
+Sui: 「スイ」でいい #id:40
+[voice path="res://Voice/S014.ogg" volume="0.0" bus="Voice"]
+Sui: どうする？商品を見ていくかい？ #id:41
+leave Sui
+[end_timeline]
+label 1-7-Lili #id:42
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="start_campfire_talk"]
+[background fade="0.5"]
+join Lili1 (1) center
+[voice path="res://Voice/L022.ogg" volume="0.0" bus="Voice"]
+Lili1: わたしはリリ。あなたは？ #id:43
+- ……わからない #id:44
+[voice path="res://Voice/L023.ogg" volume="0.0" bus="Voice"]
+Lili1 (7): あなたも記憶がないの？ #id:45
+[voice path="res://Voice/L024.ogg" volume="0.0" bus="Voice"]
+Lili1 (1): ……そう。わたしたち、似ているわね #id:46
+[voice path="res://Voice/L025.ogg" volume="0.0" bus="Voice"]
+Lili1: わたしも……自分の名前以外は、何も…… #id:47
+[voice path="res://Voice/L026.ogg" volume="0.0" bus="Voice"]
+Lili1: 気がついたら、鎖に繋がれていて…… #id:48
+[voice path="res://Voice/L027.ogg" volume="0.0" bus="Voice"]
+Lili1: …… #id:49
+[voice path="res://Voice/L028.ogg" volume="0.0" bus="Voice"]
+Lili1: ところで、さっきの「渡り人」の話…… #id:4a
+[voice path="res://Voice/L029.ogg" volume="0.0" bus="Voice"]
+Lili1: あなた……本当に、別の世界から来たの？ #id:4b
+[voice path="res://Voice/L030.ogg" volume="0.0" bus="Voice"]
+Lili1: ……信じがたいけど、今は気にしていてもしょうがないわね #id:4c
+[voice path="res://Voice/L031.ogg" volume="0.0" bus="Voice"]
+Lili1: とりあえず、この地下牢から出ることだけを考えましょう #id:4d
+[voice path="res://Voice/L032.ogg" volume="0.0" bus="Voice"]
+Lili1: 一時的なものかもしれないけど……これからは仲間よ #id:4e
+[voice path="res://Voice/L033.ogg" volume="0.0" bus="Voice"]
+Lili1: そう言えば、名前がないと呼びづらいわね #id:4f
+[voice path="res://Voice/L034.ogg" volume="0.0" bus="Voice"]
+Lili1: そうね……「ルド」なんてどう？ #id:50
+- ルド？ #id:51
+[voice path="res://Voice/L035.ogg" volume="0.0" bus="Voice"]
+Lili1: なんとなくよ。頭に急に思い浮かんできたの #id:52
+[voice path="res://Voice/L036.ogg" volume="0.0" bus="Voice"]
+Lili1: 嫌なら、自分の名前を思い出すことね #id:53
+[voice path="res://Voice/L037.ogg" volume="0.0" bus="Voice"]
+Lili1: さて、二階に寝室があるから #id:54
+[voice path="res://Voice/L038.ogg" volume="0.0" bus="Voice"]
+Lili1: 休息を取って準備したら、出発しましょう #id:55
+leave Lili1
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="end_campfire_talk"]
+[background fade="0.5"]
+[end_timeline]
+label 1-death-Lili #id:56
+join Lili1 center
+[voice path="res://Voice/L041.ogg" volume="0.0" bus="Voice"]
+Lili1: ……気がついたのね #id:57
+[voice path="res://Voice/L042.ogg" volume="0.0" bus="Voice"]
+Lili1: 危なかったわ。あと少しで目を覚ませなくなるところだった #id:58
+[voice path="res://Voice/L043.ogg" volume="0.0" bus="Voice"]
+Lili1: 応急処置はしておいたけど…… #id:59
+[voice path="res://Voice/L044.ogg" volume="0.0" bus="Voice"]
+Lili1: まったく……次に戦うときは、もっと気をつけなさい #id:5a
+[voice path="res://Voice/L045.ogg" volume="0.0" bus="Voice"]
+Lili1: またあなたを運ぶなんて、御免よ #id:5b
+[voice path="res://Voice/L046.ogg" volume="0.0" bus="Voice"]
+Lili1: ……勘違いしないで。心配したわけじゃない #id:5c
+[voice path="res://Voice/L047.ogg" volume="0.0" bus="Voice"]
+Lili1: ただ、死なれると……面倒だから #id:5d
+[voice path="res://Voice/L048.ogg" volume="0.0" bus="Voice"]
+Lili1: さ、体が動くようになったら、行くわよ #id:5e
+leave Lili1
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="death-Lili_finish"]
+[background fade="0.5"]
+[end_timeline]
+label 1-death-Sui #id:5f
+join Sui center
+- 体力回復について #id:60
+[voice path="res://Voice/S015.ogg" volume="0.0" bus="Voice"]
+Sui: 体力を回復するポーション、だって？ #id:61
+[voice path="res://Voice/S016.ogg" volume="0.0" bus="Voice"]
+Sui: そんなもの、聖職者しか持ってないよ #id:62
+[voice path="res://Voice/S017.ogg" volume="0.0" bus="Voice"]
+Sui: ……私にも聖職者の友が一人いるが #id:63
+[voice path="res://Voice/S018.ogg" volume="0.0" bus="Voice"]
+Sui: しばらく顔を見ていない。どうしてるやら…… #id:64
+leave Sui
+[end_timeline]
+label 1-6-Sui #id:65
+join Sui center
+- 外の世界について #id:66
+[voice path="res://Voice/S019.ogg" volume="0.0" bus="Voice"]
+Sui: 外の世界？ #id:67
+[voice path="res://Voice/S020.ogg" volume="0.0" bus="Voice"]
+Sui: ……もう、長いこと外には出ていないな #id:68
+[voice path="res://Voice/S021.ogg" volume="0.0" bus="Voice"]
+Sui: ここに留まって、百年は経つだろうか #id:69
+[voice path="res://Voice/S022.ogg" volume="0.0" bus="Voice"]
+Sui: 外の世界は……きっともう、わたしの知らない姿に変わっているのだろうね #id:6a
+leave Sui
+[end_timeline]
+label 1-6-Lili #id:6b
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="start_campfire_talk"]
+[background fade="0.5"]
+join Lili1 center
+[voice path="res://Voice/L049.ogg" volume="0.0" bus="Voice"]
+Lili1: おかしい…… #id:6c
+[voice path="res://Voice/L050.ogg" volume="0.0" bus="Voice"]
+Lili1: ルドも気づいているでしょ？ #id:6d
+[voice path="res://Voice/L051.ogg" volume="0.0" bus="Voice"]
+Lili1: 攻撃を受けても……傷ひとつ付かないのよ #id:6e
+[voice path="res://Voice/L052.ogg" volume="0.0" bus="Voice"]
+Lili1: もしかすると……実はわたし、どこかのすごい冒険者だったりして？ #id:6f
+[voice path="res://Voice/L053.ogg" volume="0.0" bus="Voice"]
+Lili1: だから、防御魔法を、無意識のうちに発動しているとか？ #id:70
+[voice path="res://Voice/L054.ogg" volume="0.0" bus="Voice"]
+Lili1: なんてね、冗談よ。魔力がないことくらい、自分が一番わかってるわ #id:71
+[voice path="res://Voice/L055.ogg" volume="0.0" bus="Voice"]
+Lili1: ……わたし、いったい何者なんだろう #id:72
+[voice path="res://Voice/L056.ogg" volume="0.0" bus="Voice"]
+Lili1: そういえば……ルドからは、魔力を感じるのに、魔法を使うところは見たことないわよね #id:73
+[voice path="res://Voice/L057.ogg" volume="0.0" bus="Voice"]
+Lili1: ふうん……元の世界は魔法なんてないから、使い方が分からないの？ #id:74
+[voice path="res://Voice/L058.ogg" volume="0.0" bus="Voice"]
+Lili1 (4): ふふ、わたしと真逆ね #id:75
+[voice path="res://Voice/L059.ogg" volume="0.0" bus="Voice"]
+Lili1: さて……休んで準備を整えたら、出発しましょう #id:76
+leave Lili1
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="end_campfire_talk"]
+[background fade="0.5"]
+[end_timeline]
+label 1-5-Sui #id:77
+join Sui center
+- 地下牢について #id:78
+[voice path="res://Voice/S023.ogg" volume="0.0" bus="Voice"]
+Sui: ……この地下牢について知りたいのか #id:79
+[voice path="res://Voice/S024.ogg" volume="0.0" bus="Voice"]
+Sui: ここは、魔王を封じるために築かれた牢獄だ #id:7a
+[voice path="res://Voice/S025.ogg" volume="0.0" bus="Voice"]
+Sui: 百年前、魔王は戦乙女に討たれ、その後、王国はこの牢を築き上げた #id:7b
+[voice path="res://Voice/S026.ogg" volume="0.0" bus="Voice"]
+Sui: 以来、幾代もの戦乙女が看守の役割を受け継ぎ、異変あらば、たちどころに駆けつける #id:7c
+[voice path="res://Voice/S027.ogg" volume="0.0" bus="Voice"]
+Sui: いま、この地下牢を監視しているのは……七代目だったかな #id:7d
+[voice path="res://Voice/S028.ogg" volume="0.0" bus="Voice"]
+Sui: 彼女の刃を越えねば、外へは進めぬだろう #id:7e
+- ここは大丈夫なのか？ #id:7f
+[voice path="res://Voice/S029.ogg" volume="0.0" bus="Voice"]
+Sui: この店は空間の狭間にある独立した場所で、扉を介して地下牢の内部と繋がっているにすぎない #id:80
+[voice path="res://Voice/S030.ogg" volume="0.0" bus="Voice"]
+Sui: だから、ここは地下牢には属さない。故に、戦乙女による監視の対象外、というわけ…… #id:81
+[voice path="res://Voice/S031.ogg" volume="0.0" bus="Voice"]
+Sui: でも、扉があるとはいえ、繋がるのは隣り合う階層のみ。一気に出口へ飛ぶ……なんてことはできないよ #id:82
+[voice path="res://Voice/S032.ogg" volume="0.0" bus="Voice"]
+Sui: 君たちは第九層から来たのだろう？ここに到達した回数から計算すれば……今いるのは第五層だね #id:83
+- 戦乙女について…… #id:84
+[voice path="res://Voice/S033.ogg" volume="0.0" bus="Voice"]
+Sui: 待て待て、質問が多すぎるよ #id:85
+[voice path="res://Voice/S034.ogg" volume="0.0" bus="Voice"]
+Sui: 知識欲を持つのは結構だけど、逐一答えてあげられるほど、私も暇ではないし #id:86
+[voice path="res://Voice/S035.ogg" volume="0.0" bus="Voice"]
+Sui: ……それに、人に教えるのは苦手なんだ #id:87
+leave Sui
+[end_timeline]
+label 1-5-Lili #id:88
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="start_campfire_talk"]
+[background fade="0.5"]
+join Lili1 (3) center
+[voice path="res://Voice/L060.ogg" volume="0.0" bus="Voice"]
+Lili1: ……うっ…… #id:89
+- 大丈夫か？　 #id:8a
+- 顔色が少し悪いぞ #id:8b
+[voice path="res://Voice/L061.ogg" volume="0.0" bus="Voice"]
+Lili1: ……平気よ #id:8c
+[voice path="res://Voice/L062.ogg" volume="0.0" bus="Voice"]
+Lili1: 少し疲れただけ。心配はいらないわ #id:8d
+[voice path="res://Voice/L063.ogg" volume="0.0" bus="Voice"]
+Lili1: さっきの戦い、凄かったわね #id:8e
+[voice path="res://Voice/L064.ogg" volume="0.0" bus="Voice"]
+Lili1: あんな魔物を倒せるなんて、驚いた #id:8f
+[voice path="res://Voice/L065.ogg" volume="0.0" bus="Voice"]
+Lili1: このまま進めば、出口も見えてくるかも #id:90
+[voice path="res://Voice/L066.ogg" volume="0.0" bus="Voice"]
+Lili1: 頼りにしているわ #id:91
+leave Lili1
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="end_campfire_talk"]
+[background fade="0.5"]
+[end_timeline]
+label 1-4-Lili1 #id:92
+[wait time="1.0"]
+- リリ、どうした！？ #id:93
+join Lili1 (3b) center
+[voice path="res://Voice/L067.ogg" volume="0.0" bus="Voice"]
+Lili1: ……ごめん…… #id:94
+[voice path="res://Voice/L068.ogg" volume="0.0" bus="Voice"]
+Lili1: やっぱり、少し……体の調子が悪いみたいで…… #id:95
+[voice path="res://Voice/L069.ogg" volume="0.0" bus="Voice"]
+Lili1: ……たぶん、疲れが溜まっているだけだから……大丈夫よ #id:96
+[voice path="res://Voice/L070.ogg" volume="0.0" bus="Voice"]
+Lili1: ただ……少し、一人で休ませて…… #id:97
+leave Lili1
+（……様子がおかしい。スイに聞いてみるか） #id:98
+[end_timeline]
+label 1-4-Sui #id:99
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[background fade="0.5"]
+join Sui center
+[voice path="res://Voice/S037.ogg" volume="0.0" bus="Voice"]
+Sui: あの子が倒れた？ #id:9a
+[voice path="res://Voice/S038.ogg" volume="0.0" bus="Voice"]
+Sui: ふむ……それは「魔力欠乏症」だね #id:9b
+[voice path="res://Voice/S039.ogg" volume="0.0" bus="Voice"]
+Sui: 最初に見たとき、いずれこうなると思っていた #id:9c
+- 助ける方法はないのか？ #id:9d
+[voice path="res://Voice/S040.ogg" volume="0.0" bus="Voice"]
+Sui: 方法自体は簡単さ。足りない魔力を補ってあげればいい #id:9e
+[voice path="res://Voice/S041.ogg" volume="0.0" bus="Voice"]
+Sui: 君の場合、「精」を与えねばならん #id:9f
+[voice path="res://Voice/S042.ogg" volume="0.0" bus="Voice"]
+Sui: ……分かるだろう？それができるのは、君だけだ #id:a0
+leave Sui
+[end_timeline]
+label 1-4-Lili2 #id:a1
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[background fade="0.5"]
+join Lili1 (3b) center
+[voice path="res://Voice/L071.ogg" volume="0.0" bus="Voice"]
+Lili1: 魔力欠乏症、それってつまり…… #id:a2
+[voice path="res://Voice/L072.ogg" volume="0.0" bus="Voice"]
+Lili1: そう。……他に道はないのね #id:a3
+[voice path="res://Voice/L073.ogg" volume="0.0" bus="Voice"]
+Lili1: 仕方ない。死ぬわけにはいかないから #id:a4
+[voice path="res://Voice/L074.ogg" volume="0.0" bus="Voice"]
+Lili1: ……わたしは、どうすればいい？ #id:a5
+leave Lili1
+jump hscene/h1a
+[end_timeline]
+label 1-4-Lili3 #id:a6
+join Lili1 (1b) center
+[voice path="res://Voice/L081.ogg" volume="0.0" bus="Voice"]
+Lili1: ふぅ…… #id:a7
+[voice path="res://Voice/L082.ogg" volume="0.0" bus="Voice"]
+Lili1: ……もう、だいぶ楽になったわ #id:a8
+[voice path="res://Voice/L083.ogg" volume="0.0" bus="Voice"]
+Lili1: あんな方法、信じがたいけれど……確かに力が戻った #id:a9
+[voice path="res://Voice/L084.ogg" volume="0.0" bus="Voice"]
+Lili1: それに……ルドの魔力……なぜか、わたしの体にすごく馴染む気がするの #id:aa
+[voice path="res://Voice/L085.ogg" volume="0.0" bus="Voice"]
+Lili1 (4b): ……ほんの少し、記憶も戻ったみたい #id:ab
+[voice path="res://Voice/L086.ogg" volume="0.0" bus="Voice"]
+Lili1: 助けてくれて、ありがとう #id:ac
+[voice path="res://Voice/L087.ogg" volume="0.0" bus="Voice"]
+Lili1: もう平気。時間を取らせた分、先へ進まないとね #id:ad
+[voice path="res://Voice/L088.ogg" volume="0.0" bus="Voice"]
+Lili1: 準備ができたら、出発しましょう #id:ae
+leave Lili1
+[end_timeline]
+label 1-3-Lili #id:af
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="start_campfire_talk"]
+[background fade="0.5"]
+join Lili1 (4) center
+[voice path="res://Voice/L089.ogg" volume="0.0" bus="Voice"]
+Lili1: ねぇ、ルドはここから出られたら……なにをしたい？ #id:b0
+[voice path="res://Voice/L090.ogg" volume="0.0" bus="Voice"]
+Lili1: 戦いにも慣れたし……冒険者になって、一緒に旅するのはどう？ #id:b1
+[voice path="res://Voice/L091.ogg" volume="0.0" bus="Voice"]
+Lili1: 支援魔法を学んで、わたしがサポートするから #id:b2
+- 俺はこの世界に属さない #id:b3
+- 元の世界に帰る #id:b4
+[voice path="res://Voice/L092.ogg" volume="0.0" bus="Voice"]
+Lili1 (7): あっ…… #id:b5
+[voice path="res://Voice/L093.ogg" volume="0.0" bus="Voice"]
+Lili1: そっか……そう、だよね…… #id:b6
+- リリは、どうするんだ？ #id:b7
+[voice path="res://Voice/L095.ogg" volume="0.0" bus="Voice"]
+Lili1 (1): そうね……外に出たら、まずは記憶を取り戻したいかな #id:b8
+[voice path="res://Voice/L096.ogg" volume="0.0" bus="Voice"]
+Lili1: 自分が何者か思い出せないままじゃ、これから先、どうすればいいかもわからない #id:b9
+[voice path="res://Voice/L097.ogg" volume="0.0" bus="Voice"]
+Lili1: 今のところ、唯一の手がかりは……失われた記憶が、わたしに魔力がないことと関係している、ってこと #id:ba
+- つまり……もっと魔力を補充すれば…… #id:bb
+[voice path="res://Voice/L098.ogg" volume="0.0" bus="Voice"]
+Lili1: そうね。確かに、今はそれしか方法がないかも #id:bc
+[voice path="res://Voice/L099.ogg" volume="0.0" bus="Voice"]
+Lili1: ……ん？ #id:bd
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="0.5"]
+[sound path="res://sound/SFX/cloth.ogg" volume="0.0" bus="SFX"]
+[voice path="res://Voice/L100.ogg" volume="0.0" bus="Voice"]
+Lili1 (8): ちょっと！？なにしてるの！？ #id:be
+[voice path="res://Voice/L101.ogg" volume="0.0" bus="Voice"]
+Lili1: いきなり脱がないでよ！変態！ #id:bf
+[wait time="0.5"]
+[background fade="0.5"]
+[voice path="res://Voice/L102.ogg" volume="0.0" bus="Voice"]
+Lili1 (5): ……前回は、その……緊急事態だったし……仕方がなかったから…… #id:c0
+[voice path="res://Voice/L103.ogg" volume="0.0" bus="Voice"]
+Lili1: でも今……急にあんなことをするのは……ちょっと、その……まだ心の準備が…… #id:c1
+[voice path="res://Voice/L104.ogg" volume="0.0" bus="Voice"]
+Lili1 (1): ……はぁ #id:c2
+[voice path="res://Voice/L105.ogg" volume="0.0" bus="Voice"]
+Lili1: と、とにかく。記憶を取り戻すことは大事だけど……焦るつもりはないわ #id:c3
+[voice path="res://Voice/L106.ogg" volume="0.0" bus="Voice"]
+Lili1: 今は、このままでいいの #id:c4
+[voice path="res://Voice/L107.ogg" volume="0.0" bus="Voice"]
+Lili1: まずは外に出ることに集中しましょう #id:c5
+[voice path="res://Voice/L108.ogg" volume="0.0" bus="Voice"]
+Lili1: そういうのは……一緒に外へ出られたときに、また考えましょう #id:c6
+[voice path="res://Voice/L109.ogg" volume="0.0" bus="Voice"]
+Lili1: ……だから、そのときまで隣にいて。……途中でいなくならないでよね #id:c7
+leave Lili1
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="end_campfire_talk"]
+[background fade="0.5"]
+[end_timeline]
+label 1-3-Sui #id:c8
+join Sui center
+- 魔法について #id:c9
+[voice path="res://Voice/S043.ogg" volume="0.0" bus="Voice"]
+Sui: ……魔法を学びたい？ #id:ca
+[voice path="res://Voice/S044.ogg" volume="0.0" bus="Voice"]
+Sui: 残念だけど、君には無理だね #id:cb
+[voice path="res://Voice/S045.ogg" volume="0.0" bus="Voice"]
+Sui: この世界の者には、生まれつき「魔力回路」がある。だが、君にはそれがない #id:cc
+[voice path="res://Voice/S046.ogg" volume="0.0" bus="Voice"]
+Sui: 魔力自体はあるが、流す道がない #id:cd
+[voice path="res://Voice/S047.ogg" volume="0.0" bus="Voice"]
+Sui: 要するに……ガソリンはあるけど、回すエンジンが無いということさ #id:ce
+- ガソリン？ #id:cf
+- エンジン？ #id:d0
+[voice path="res://Voice/S048.ogg" volume="0.0" bus="Voice"]
+Sui: 気にするな。昔、とある渡り人から教えてもらった言葉だ #id:d1
+[voice path="res://Voice/S049.ogg" volume="0.0" bus="Voice"]
+Sui: 結論を言おう。君に魔法は使えん #id:d2
+[voice path="res://Voice/S050.ogg" volume="0.0" bus="Voice"]
+Sui: だが、すべてが閉ざされているわけでもない #id:d3
+[voice path="res://Voice/S051.ogg" volume="0.0" bus="Voice"]
+Sui: 「固有能力」と呼ばれるものがある #id:d4
+[voice path="res://Voice/S052.ogg" volume="0.0" bus="Voice"]
+Sui: それは魂の奥底に刻まれた性質。魔力回路がなくとも発現する #id:d5
+[voice path="res://Voice/S054.ogg" volume="0.0" bus="Voice"]
+Sui: 戦いの中で、絶望の淵で……己の内に潜む力を掴むのだ #id:d6
+- ずいぶん物知りなんだな #id:d7
+[voice path="res://Voice/S055.ogg" volume="0.0" bus="Voice"]
+Sui: エルフだからね。長い歳月を生きていれば、いくらでも知識は蓄えられる #id:d8
+[voice path="res://Voice/S056.ogg" volume="0.0" bus="Voice"]
+Sui: ……まあ、せいぜい足掻くことだな #id:d9
+leave Sui
+[end_timeline]
+label 1-boss1 #id:da
+join Lili1 (2) center
+[voice path="res://Voice/L110.ogg" volume="0.0" bus="Voice"]
+Lili1: ……待って。この先から……強い魔力を感じるわ #id:db
+[voice path="res://Voice/L111.ogg" volume="0.0" bus="Voice"]
+Lili1: あなたのものとは違う……胸がざわつくほど、嫌な魔力よ #id:dc
+[voice path="res://Voice/L112.ogg" volume="0.0" bus="Voice"]
+Lili1: 今までの魔物とは、比べものにならない…… #id:dd
+[voice path="res://Voice/L113.ogg" volume="0.0" bus="Voice"]
+Lili1: 気をつけて、この先は危険よ #id:de
+leave Lili1
+[end_timeline]
+label 1-boss2 #id:df
+join Lili1 (6) center
+[voice path="res://Voice/L115.ogg" volume="0.0" bus="Voice"]
+Lili1: えっ……ルド……？ #id:e0
+[voice path="res://Voice/L116.ogg" volume="0.0" bus="Voice"]
+Lili1: ……うそ……うそでしょ……？ #id:e1
+leave Lili1
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="2.0"]
+[sound path="res://sound/SFX/chain_movement_2.ogg" volume="0.0" bus="SFX"]
+[wait time="2.0"]
+[signal arg="1-boss-1"]
+[background fade="0.5"]
+join Lili1 (6) center
+[voice path="res://Voice/L117.ogg" volume="-3.0" bus="Voice"]
+Lili1: なっ……これは！？ #id:e2
+[voice path="res://Voice/L118.ogg" volume="-3.0" bus="Voice"]
+Lili1: 放して！！ #id:e3
+[voice path="res://Voice/L119.ogg" volume="-3.0" bus="Voice"]
+Lili1: 放してよ！！！ #id:e4
+leave Lili1
+[signal arg="1-boss-2"]
+（……これで、終わりなのか……？） #id:e5
+[voice path="res://Voice/L120.ogg" volume="-3.0" bus="Voice"]
+Lili1: ルドっ……！ #id:e6
+[voice path="res://Voice/L121.ogg" volume="-3.0" bus="Voice"]
+Lili1: 起きて……お願いだから…… #id:e7
+（なんだ……？） #id:e8
+（ペンダントが……光って……） #id:e9
+[signal arg="1-boss-3"]
+[end_timeline]

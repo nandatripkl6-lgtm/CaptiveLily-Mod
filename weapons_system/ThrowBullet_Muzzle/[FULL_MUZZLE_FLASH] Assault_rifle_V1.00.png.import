@@ -1,0 +1,34 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://cc341c4ceue6s"
+path="res://.godot/imported/[FULL_MUZZLE_FLASH] Assault_rifle_V1.00.png-01889b454d6c02c40993aac02db4a1ef.ctex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://weapons_system/ThrowBullet_Muzzle/[FULL_MUZZLE_FLASH] Assault_rifle_V1.00.png"
+dest_files=["res://.godot/imported/[FULL_MUZZLE_FLASH] Assault_rifle_V1.00.png-01889b454d6c02c40993aac02db4a1ef.ctex"]
+
+[params]
+
+compress/mode=0
+compress/high_quality=false
+compress/lossy_quality=1.0
+compress/hdr_compression=0
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=false
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=false
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

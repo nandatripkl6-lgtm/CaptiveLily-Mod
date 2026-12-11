@@ -1,0 +1,66 @@
+[gd_scene load_steps=8 format=3 uid="uid://cafpppftn7f4n"]
+
+[ext_resource type="Script" uid="uid://d0bc15rk4pxft" path="res://scripts/classes/boss.gd" id="1"]
+[ext_resource type="Shader" uid="uid://cb0nepu2y4ytd" path="res://shaders/hit_flash.gdshader" id="2"]
+[ext_resource type="Script" uid="uid://xhtso5wvlmq7" path="res://scripts/classes/hitbox.gd" id="3"]
+[ext_resource type="Script" uid="uid://cltch0brvas1j" path="res://scripts/classes/hurtbox.gd" id="4"]
+[ext_resource type="Script" uid="uid://pq1hnvlyggu7" path="res://scripts/classes/Stats.gd" id="5"]
+[ext_resource type="Script" uid="uid://dvi4kka5iyq7y" path="res://scripts/effects/hit_flash.gd" id="6"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ny027"]
+shader = ExtResource("2")
+shader_parameter/percent = 0.0
+
+[node name="Boss" type="CharacterBody2D" node_paths=PackedStringArray("animation_player")]
+scale = Vector2(1.5, 1.5)
+collision_layer = 4
+collision_mask = 2830
+script = ExtResource("1")
+animation_player = NodePath("AnimationPlayer")
+
+[node name="Facing" type="Node2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="Facing"]
+material = SubResource("ShaderMaterial_ny027")
+
+[node name="Hitbox" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 16
+script = ExtResource("3")
+metadata/_custom_type_script = "uid://xhtso5wvlmq7"
+
+[node name="Hurtbox" type="Area2D" parent="."]
+process_mode = 3
+collision_layer = 32
+collision_mask = 0
+script = ExtResource("4")
+metadata/_custom_type_script = "uid://cltch0brvas1j"
+
+[node name="BodyCollision" type="CollisionShape2D" parent="."]
+
+[node name="FloatPosition" type="Marker2D" parent="."]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+
+[node name="LimboHSM" type="LimboHSM" parent="."]
+
+[node name="Chase" type="LimboState" parent="LimboHSM"]
+
+[node name="Attack" type="LimboState" parent="LimboHSM"]
+
+[node name="Dead" type="LimboState" parent="LimboHSM"]
+
+[node name="Stats" type="Node" parent="." node_paths=PackedStringArray("hurt_box")]
+process_mode = 3
+script = ExtResource("5")
+max_health = 5000
+hurt_box = NodePath("../Hurtbox")
+health = 5000
+metadata/_custom_type_script = "uid://pq1hnvlyggu7"
+
+[node name="HitFlash" type="Node" parent="." node_paths=PackedStringArray("sprite_2d")]
+script = ExtResource("6")
+sprite_2d = NodePath("../Facing/Sprite2D")
+
+[connection signal="hurt" from="Hurtbox" to="." method="_on_hurtbox_hurt"]
+[connection signal="died" from="Stats" to="." method="_on_stats_died"]

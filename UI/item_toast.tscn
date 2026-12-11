@@ -1,0 +1,34 @@
+[gd_scene load_steps=3 format=3 uid="uid://bakh76ab5vc74"]
+
+[ext_resource type="Script" uid="uid://bk7xc75bewixa" path="res://scripts/UI/item_toast.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bkgv73pjxhuoe" path="res://resources/UI/Inventory/Divider Fade/divider-fade-001.png" id="2"]
+
+[node name="ItemToast" type="HBoxContainer"]
+offset_right = 364.0
+offset_bottom = 19.0
+script = ExtResource("1")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 2
+size_flags_horizontal = 10
+texture = ExtResource("2")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 18
+bbcode_enabled = true
+text = "111111111111111111"
+fit_content = true
+autowrap_mode = 0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+layout_mode = 2
+size_flags_horizontal = 2
+texture = ExtResource("2")
+expand_mode = 3
+stretch_mode = 4
+flip_h = true

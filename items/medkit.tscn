@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://bdy0mxytgdrtx"]
+
+[ext_resource type="Script" uid="uid://dw6cmtj10b40c" path="res://scripts/props/medkit.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bgju5pj4rhwd5" path="res://weapons_system/weapon_sprites/medical.png" id="2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_sgaf8"]
+radius = 12.0416
+
+[node name="Medkit" type="Node2D" node_paths=PackedStringArray("sprite", "pickup_area")]
+script = ExtResource("1")
+sprite = NodePath("Medical")
+pickup_area = NodePath("Area2D")
+
+[node name="Medical" type="Sprite2D" parent="."]
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("2")
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("CircleShape2D_sgaf8")

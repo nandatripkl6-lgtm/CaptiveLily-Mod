@@ -1,0 +1,228 @@
+[gd_scene load_steps=16 format=3 uid="uid://cc8jgki3ygth1"]
+
+[ext_resource type="PackedScene" uid="uid://cafpppftn7f4n" path="res://enemies/boss.tscn" id="1"]
+[ext_resource type="Script" uid="uid://dd28ha4m4p5hq" path="res://scripts/enemies/stone_golem.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://co4b5sf7i0ulp" path="res://resources/enemies/Stone  Golem/Stone-golem v2-all animations-224x192.png" id="3"]
+[ext_resource type="Script" uid="uid://dry1qpkgeh40y" path="res://scripts/states/boss/boss_limbo_hsm.gd" id="4"]
+[ext_resource type="Script" uid="uid://dywodaw24dlbk" path="res://scripts/states/boss/stone_golem_chase_state.gd" id="5"]
+[ext_resource type="Script" uid="uid://bt6x77haupb41" path="res://scripts/states/boss/stone_golem_attack_state.gd" id="6"]
+[ext_resource type="Script" uid="uid://d3w8rtfleuefr" path="res://scripts/states/boss/stone_golem_dead_state.gd" id="7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xvgi7"]
+size = Vector2(49.3333, 62.6667)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1piu2"]
+size = Vector2(36, 64.6667)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1f7jo"]
+size = Vector2(28, 4)
+
+[sub_resource type="Animation" id="Animation_h77yo"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Facing/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [17]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Hitbox/CollisionShape2D:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Facing/Sprite2D:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_xvgi7"]
+resource_name = "attack"
+length = 1.7
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Facing/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Hitbox/CollisionShape2D:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.7, 0.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("LimboHSM/Attack")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.7),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"punch_sound"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_1f7jo"]
+resource_name = "dead"
+length = 1.8
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Facing/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.1, 0.3, 1.7, 1.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"set_time_scale_slow"
+}, {
+"args": [],
+"method": &"set_time_scale_back"
+}, {
+"args": [],
+"method": &"hide_hp_bar"
+}, {
+"args": [],
+"method": &"queue_free"
+}]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Facing/Sprite2D:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(1.3, 1.8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_1piu2"]
+resource_name = "walk"
+length = 0.8
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Facing/Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [17, 18, 19, 20, 21, 22, 23, 24]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_1f7jo"]
+_data = {
+&"RESET": SubResource("Animation_h77yo"),
+&"attack": SubResource("Animation_xvgi7"),
+&"dead": SubResource("Animation_1f7jo"),
+&"walk": SubResource("Animation_1piu2")
+}
+
+[node name="StoneGolem" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="Sprite2D" parent="Facing" index="0"]
+position = Vector2(0, -28.6667)
+texture = ExtResource("3")
+hframes = 17
+vframes = 5
+frame = 17
+region_enabled = true
+region_rect = Rect2(0, 0, 3808, 960)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" index="0"]
+position = Vector2(25, -27)
+shape = SubResource("RectangleShape2D_xvgi7")
+disabled = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox" index="0"]
+position = Vector2(0, -35)
+shape = SubResource("RectangleShape2D_1piu2")
+
+[node name="BodyCollision" parent="." index="3"]
+shape = SubResource("RectangleShape2D_1f7jo")
+
+[node name="FloatPosition" parent="." index="4"]
+position = Vector2(0, -71.3333)
+
+[node name="AnimationPlayer" parent="." index="5"]
+libraries = {
+&"": SubResource("AnimationLibrary_1f7jo")
+}
+
+[node name="LimboHSM" parent="." index="6" node_paths=PackedStringArray("character")]
+script = ExtResource("4")
+character = NodePath("..")
+
+[node name="Chase" parent="LimboHSM" index="0"]
+script = ExtResource("5")
+
+[node name="Attack" parent="LimboHSM" index="1" node_paths=PackedStringArray("anime")]
+script = ExtResource("6")
+anime = NodePath("../../AnimationPlayer")
+
+[node name="Dead" parent="LimboHSM" index="2"]
+script = ExtResource("7")
+
+[node name="Stats" parent="." index="7"]
+max_health = 5750
+health = 5750

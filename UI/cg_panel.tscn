@@ -1,0 +1,107 @@
+[gd_scene load_steps=24 format=3 uid="uid://pfymqmdngw80"]
+
+[ext_resource type="Script" uid="uid://duuo2n2lebto0" path="res://scripts/UI/cg_panel.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://cddp0wui36i4n" path="res://UI/cg_button.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://dg2askx57f5oi" path="res://resources/CG/cg1a.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://f7aadwadvjk5" path="res://resources/CG/cg1b.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://bxlfw3mif8a3t" path="res://resources/CG/cg3a.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://dy8aol6do7a2e" path="res://resources/CG/cg3b.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://dev3u1ykb15eo" path="res://resources/CG/cg5.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://esx1bo4o8tqm" path="res://resources/CG/cg6.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://dcvsothejlwj1" path="res://resources/CG/cg10a.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://dya3ycg6ijgtk" path="res://resources/CG/cg10b.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://ruuse5dqpsph" path="res://resources/CG/cg10c.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://c6b0h4d7ew688" path="res://resources/CG/cg11a.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://3fg0mfra13op" path="res://resources/CG/cg11b.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://b7bfisctwupdr" path="res://resources/CG/cg11c.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://cum1or3na3jht" path="res://resources/CG/cg14a.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://caod62hychhuv" path="res://resources/CG/cg14b.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://p1kcgjmptbpg" path="res://resources/CG/cg16a.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://dhj76kmy7spl5" path="res://resources/CG/cg16b.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://cvmrp11f51277" path="res://resources/CG/cg17a.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://cr4jwi37kt5kj" path="res://resources/CG/cg17b.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://bypl6bkwix10c" path="res://resources/UI/icon/ButtonCloseA_Unpressed.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://dtiavuoxhmjsh" path="res://resources/UI/icon/ButtonCloseA_Press - 副本.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://dp63a00ehrr7n" path="res://resources/UI/icon/ButtonCloseA_Pressed.png" id="23"]
+
+[node name="CG_panel" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="GridContainer" type="GridContainer" parent="PanelContainer/MarginContainer"]
+layout_mode = 2
+columns = 3
+
+[node name="CgButton" parent="PanelContainer/MarginContainer/GridContainer" instance=ExtResource("2")]
+layout_mode = 2
+cgs = [ExtResource("3"), ExtResource("4")]
+
+[node name="CgButton2" parent="PanelContainer/MarginContainer/GridContainer" instance=ExtResource("2")]
+layout_mode = 2
+cgs = [ExtResource("5"), ExtResource("6")]
+
+[node name="CgButton3" parent="PanelContainer/MarginContainer/GridContainer" instance=ExtResource("2")]
+layout_mode = 2
+cgs = [ExtResource("7")]
+
+[node name="CgButton4" parent="PanelContainer/MarginContainer/GridContainer" instance=ExtResource("2")]
+layout_mode = 2
+cgs = [ExtResource("8")]
+
+[node name="CgButton5" parent="PanelContainer/MarginContainer/GridContainer" instance=ExtResource("2")]
+layout_mode = 2
+cgs = [ExtResource("9"), ExtResource("10"), ExtResource("11")]
+
+[node name="CgButton6" parent="PanelContainer/MarginContainer/GridContainer" instance=ExtResource("2")]
+layout_mode = 2
+cgs = [ExtResource("12"), ExtResource("13"), ExtResource("14")]
+
+[node name="CgButton7" parent="PanelContainer/MarginContainer/GridContainer" instance=ExtResource("2")]
+layout_mode = 2
+cgs = [ExtResource("15"), ExtResource("16")]
+
+[node name="CgButton8" parent="PanelContainer/MarginContainer/GridContainer" instance=ExtResource("2")]
+layout_mode = 2
+cgs = [ExtResource("17"), ExtResource("18")]
+
+[node name="CgButton9" parent="PanelContainer/MarginContainer/GridContainer" instance=ExtResource("2")]
+layout_mode = 2
+cgs = [ExtResource("19"), ExtResource("20")]
+
+[node name="CloseButton" type="TextureButton" parent="PanelContainer"]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+focus_mode = 0
+texture_normal = ExtResource("21")
+texture_pressed = ExtResource("22")
+texture_hover = ExtResource("23")
+ignore_texture_size = true
+stretch_mode = 4

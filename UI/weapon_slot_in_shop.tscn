@@ -1,0 +1,52 @@
+[gd_scene load_steps=4 format=3 uid="uid://bbhwmxgi0crtg"]
+
+[ext_resource type="StyleBox" uid="uid://bwfk7u6anwjih" path="res://shaders/weapon_slot.tres" id="1"]
+[ext_resource type="Script" uid="uid://cyil8mibkgnh3" path="res://scripts/UI/weapon_slot_in_shop.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://cb82axvtaijal" path="res://weapons_system/weapon_sprites/SMG.png" id="3"]
+
+[node name="WeaponSlot" type="PanelContainer"]
+self_modulate = Color(0.252028, 0.252028, 0.252028, 1)
+custom_minimum_size = Vector2(500, 0)
+offset_right = 508.0
+offset_bottom = 62.0
+theme_override_styles/panel = ExtResource("1")
+script = ExtResource("2")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="WeaponSprite" type="TextureRect" parent="HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+texture = ExtResource("3")
+
+[node name="AmmoLabel" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+text = "180/180"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="PriceLabel" type="RichTextLabel" parent="HBoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+bbcode_enabled = true
+text = "[img=20]res://resources/UI/ice.png[/img][color=green]10000[/color]"
+fit_content = true
+autowrap_mode = 0
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(83, 0)
+layout_mode = 2
+text = "REFILL_AMMO"
+
+[node name="Label" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="focus_entered" from="HBoxContainer/VBoxContainer/Button" to="." method="_on_button_focus_entered"]
+[connection signal="focus_exited" from="HBoxContainer/VBoxContainer/Button" to="." method="_on_button_focus_exited"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]

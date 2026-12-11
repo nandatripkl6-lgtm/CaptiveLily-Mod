@@ -1,0 +1,115 @@
+[gd_scene load_steps=16 format=3 uid="uid://cgob7pdryduig"]
+
+[ext_resource type="Texture2D" uid="uid://cu85n5ct5eawv" path="res://characters/Hscene/H_scene13_finish.png" id="1"]
+[ext_resource type="Script" uid="uid://dqd4wvad6dsm1" path="res://scripts/character/liliane_climax.gd" id="2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1kn5v"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 77, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f526f"]
+atlas = ExtResource("1")
+region = Rect2(77, 0, 77, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xpmhy"]
+atlas = ExtResource("1")
+region = Rect2(154, 0, 77, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jwrpe"]
+atlas = ExtResource("1")
+region = Rect2(231, 0, 77, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5hgiy"]
+atlas = ExtResource("1")
+region = Rect2(308, 0, 77, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d45pk"]
+atlas = ExtResource("1")
+region = Rect2(385, 0, 77, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dh6qy"]
+atlas = ExtResource("1")
+region = Rect2(462, 0, 77, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gmaqi"]
+atlas = ExtResource("1")
+region = Rect2(539, 0, 77, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lmoja"]
+atlas = ExtResource("1")
+region = Rect2(616, 0, 77, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jyv2a"]
+atlas = ExtResource("1")
+region = Rect2(693, 0, 77, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1aijk"]
+atlas = ExtResource("1")
+region = Rect2(770, 0, 77, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_napg5"]
+atlas = ExtResource("1")
+region = Rect2(847, 0, 77, 30)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q7npa"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1kn5v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1kn5v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1kn5v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1kn5v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1kn5v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f526f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xpmhy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jwrpe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5hgiy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d45pk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dh6qy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gmaqi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lmoja")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jyv2a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1aijk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_napg5")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="LilianeClimax" type="AnimatedSprite2D"]
+sprite_frames = SubResource("SpriteFrames_q7npa")
+frame = 15
+frame_progress = 1.0
+offset = Vector2(0, -11)
+script = ExtResource("2")

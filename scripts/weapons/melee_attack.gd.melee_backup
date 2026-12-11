@@ -1,0 +1,100 @@
+extends Node2D
+
+@onready var melee_animation: AnimationPlayer = %MeleeAnimation
+@onready var hitbox: Hitbox = $Hitbox
+@onready var sprite_2d: Sprite2D = $Sprite2D
+
+
+var damage: Damage
+
+func attack(weapon) -> void :
+	sprite_2d.flip_h = false
+	look_at(get_global_mouse_position())
+	var dir = (get_global_mouse_position() - global_position).normalized()
+	if dir.x > 0:
+		scale = Vector2(1, 1)
+	else:
+		scale = Vector2(1, -1)
+	match weapon:
+		"Sword":
+
+			damage = Damage.new()
+			hitbox.damage = damage
+			damage.amount = 20
+			damage.damage_type = Damage.DamageType.MELEE
+			damage.knockback = 200.0
+			damage.direction = dir
+			damage.cri_rate = 1.0 if Game.player_skill.is_power_of_maou_on else 0.1
+			melee_animation.play("attack1")
+			SoundManager.play_sfx("SwordNormal")
+		"Katana":
+
+			damage = Damage.new()
+			hitbox.damage = damage
+			damage.amount = 40
+			damage.damage_type = Damage.DamageType.MELEE
+			damage.knockback = 300.0
+			damage.direction = dir
+			damage.cri_rate = 1.0 if Game.player_skill.is_power_of_maou_on else 0.1
+			melee_animation.play("katana_attack")
+			SoundManager.play_sfx("SwordNormal")
+
+
+
+
+func play_charge_start():
+	pass
+
+func play_charge_loop():
+	rotation = 0
+	scale = Vector2(1, 1)
+	melee_animation.play("charge_loop")
+
+
+func play_weak_slash_attack():
+	sprite_2d.flip_h = get_parent().sprite_2d.flip_h
+	var dir = (get_global_mouse_position() - global_position).normalized()
+	damage = Damage.new()
+	hitbox.damage = damage
+	damage.amount = 70
+	damage.damage_type = Damage.DamageType.MELEE
+	damage.knockback = 400.0
+	damage.direction = dir
+	damage.cri_rate = 1.0 if Game.player_skill.is_power_of_maou_on else 0.1
+	melee_animation.play("charge_skill_weak")
+	var player = get_parent()
+	Game.effect_manager.spawn_roll_smoke_effect(player.global_position, player.sprite_2d.flip_h)
+	SoundManager.play_sfx("SwordSlash")
+
+
+
+func play_slash_attack(is_in_time_stop: bool):
+	sprite_2d.flip_h = get_parent().sprite_2d.flip_h
+	var dir = (get_global_mouse_position() - global_position).normalized()
+	damage = Damage.new()
+	hitbox.damage = damage
+	damage.amount = 100
+	damage.damage_type = Damage.DamageType.MELEE
+	damage.knockback = 400.0
+	damage.direction = dir
+	damage.cri_rate = 1.0 if Game.player_skill.is_power_of_maou_on else 0.1
+	if is_in_time_stop:
+		melee_animation.play("charge_skill_short")
+	else:
+		melee_animation.play("charge_skill")
+	var player = get_parent()
+	Game.effect_manager.spawn_roll_smoke_effect(player.global_position, player.sprite_2d.flip_h)
+	SoundManager.play_sfx("CharSlash")
+
+
+func stop():
+	melee_animation.stop()
+	get_parent().is_in_slash_protection = false
+	$Hitbox / CollisionShape2D.set_deferred("disabled", true)
+	$Hitbox / CollisionShape2D_Skill.set_deferred("disabled", true)
+	$Hitbox / CollisionShape2D_Weak_Skill.set_deferred("disabled", true)
+	rotation = 0
+	scale = Vector2.ONE
+	sprite_2d.flip_h = false
+	hitbox.damage = null
+	hide()

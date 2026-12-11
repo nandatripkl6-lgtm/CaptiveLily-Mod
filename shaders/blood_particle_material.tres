@@ -1,0 +1,17 @@
+[gd_resource type="ParticleProcessMaterial" load_steps=3 format=3 uid="uid://b7gumst8hvgjk"]
+
+[sub_resource type="Curve" id="Curve_lqwg3"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_dbwu6"]
+curve = SubResource("Curve_lqwg3")
+
+[resource]
+particle_flag_disable_z = true
+initial_velocity_max = 200.0
+gravity = Vector3(0, 98, 0)
+scale_min = 0.1
+scale_max = 0.15
+scale_curve = SubResource("CurveTexture_dbwu6")
+color = Color(0.752941, 0, 0, 1)

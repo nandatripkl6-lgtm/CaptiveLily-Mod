@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://dybwuwke1fcar"]
+
+[node name="BossGate" type="AnimatedSprite2D"]

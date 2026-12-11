@@ -1,0 +1,209 @@
+[gd_scene load_steps=31 format=3 uid="uid://dh2urkfvs5pco"]
+
+[ext_resource type="Script" uid="uid://c1wgme2c8yteh" path="res://scripts/character/shop_master.gd" id="1"]
+[ext_resource type="Shader" uid="uid://nxjv12sgo3sp" path="res://shaders/sprite_outline.gdshader" id="2"]
+[ext_resource type="Texture2D" uid="uid://d3g8en1nhetns" path="res://characters/master/shop_master.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bldcl5nvlo4hc" path="res://characters/sister/shop_temp.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://chng5gyvvu26v" path="res://resources/UI/exclamationmark.png" id="5"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4we4d"]
+shader = ExtResource("2")
+shader_parameter/outline_width = 0.0
+shader_parameter/outline_color = Color(1, 1, 1, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_orlyo"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 52, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t04al"]
+atlas = ExtResource("3")
+region = Rect2(52, 0, 52, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ip1ip"]
+atlas = ExtResource("3")
+region = Rect2(104, 0, 52, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_267ed"]
+atlas = ExtResource("3")
+region = Rect2(156, 0, 52, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yx67w"]
+atlas = ExtResource("3")
+region = Rect2(208, 0, 52, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y1qg0"]
+atlas = ExtResource("3")
+region = Rect2(260, 0, 52, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fvcp2"]
+atlas = ExtResource("3")
+region = Rect2(312, 0, 52, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hu4j3"]
+atlas = ExtResource("3")
+region = Rect2(364, 0, 52, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f0yr1"]
+atlas = ExtResource("3")
+region = Rect2(416, 0, 52, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u45p8"]
+atlas = ExtResource("3")
+region = Rect2(468, 0, 52, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uvl1j"]
+atlas = ExtResource("3")
+region = Rect2(520, 0, 52, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1pqep"]
+atlas = ExtResource("3")
+region = Rect2(572, 0, 52, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goh58"]
+atlas = ExtResource("3")
+region = Rect2(624, 0, 52, 51)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4wi61"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_orlyo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t04al")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ip1ip")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_267ed")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yx67w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y1qg0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fvcp2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hu4j3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f0yr1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u45p8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uvl1j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1pqep")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goh58")
+}],
+"loop": false,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_u0avs"]
+shader = ExtResource("2")
+shader_parameter/outline_width = 0.0
+shader_parameter/outline_color = Color(1, 1, 1, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b40ff"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 70, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mhen8"]
+atlas = ExtResource("4")
+region = Rect2(70, 0, 70, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dwyhl"]
+atlas = ExtResource("4")
+region = Rect2(140, 0, 70, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xn8k2"]
+atlas = ExtResource("4")
+region = Rect2(210, 0, 70, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1difr"]
+atlas = ExtResource("4")
+region = Rect2(280, 0, 70, 51)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u0avs"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b40ff")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mhen8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dwyhl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xn8k2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1difr")
+}],
+"loop": false,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u0avs"]
+atlas = ExtResource("5")
+region = Rect2(0, 0, 12, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4we4d"]
+atlas = ExtResource("5")
+region = Rect2(12, 0, 12, 18)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_orlyo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u0avs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4we4d")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[node name="ShopMaster" type="Area2D" node_paths=PackedStringArray("sprite") groups=["shop_master"]]
+script = ExtResource("1")
+sprite = NodePath("AnimatedSprite2D")
+options = []
+metadata/_custom_type_script = "uid://btmqu34lfjigc"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+visible = false
+material = SubResource("ShaderMaterial_4we4d")
+sprite_frames = SubResource("SpriteFrames_4wi61")
+autoplay = "default"
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="."]
+visible = false
+material = SubResource("ShaderMaterial_u0avs")
+position = Vector2(-4, -11)
+rotation = 3.14159
+scale = Vector2(1, -1)
+sprite_frames = SubResource("SpriteFrames_u0avs")
+autoplay = "default"
+
+[node name="ExclamationMark" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(-2, -33)
+sprite_frames = SubResource("SpriteFrames_orlyo")
+autoplay = "default"
+frame_progress = 0.360526

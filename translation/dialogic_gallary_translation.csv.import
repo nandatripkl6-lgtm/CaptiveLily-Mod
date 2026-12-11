@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cbyy0i37klir8"
+
+[deps]
+
+files=["res://translation/dialogic_gallary_translation.en.translation", "res://translation/dialogic_gallary_translation.ja.translation", "res://translation/dialogic_gallary_translation.ko.translation", "res://translation/dialogic_gallary_translation.zh_CN.translation", "res://translation/dialogic_gallary_translation.zh_TW.translation", "res://translation/dialogic_gallary_translation.id.translation"]
+
+source_file="res://translation/dialogic_gallary_translation.csv"
+dest_files=["res://translation/dialogic_gallary_translation.en.translation", "res://translation/dialogic_gallary_translation.ja.translation", "res://translation/dialogic_gallary_translation.ko.translation", "res://translation/dialogic_gallary_translation.zh_CN.translation", "res://translation/dialogic_gallary_translation.zh_TW.translation", "res://translation/dialogic_gallary_translation.id.translation"]
+
+[params]
+
+compress=true
+delimiter=0

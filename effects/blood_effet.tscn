@@ -1,0 +1,155 @@
+[gd_scene load_steps=22 format=3 uid="uid://dki2u5tf1owh7"]
+
+[ext_resource type="Texture2D" uid="uid://dgowci1twjhyy" path="res://weapons_system/blood/BloodFX Batch 2_SpriteSheetRows.png" id="1"]
+[ext_resource type="Script" uid="uid://bfqrakh026a4d" path="res://scripts/effects/blood_effet.gd" id="2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uv7hv"]
+atlas = ExtResource("1")
+region = Rect2(0, 582, 194, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vqnd5"]
+atlas = ExtResource("1")
+region = Rect2(194, 582, 194, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_plsjr"]
+atlas = ExtResource("1")
+region = Rect2(388, 582, 194, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ru1ri"]
+atlas = ExtResource("1")
+region = Rect2(582, 582, 194, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d6cis"]
+atlas = ExtResource("1")
+region = Rect2(776, 582, 194, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jrbe8"]
+atlas = ExtResource("1")
+region = Rect2(970, 582, 194, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bp51o"]
+atlas = ExtResource("1")
+region = Rect2(1164, 582, 194, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1it2b"]
+atlas = ExtResource("1")
+region = Rect2(0, 776, 194, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cqai6"]
+atlas = ExtResource("1")
+region = Rect2(194, 776, 194, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cfemo"]
+atlas = ExtResource("1")
+region = Rect2(388, 776, 194, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ku7sf"]
+atlas = ExtResource("1")
+region = Rect2(582, 776, 194, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7lus7"]
+atlas = ExtResource("1")
+region = Rect2(776, 776, 194, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_733a4"]
+atlas = ExtResource("1")
+region = Rect2(970, 776, 194, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f60vu"]
+atlas = ExtResource("1")
+region = Rect2(0, 970, 194, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sflyl"]
+atlas = ExtResource("1")
+region = Rect2(194, 970, 194, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qakcg"]
+atlas = ExtResource("1")
+region = Rect2(388, 970, 194, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v1ydi"]
+atlas = ExtResource("1")
+region = Rect2(582, 970, 194, 194)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v416j"]
+atlas = ExtResource("1")
+region = Rect2(776, 970, 194, 194)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5m6uo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uv7hv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vqnd5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_plsjr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ru1ri")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d6cis")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jrbe8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bp51o")
+}],
+"loop": false,
+"name": &"large",
+"speed": 24.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1it2b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cqai6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cfemo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ku7sf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7lus7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_733a4")
+}],
+"loop": false,
+"name": &"middle",
+"speed": 24.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f60vu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sflyl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qakcg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v1ydi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v416j")
+}],
+"loop": false,
+"name": &"small",
+"speed": 24.0
+}]
+
+[node name="BloodEffet" type="AnimatedSprite2D"]
+sprite_frames = SubResource("SpriteFrames_5m6uo")
+animation = &"large"
+script = ExtResource("2")
+
+[connection signal="animation_finished" from="." to="." method="_on_animation_finished"]

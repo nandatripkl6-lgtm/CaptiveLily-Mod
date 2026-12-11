@@ -1,0 +1,21 @@
+[gd_resource type="Theme" load_steps=4 format=3 uid="uid://0s2xd0v323lo"]
+
+[ext_resource type="FontFile" uid="uid://wyw82duh2yrq" path="res://resources/fonts/SourceHanSerif-SemiBold.ttc" id="1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gopgf"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6pcm8"]
+
+[resource]
+default_font = ExtResource("1")
+default_font_size = 24
+Button/styles/disabled = SubResource("StyleBoxEmpty_gopgf")
+Button/styles/hover = SubResource("StyleBoxEmpty_6pcm8")
+Button/styles/normal = SubResource("StyleBoxEmpty_gopgf")
+Button/styles/pressed = SubResource("StyleBoxEmpty_gopgf")
+OptionButton/font_sizes/font_size = 18
+PopupMenu/font_sizes/font_size = 18

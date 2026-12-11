@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://pip4nilm1v0g"
+
+[deps]
+
+files=["res://translation/dialogic_character_translations.en.translation", "res://translation/dialogic_character_translations.ja.translation", "res://translation/dialogic_character_translations.ko.translation", "res://translation/dialogic_character_translations.zh_CN.translation", "res://translation/dialogic_character_translations.zh_TW.translation", "res://translation/dialogic_character_translations.id.translation"]
+
+source_file="res://translation/dialogic_character_translations.csv"
+dest_files=["res://translation/dialogic_character_translations.en.translation", "res://translation/dialogic_character_translations.ja.translation", "res://translation/dialogic_character_translations.ko.translation", "res://translation/dialogic_character_translations.zh_CN.translation", "res://translation/dialogic_character_translations.zh_TW.translation", "res://translation/dialogic_character_translations.id.translation"]
+
+[params]
+
+compress=true
+delimiter=0

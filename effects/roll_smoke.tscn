@@ -1,0 +1,105 @@
+[gd_scene load_steps=16 format=3 uid="uid://dr0ff7kd8y2bj"]
+
+[ext_resource type="Texture2D" uid="uid://btaefmy3bd38c" path="res://resources/specialeffects/SmokeFX Pro SpriteSheet 1A-1.png" id="1"]
+[ext_resource type="Script" uid="uid://qasb2bsel5ew" path="res://scripts/effects/roll_smoke.gd" id="2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rm4m8"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cck4h"]
+atlas = ExtResource("1")
+region = Rect2(128, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bh410"]
+atlas = ExtResource("1")
+region = Rect2(256, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3g128"]
+atlas = ExtResource("1")
+region = Rect2(384, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tgre5"]
+atlas = ExtResource("1")
+region = Rect2(512, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_onc01"]
+atlas = ExtResource("1")
+region = Rect2(640, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pbpy5"]
+atlas = ExtResource("1")
+region = Rect2(768, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5rj8b"]
+atlas = ExtResource("1")
+region = Rect2(896, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_10pqq"]
+atlas = ExtResource("1")
+region = Rect2(1024, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_co3l6"]
+atlas = ExtResource("1")
+region = Rect2(1152, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g554m"]
+atlas = ExtResource("1")
+region = Rect2(1280, 0, 128, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qe3di"]
+atlas = ExtResource("1")
+region = Rect2(1408, 0, 128, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_l4xo6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rm4m8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cck4h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bh410")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3g128")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tgre5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_onc01")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pbpy5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5rj8b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_10pqq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_co3l6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g554m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qe3di")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="roll_smoke" type="AnimatedSprite2D"]
+sprite_frames = SubResource("SpriteFrames_l4xo6")
+frame = 11
+frame_progress = 1.0
+offset = Vector2(0, -15)
+script = ExtResource("2")
+
+[connection signal="animation_finished" from="." to="." method="_on_animation_finished"]

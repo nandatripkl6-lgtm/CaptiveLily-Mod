@@ -1,0 +1,285 @@
+﻿"key","en","ja","ko","zh_CN","zh_TW","id"
+"SWITCH","Switch","切替","전환","切换","切換","Ganti"
+"RIFLE","Assault Rifle","アサルトライフル","돌격소총","突击步枪","自動步槍","Assault Rifle"
+"EXECUTE","Execute","とどめを刺す","처형","处决","處決","Execute"
+"VERTICAL_GRIP","Vertical Grip","バーティカルグリップ","수직 손잡이","垂直握把","垂直握把","Vertical Grip"
+"CLUSTER_CORE","Cluster Core","クラスター爆弾コア","집속탄 코어","集束炸弹","集束炸彈","Cluster Core"
+"RANGE","Explosion Radius","爆風範囲","폭발 반경","爆炸半径","爆炸半徑","Explosion Radius"
+"MATTER_CREATION_SPEC","Press [T] during battle to activate for {time} seconds: restore the equipped weapon's ammo to maximum, and ammo will not be consumed for the duration.","戦闘中に [T] を押して発動。{time}秒間、所持武器の弾薬を最大まで回復し、効果時間中は弾薬を消費しない。","전투 중 [T]를 눌러 발동. {time}초간 소지 무기의 탄약을 최대치로 회복하고, 지속 시간 동안 탄약을 소모하지 않는다.","战斗中按下 [T] 激活后持续{time}秒：将所持武器弹药恢复至最大值，并在持续时间内不会消耗弹药。","戰鬥中按下 [T] 啟動後持續{time}秒：將所持武器彈藥恢復至最大值，並在持續時間內不會消耗彈藥。","Tekan [T] saat bertarung untuk mengaktifkan selama {time} detik: memulihkan amunisi senjata yang dipakai hingga penuh, dan amunisi tidak akan berkurang selama durasi berlangsung."
+"ROCKETLAUNCHER","Rocket Launcher","ロケットランチャー","로켓런처","火箭筒","火箭筒","Rocket Launcher"
+"RESOLUTION","Resolution","解像度","해상도","分辨率","解析度","Resolusi"
+"BULLET_SPLIT","Bullet Split","弾分裂","탄환 분열","子弹分裂","子彈分裂","Bullet Split"
+"HEAVY_ROUND","Heavy Round","ヘビィ弾","중형 탄환","重型弹","重型彈","Heavy Round"
+"HOLY_WATER_NOA_DES","Holding the bottle, one can still feel a faint warmth.","瓶を握ると、まだわずかな温もりが感じられる。","병을 쥐면 아직 약간의 온기가 느껴진다.","握住瓶身，还能感受到些许温热。","握住瓶身，還能感受到些許溫熱。","Saat menggenggam botolnya, kehangatan lembut masih terasa."
+"EXIT","Exit","終了","종료","退出","退出","Keluar"
+"SAFE_HOUSE","Safe House","セーフハウス","안전한 집","安全屋","安全屋","Tempat Berlindung"
+"FULLSCREEN","Fullscreen","フルスクリーン","전체 화면","全屏","全螢幕","Layar Penuh"
+"REVOLVER","Revolver","リボルバー","리볼버","左轮手枪","左輪手槍","Revolver"
+"UPGRA","Upgrade","強化","업그레이드","升级","升級","Tingkatkan"
+"LAW_OF_TIME_DES","The strongest among mortals, bearer of the law's dominion.
+When she raises her weapon, the flow of the world ceases.
+All creation falls into silence, yet her will alone strides forward.","法則の力を掌握せし、人の世における最強の戦乙女。
+彼女が武器を掲げた瞬間、世界の流れは停滞する。
+万物は死寂に沈み、ただ彼女の意志のみが歩みを続ける。","법칙의 힘을 지닌 인간 최강의 전사.
+그녀가 무기를 들어 올리는 순간, 세계의 흐름은 정지한다.
+만물이 정적에 잠기고, 오직 그녀의 의지만이 앞으로 나아간다.","掌控法则之力的人类最强女武神。
+当她举起武器的那一瞬，世界的流动停滞。
+万物陷入死寂，唯有她的意志仍在前行。","掌控法則之力的人類最強女武神。
+當她舉起武器的那一瞬，世界的流動停滯。
+萬物陷入死寂，唯有她的意志仍在前行。","Yang terkuat di antara manusia fana, pemegang kekuasaan atas hukum.
+Saat ia mengangkat senjatanya, aliran waktu dunia terhenti.
+Seluruh ciptaan jatuh dalam keheningan, namun kehendaknya seorang diri terus melangkah maju."
+"GAME_SAVED","Game Saved","セーブしました","저장되었습니다","游戏已保存","遊戲已儲存","Permainan Disimpan"
+"CLEAR_GAME_TEXT","Your current game progress will be cleared, and the game will start from the beginning.
+Unlocked gallery content will not be cleared.","現在のゲーム進行状況が削除され、最初からプレイすることになります。
+※回想ルームで解放した内容は削除されません。","현재 게임 진행 상황이 삭제되며, 처음부터 다시 시작하게 됩니다.
+※ 회상 모드에서 해금한 콘텐츠는 삭제되지 않습니다.","当前游戏进度将被清除，并重新开始游戏。
+※已解锁的回想内容不会被清除。","目前的遊戲進度將被清除，並從頭開始遊戲。
+※已解鎖的回想內容不會被清除。","Progres permainan saat ini akan dihapus, dan permainan akan dimulai dari awal.
+Konten galeri yang sudah terbuka tidak akan terhapus."
+"AT_ACTION","Action","アクション","액션","枪机","槍機","Aksi"
+"AT_GRIP","Grip","グリップ","그립","握把","握把","Grip"
+"TALK","Talk","会話","대화","对话","對話","Bicara"
+"RECOIL_STRENGTH","Recoil Strength","反動","반동","后坐力","後座力","Recoil Strength"
+"CONFIRM_BACK_TO_TITLE","Return to the title screen? Any unsaved progress will be lost.","タイトル画面に戻りますか？未保存の進行状況は失われます。","타이틀 화면으로 돌아가시겠습니까? 저장되지 않은 진행 상태는 사라집니다.","要返回标题界面吗？未保存的进度将会丢失。","要返回標題畫面嗎？未保存的進度將會丟失。","Kembali ke layar judul? Progres yang belum disimpan akan hilang."
+"TOUCH","Touch","タッチ","터치","触碰","觸碰","Sentuh"
+"OLD_PENDANT_DES","An ancient pendant, shaped like a teardrop.
+Its origin remains unknown, its purpose forever obscured.","涙の雫のような形をした、古の首飾り。
+その来歴を知る者はおらず、その用途も未だ解かれていない。","고대의 펜던트, 눈물방울과 같은 형태를 하고 있다.
+그 기원은 아무도 알지 못하며, 그 용도 또한 베일에 싸여 있다.","一枚古老的吊坠，整体呈泪滴之形。
+其来历无人知晓，用途亦无从探明。","一枚古老的墜飾，整體呈淚滴之形。
+其來歷無人知曉，其用途亦無從探明。","Liontin kuno berbentuk tetesan air mata.
+Asal-usulnya tidak diketahui, dan tujuannya selamanya tersembunyi."
+"EXTENDED_TUBE","Extended Tube","延長ショットガンチューブ","연장 탄관","延长弹管","延長彈管","Tabung Magazen Panjang"
+"QUICK_MAG","Quick Mag","クイックマグ","퀵 탄창","快装弹匣","快裝彈匣","Quick Mag"
+"PUMP_ACCELERATOR","Pump Accelerator","ポンプアシスト","펌프 가속기","泵动加速器","泵動加速器","Akselerator Pompa"
+"CHARGE_ATTACK_HINT","Hold to perform a charged attack. Can parry projectiles.","長押しで溜め攻撃ができ、飛び道具を弾き返せる。","길게 누르면 차지 공격을 할 수 있으며, 투사체를 튕겨낼 수 있다.","长按可进行蓄力攻击，可弹反投掷物。","長按可進行蓄力攻擊，可彈反投擲物。","Tahan untuk melakukan serangan charge. Dapat menangkis proyektil."
+"WEAPON","Weapon","武器","무기","武器","武器","Weapon"
+"ENTER","Enter","入る","들어가기","进入","進入","Masuk"
+"CLEAR_GAME_CONFIRM_TEXT","This will permanently clear your current game progress. This action cannot be undone. Are you sure you want to continue?","現在のゲーム進行を完全に削除します。この操作は元に戻せません。本当にゲーム進行をクリアしますか？","현재 게임 진행 상황을 완전히 삭제합니다. 이 작업은 되돌릴 수 없습니다. 정말로 게임 진행을 삭제하시겠습니까?","此操作将永久清除当前的游戏进度，且无法复原。确定要清除游戏进度吗？","此操作將永久清除目前的遊戲進度，且無法復原。確定要清除遊戲進度嗎？","Ini akan menghapus progres permainan saat ini secara permanen. Tindakan ini tidak dapat dibatalkan. Yakin ingin melanjutkan?"
+"C_CANCEL","Cancel","キャンセル","취소","取消","取消","Batal"
+"LEAVE_SAFE_HOUSE","Leave Safe House","セーフハウスを出る","안전한 집 나가기","离开安全屋","離開安全屋","Tinggalkan Tempat Berlindung"
+"SMG","SMG","サブマシンガン","기관단총","冲锋枪","衝鋒槍","SMG"
+"SHARD_CORE_ENHANCER","Shard Core Enhancer","破片コア増幅器","파편 코어 증폭기","破片增强芯","破片增強芯","Shard Core Enhancer"
+"EXTENDED_MAG","Extended Magazine","拡張マガジン","확장 탄창","扩容弹匣","擴容彈匣","Extended Magazine"
+"INVENTORY","Inventory","アイテム欄","인벤토리","物品栏","物品欄","Inventaris"
+"RAPID_TRIGGER","Rapid Trigger","高速トリガー","고속 트리거","快速扳机","快速扳機","Pelatuk Cepat"
+"AT_CRITICAL","Critical","クリティカル","치명타","暴击","暴擊","Critical"
+"SPEEDLOADER_DESC","Loads all rounds at once","一度に全弾を装填する","한 번에 모든 탄환을 장전","一次性装填全部子弹","一次性裝填全部子彈","Memuat seluruh peluru sekaligus"
+"EQUIP","Equip","装備","장착","装备","裝備","Pasang"
+"MAX_CARRY_AMMO","Max Carry Ammo","最大所持弾数","최대 휴대 탄약 수량","最大携带弹药","最大攜帶彈藥","Max Carry Ammo"
+"PISTOL","Pistol","ピストル","권총","手枪","手槍","Pistol"
+"EXTENDED_SNIPER_MAG","Extended Sniper Mag","拡張スナイパーマガジン","스나이퍼 확장 탄창","狙击扩容弹匣","狙擊擴容彈匣","Extended Sniper Mag"
+"HOLY_WATER_DES","A holy water crafted by Sister Noa, a transparent liquid of pale yellow hue.
+It contains sacred magic that heals wounds and restores fatigue.","シスターノアによって作られた聖水。淡い黄色の透明な液体である。
+その中に宿る神聖な魔力は、傷と疲労を癒す力を持つ。","수녀 노아가 만든 성수로, 엷은 노란빛의 투명한 액체이다.
+그 안에 깃든 신성한 마력은 상처와 피로를 치유한다.","由修女诺亚制作的圣水，呈淡黄色的透明液体。
+其中蕴含的神圣魔力，能修复伤口与疲惫。","由修女諾亞製作的聖水，呈淡黃色的透明液體。
+其中蘊含的神聖魔力，能修復傷口與疲憊。","Air suci yang diracik oleh Biarawati Noa, cairan bening berwarna kuning pucat.
+Mengandung sihir suci yang menyembuhkan luka dan memulihkan kelelahan."
+"EYE_OF_INSIGHT_DES","Some say those eyes can pierce through fate itself.
+When the body slips past a fatal strike in a single instant, death falls upon the foe instead.
+Whomever is caught within that gaze, near or far, is already marked with the brand of their end.","あの双眸は、運命すら見通すと語られる。
+刹那にして必滅の一撃をかわしたとき、死は敵へと降りかかる。
+その視線に捕らえられし者は、遠かれ近かれ、すでに終焉の烙印を刻まれている。","그 눈은 운명을 꿰뚫어 본다고 전해진다.
+찰나에 필멸의 일격을 피하는 순간, 죽음은 적에게 내려앉는다.
+그 시선에 사로잡힌 자는, 가까이 있든 멀리 있든 이미 종말의 낙인이 새겨진 것이다.","有人说，那双眼睛能洞悉命运。
+当身形在刹那间避开必死之击，死亡便随之降临在敌人身上。
+被注视者，无论远近，皆已被刻下终焉的烙印。","有人說，那雙眼能洞悉命運。
+當身形在瞬息間閃過必死的一擊，死亡便會降臨於敵身。
+被其凝視之人，無論遠近，皆已烙下終焉的印記。","Konon mata itu mampu menembus takdir itu sendiri.
+Ketika tubuh lolos dari serangan mematikan dalam sekejap, kematian justru berbalik menimpa musuh.
+Siapa pun yang tertangkap dalam tatapan itu, dekat maupun jauh, telah ditandai dengan segel ajalnya."
+"LANGUAGE","Language","言語","언어","语言","語言","Bahasa"
+"DAMAGE","Damage","ダメージ","피해","伤害","傷害","Damage"
+"KNOCKBACK","Knockback","ノックバック","넉백","击退","擊退","Knockback"
+"ATTACHMENT","Attachment","アタッチメント","부착물","配件","配件","Modifikasi Senjata"
+"AUTO_BURST_UNIT","Auto Burst Unit","速射モジュール","자동 점사 모듈","速射模组","速射模組","Unit Tembak Beruntun"
+"LEVEL","Level","レベル","레벨","等级","等級","Level"
+"BLESSING_OF_THE_ANGEL","Blessing of the Angel","天使の祝福","천사의 축복","天使祝福","天使祝福","Berkah Malaikat"
+"LAW_OF_TIME_SPEC","Press [E] during battle to activate for {time} seconds: time is stopped, and charged melee attacks are released instantly without consuming charge time.","戦闘中に [E] を押して発動。{time}秒間、時間が停止し、近接の溜め攻撃は溜め時間を消費せず即座に放てる。","전투 중 [E]를 눌러 발동. {time}초간 시간이 정지하며, 근접 차지 공격은 시간을 소모하지 않고 즉시 발동된다.","战斗中按下 [E] 激活后持续{time}秒：暂停时间，近战蓄力攻击无需消耗时间立刻释放。","戰鬥中按下 [E] 啟動後持續{time}秒：暫停時間，近戰蓄力攻擊無需消耗時間立刻釋放。","Tekan [E] saat bertarung untuk mengaktifkan selama {time} detik: waktu terhenti, dan serangan jarak dekat charge langsung dilepaskan seketika tanpa waktu pengisian."
+"C_OK","OK","はい","확인","确定","確定","OK"
+"AP_CORE_ROUND","AP Core Round","鋼芯徹甲弾","강심 관통탄","钢芯穿甲弹","鋼芯穿甲彈","AP Core Round"
+"SPLIT_SHOT_MODULE","Split Shot Module","分裂弾モジュール","분열탄 모듈","分裂弹模块","分裂彈模組","Modul Tembakan Terpecah"
+"GRENADE","Grenade","グレネード","수류탄","手榴弹","手榴彈","Grenade"
+"SNIPER","Sniper Rifle","スナイパーライフル","저격소총","狙击步枪","狙擊步槍","Sniper Rifle"
+"MAGAZINE_SIZE","Magazine Size","装弾数","탄창 용량","弹药容量","彈藥容量","Magazine Size"
+"TIMES","Explosion Count","爆発回数","폭발 횟수","爆炸次数","爆炸次數","Explosion Count"
+"VOICE","Voice","ボイス","음성","语音","語音","Suara"
+"EVELYN_PENDANT_DES","An ancient pendant, shaped like a teardrop.
+Once worn by the first Valkyrie, Evelyn.
+Within the jewel dwells the law of time itself, granting its bearer passage through the river of eternity.","古の首飾り。全体は涙の雫のような形をしている。
+それは初代の戦乙女、イヴリンが身につけていたもの。
+宝石には「時の理」が宿り、持ち主を時の奔流へと導く力を秘めている。","고대의 펜던트, 눈물방울과 같은 형태를 하고 있다.
+이는 초대 여전사 이브린이 몸에 지녔던 것이다.
+보석 안에는 시간의 법칙이 깃들어 있으며, 착용자에게 시간을 가로지르는 힘을 부여한다.","一枚古老的吊坠，整体呈泪滴之形。
+是初代女武神艾芙琳所佩之物。
+宝石中蕴含着着时间法则之力，可助佩戴者穿梭于时间长河之中。","一枚古老的墜飾，整體呈淚滴之形。
+此乃初代女武神艾芙琳所佩之物。
+寶石之中蘊含着時間法則之力，可引領佩戴者穿梭於無盡時河。","Liontin kuno berbentuk tetesan air mata.
+Pernah dikenakan oleh Valkyrie pertama, Evelyn.
+Di dalam permata ini bersemayam hukum waktu itu sendiri, memberi pemiliknya jalan melintasi sungai keabadian."
+"VALUABLES","Valuables","貴重品","귀중품","贵重品","貴重品","Barang Berharga"
+"SKILLS","Skills","スキル","스킬","技能","技能","Skills"
+"BACK_TO_TITLE","Back to Title","タイトルへ戻る","타이틀로 돌아가기","返回标题","返回標題","Kembali ke Judul"
+"AT_MAGAZINE","Magazine","マガジン","탄창","弹匣","彈匣","Magazine"
+"PENETRATION","Penetration","貫通力","관통력","穿透","穿透","Penetration"
+"CRITICAL_RATE","Critical Rate","クリティカル率","치명타 확률","暴击率","暴擊率","Critical Rate"
+"VIEW","View","確認","확인","查看","檢視","Lihat"
+"ATTACHMENT_REPLACE_CONFIRM","Unequip from {weapon} and equip it?","「{weapon}」から外して装備しますか？","현재 {weapon}에 장착 중입니다. 해제하고 장착할까요?","该配件已装备在「{weapon}」，是否卸下并装备？","該配件已裝備在「{weapon}」，是否卸下並裝備？","Lepas dari {weapon} dan pasang ke senjata ini?"
+"INTERACT","Interact","インタラクト","상호작용","互动","互動","Interaksi"
+"REFILL_AMMO","Refill Ammo","弾薬補充","탄약 보급","补充弹药","補充彈藥","Refill Ammo"
+"POWER_OF_MAOU_SPEC","Press [Q] during battle to activate for {time} seconds: become invincible, and all melee attacks will critically strike.","戦闘中に [Q] を押して発動。{time}秒間、無敵状態となり、近接攻撃が必ずクリティカルになる。","전투 중 [Q]를 눌러 발동. {time}초간 무적 상태가 되며, 근접 공격이 반드시 치명타가 된다.","战斗中按下 [Q] 激活后持续{time}秒：无敌，并且近战攻击必定暴击。","戰鬥中按下 [Q] 啟動後持續{time}秒：無敵，且近戰攻擊必定暴擊。","Tekan [Q] saat bertarung untuk mengaktifkan selama {time} detik: menjadi kebal serangan, dan semua serangan jarak dekat menghasilkan serangan kritis."
+"LAW_OF_TIME","Law of Time","時の法則","시간의 법칙","时间法则","時間法則","Hukum Waktu"
+"LONGSWORD","Longsword","ロングソード","롱소드","长剑","長劍","Longsword"
+"CLEAR_GAME_PROGRESS","Clear Game Progress","ゲーム進行をクリア","게임 진행 삭제","清除游戏进度","清除遊戲進度","Hapus Progres Game"
+"FIRE_RATE","Fire Rate","連射速度","연사 속도","射速","射速","Fire Rate"
+"SLEEP_SAVE","Sleep(Save)","眠る(セーブ)","잠자기(저장)","睡觉(保存)","睡覺(保存)","Tidur (Simpan)"
+"LILIANE_RING_DES","A ring imbued with the power of space by the Demon King Liliane.
+When the wearer is on the brink of death, they are transported to a predetermined location.","魔王リリアンヌが空間の力を注ぎ込んだ指輪。
+装着者が死の間際に達した時、あらかじめ設定された場所へ転送される。","마왕 리리안느가 공간의 힘을 주입한 반지이다.
+착용자가 죽음에 임박했을 때, 미리 지정된 장소로 전송된다.","由魔王莉莉安娜注入了空间之力的指环。
+当佩戴者濒临死亡时，会被传送回事先设定的地点。","由魔王莉莉安娜注入空間之力的指環。
+當佩戴者瀕臨死亡時，會被傳送回事先設定的地點。","Cincin yang dialiri kekuatan ruang oleh Raja Iblis Liliane.
+Saat pemakainya berada di ambang kematian, ia akan dipindahkan ke lokasi yang telah ditentukan."
+"BLESSING_OF_THE_ANGEL_DES","This is the one prayer a cleric may offer in her lifetime.
+She kindles her own soul as a flame, driving away the shadow of death for another.
+In that fleeting moment, a miracle descends like an angel's blessing, lifting life anew.","これは聖職者が生涯にただ一度だけ捧げられる祈り。
+彼女は己の魂を灯火とし、他者の死の影を払いのける。
+その刹那の奇跡は、まるで天使の祝福が降り注ぎ、命を再び支えるかのようである。","이는 성직자가 평생 단 한 번 바칠 수 있는 기도.
+그녀는 자신의 영혼을 등불로 삼아, 타인의 죽음의 그림자를 몰아낸다.
+그 순간의 기적은 마치 천사의 축복이 내려와 생명을 다시 떠받치는 듯하다.","这是圣职者一生仅能献出的祈祷。
+她以自身灵魂为灯火，为他人驱散死亡的阴影。
+那一瞬的奇迹，如同天使降下的祝福，将生命再度托起。","這是聖職者一生僅能奉獻的一次祈禱。
+她以自身靈魂為燈火，為他人驅散死亡的陰影。
+那一瞬的奇蹟，宛如天使降下的祝福，再度托起生命。","Inilah satu-satunya doa yang boleh dipanjatkan seorang rohaniwati seumur hidupnya.
+Ia menyalakan jiwanya sendiri bagai nyala api, mengusir bayangan kematian demi orang lain.
+Dalam sekejap yang fana itu, keajaiban turun bagai berkah malaikat, membangkitkan kehidupan baru."
+"SHOTGUN","Shotgun","ショットガン","산탄총","霰弹枪","霰彈槍","Shotgun"
+"MUZZLE_VELOCITY","Muzzle Velocity","初速","총구 속도","枪口初速","槍口初速","Muzzle Velocity"
+"RECOLLECTION","Recollection","回想","회상","回想","回想","Kenangan"
+"PRECISION_OPTICS","Precision Optics","高精度スコープ","정밀 조준경","精密瞄镜","精密瞄鏡","Optik Presisi"
+"OLD_PENDANT","Old Pendant","古びたペンダント","낡은 펜던트","古朴的吊坠","古樸的吊墜","Liontin Tua"
+"VALETTE_KATANA_DES","Once belonged to the third Valkyrie.
+Its scabbard is worn with age, yet the blade remains keen.
+As if it still waits for the moment it will be wielded once more.","かつて三代目戦乙女が佩いた刀。
+鞘は古びているが、刃は今なお冴え渡る。
+再び握られる時を、今も待っているかのようだ。","한때 세 번째 여전사가 지녔던 검.
+검집은 낡았으나, 칼날은 여전히 날카롭다.
+마치 다시 손에 쥐어질 순간을 기다리는 듯하다.","曾属于三代女武神的刀。
+刀鞘陈旧，刀锋却依旧锋利。
+仿佛仍在等待再次被握起的那一刻。","曾屬於三代女武神的刀。
+刀鞘陳舊，然刀鋒依舊鋒利。
+彷彿仍在等待再次被握起的那一刻。","Pernah menjadi milik Valkyrie ketiga.
+Sarungnya telah usang dimakan usia, namun bilahnya tetap tajam.
+Seolah masih menanti saat untuk kembali diayunkan."
+"HIGH_IMPACT_FILLER","High Impact Filler","高威力炸薬フィラー","고충격 충전제","烈爆填料","烈爆填料","Isian Daya Hantam Tinggi"
+"COMPATIBLE_WEAPONS","Compatible Weapons","対応武器","적용 무기","适用武器","適用武器","Senjata yang Kompatibel"
+"DEPART","Depart","出発","출발","出发","出發","Berangkat"
+"EYE_OF_INSIGHT_SPEC","Requires a revolver to be equipped. After performing a Perfect Dodge, enter ""Eye of Insight"".
+In this state, enemies can be marked and then shot one by one with the revolver, dealing critical damage.","リボルバーを装備している必要がある。パーフェクト回避を発動すると、「洞察の眼」状態に入る。
+この状態では敵をマーキングし、その後リボルバーで一体ずつ射撃してクリティカルダメージを与える。","리볼버를 장비해야 한다. 완벽 회피 발동 후 「통찰의 눈」 상태에 들어간다.
+이 상태에서 적을 지정한 뒤, 리볼버로 하나씩 사격하여 치명타 피해를 준다.","需要装备左轮手枪。触发完美闪避后，进入「洞察之眼」状态。
+在该状态下可标记敌人，随后以左轮手枪逐一射击，造成暴击伤害。","需要裝備左輪手槍。觸發完美閃避後，進入「洞察之眼」狀態。
+在此狀態下可標記敵人，隨後以左輪手槍逐一射擊，造成暴擊傷害。","Memerlukan revolver yang terpasang. Setelah melakukan Penghindaran Sempurna, memasuki status ""Mata Penembus Takdir"".
+Dalam status ini, musuh dapat ditandai lalu ditembak satu per satu dengan revolver dan menghasilkan damage kritis."
+"NEW_GAME","New Game","始めから","새 게임","新游戏","新遊戲","Permainan Baru"
+"CONTINUE_GAME","Continue","続きから","계속하기","继续游戏","繼續遊戲","Lanjutkan"
+"UNOWNED","Unowned","未所持","미소유","未拥有","未擁有","Belum Dimiliki"
+"GO_TO_START_ROOM","Go to the starting room?","最初の部屋へ移動しますか？","처음 방으로 이동하시겠습니까?","要前往最初的房间吗？","要前往最初的房間嗎？","Pergi ke ruang awal?"
+"SPEED_LOADER","Speed Loader","スピードローダー","속사 로더","快速装弹器","快速裝彈器","Speed Loader"
+"BODY_OF_PLUNDER_DES","This body holds no power of its own.
+Only by forging bonds with others can their souls be mirrored, their strength taken.
+Yet the strength gained is never truly one's own—like a wavering flame, it fades in an instant.","この身には、本来の力など存在しない。
+ただ他者と契約を結ぶことで、その魂を映し、その力を奪う。
+だが得られた力は己のものにはならず、揺らめく炎のように、刹那のうちに消え去る。","이 육신에는 본디 힘이라 불릴 것이 없다.
+타인과의 계약을 맺을 때만, 그들의 영혼을 비추어 힘을 빼앗을 수 있다.
+그러나 얻은 힘은 끝내 자신의 것이 되지 못하고, 흔들리는 불꽃처럼 순간에 사라진다.","此身，并无属于自身的力量。
+唯有与他者缔结契约，方能映照其魂，夺取其力。
+所得之力，终究非为己有，仅如摇曳的火焰，转瞬即逝。","此身，本無屬己之力。
+唯有與他者締結契約，方能映照其魂，奪取其能。
+所得之力，終究非為己有，僅如搖曳火焰，轉瞬即逝。","Tubuh ini tidak memiliki kekuatan sendiri.
+Hanya dengan menjalin ikatan dengan orang lain jiwa mereka dapat dicerminkan, dan kekuatannya direnggut.
+Namun kekuatan yang diperoleh tidak pernah benar-benar menjadi miliknyabagai nyala api yang goyah, ia padam dalam sekejap."
+"BUY","Buy","購入","구매","购买","購買","Beli"
+"GRENADELAUNCHER","Grenade Launcher","グレネードランチャー","유탄 발사기","榴弹发射器","榴彈發射器","Grenade Launcher"
+"MATTER_CREATION","Matter Creation","物質創造","물질 창조","物质创造","物質創造","Penciptaan Materi"
+"EYE_OF_INSIGHT","Eye of Insight","洞察の眼","통찰의 눈","洞察之眼","洞察之眼","Mata Penembus Takdir"
+"GO_TO_BATTLE_AREA","Proceed to the battle area?","戦闘エリアへ向かいますか？","전투 지역으로 이동하시겠습니까?","要前往战斗区域吗？","要前往戰鬥區域嗎？","Lanjut ke area pertempuran?"
+"DESCRIPTION","Description","説明","설명","说明","說明","Deskripsi"
+"PASSIVE_SKILL","Passive Skill","パッシブスキル","패시브 스킬","被动技能","被動技能","Passive Skill"
+"OPEN","Open","開ける","열기","打开","打開","Buka"
+"POWER_OF_MAOU_DES","The noble and solitary king, though chained within the abyss and stripped of former might, loses neither majesty nor grace.
+When her magic is awakened, it swells into a storm that devours all.
+Blades rend the fabric of space—each strike a proclamation of inevitable death.","高貴にして孤独なる王。深淵に囚われ、かつての権能を失おうとも、その威圧と優雅は揺るがない。
+魔力が呼び覚まされた時、それはすべてを呑み込む嵐と化す。
+刃は空間を裂き、ひと振りごとに死刑を告げる。","고귀하고도 고독한 왕. 비록 심연에 구속되고 옛 권능을 잃었을지라도, 위압과 우아함은 잃지 않는다.
+마력이 깨어나는 순간, 그것은 모든 것을 휩쓰는 폭풍으로 변한다.
+칼날은 공간을 찢으며, 일격마다 사형을 선고한다.","高贵而孤独的王，即便被囚于深渊，失去了昔日的权能，却仍不失威压与优雅。
+当魔力被唤醒，化作席卷的风暴。
+刀刃撕裂空间，每一击皆是死刑的宣告。","高貴而孤獨的王，即便被囚於深淵，失去了昔日的權能，卻仍不失威壓與優雅。
+當魔力被喚醒，便化作席捲一切的風暴。
+刀刃撕裂空間，每一擊皆是死刑的宣告。","Raja yang agung nan kesepian, meski terbelenggu di jurang kelam dan kehilangan kekuatan lamanya, tidak kehilangan wibawa maupun keanggunannya.
+Saat sihirnya bangkit, ia membuncah menjadi badai yang melahap segalanya.
+Bilah pedang merobek tatanan ruangsetiap tebasan adalah maklumat kematian yang tak terelakkan."
+"RESUME","Resume","ゲームに戻る","게임으로 돌아가기","回到游戏","返回遊戲","Lanjutkan"
+"HEART_CONTAINER","Heart Container","心の器","하트 컨테이너","心形容器","心形容器","Wadah Hati"
+"PRESS_F","[F] Continue","[F] 続ける","[F] 계속","[F] 继续","[F] 繼續","[F] Lanjutkan"
+"SAFE_HOUSE_LEVEL","Safe House Floor {level}","セーフハウス 第{level}層","안전한 집 {level}층","安全屋 第{level}层","安全屋 第{level}層","Tempat Berlindung Lantai {level}"
+"HEART_CONTAINER_DES","A crimson vessel, as if a foreign heart beats within.
+When touched by the palm, one can feel a faint, warm pulse.
+—A material required to increase maximum vitality.","血のように紅い器。まるで見知らぬ心臓がその中で脈打っているかのようだ。
+掌を近づければ、微かに温かい鼓動を感じることができる。
+――最大体力上限を高めるために必要な素材。","핏빛 그릇, 마치 이질적인 심장이 그 안에서 뛰고 있는 듯하다.
+손바닥을 가까이 대면, 희미하고 따스한 맥동이 느껴진다.
+――최대 생명력을 높이기 위해 필요한 재료.","血红色的器皿，仿佛在其中跳动着一颗陌生的心脏。
+手掌贴近时，会感到微弱而温热的律动。
+——提升最大生命值上限所需的材料。","血紅色的器皿，仿佛其中跳動著一顆陌生的心臟。
+手掌貼近時，能感受到微弱而溫熱的律動。
+——提升最大生命值上限所需的材料。","Wadah merah tua, seolah jantung asing berdetak di dalamnya.
+Saat disentuh telapak tangan, terasa denyut hangat yang samar.
+Bahan yang diperlukan untuk meningkatkan vitalitas maksimum."
+"GO_TO_FINAL_BATTLE","Proceed to the final battle?","最後の戦いへ向かいますか？","마지막 전투로 이동하시겠습니까?","要前往最后的战斗吗？","要前往最後的戰鬥嗎？","Lanjut ke pertempuran terakhir?"
+"RIGHT_PAUSE","Pause","一時停止","일시정지","暂停","暫停","Jeda"
+"SHOP","Shop","ショップ","상점","商店","商店","Toko"
+"LILIANE_RING","Liliane's Ring","リリアンヌの指輪","릴리안의 반지","莉莉安娜的指环","莉莉安娜的指環","Cincin Liliane"
+"POWER_OF_MAOU","Power of Maou","魔王の力","마왕의 힘","魔王之力","魔王之力","Kekuatan Raja Iblis"
+"HEAL","Heal","回復","회복","治疗","治療","Heal"
+"START3","If you wish to return to your original world… fulfill your mission…","元の世界へ帰りたければ……使命を果たしなさい……","원래 세계로 돌아가고 싶다면…… 사명을 완수하여라……","若想回到原来的世界……就完成你的使命……","若想回到原來的世界……就完成你的使命……","Jika kau ingin kembali ke duniamu semula selesaikan misimu"
+"LEFT_ACCELERATE","Speed Up","加速","가속","加速","加速","Percepat"
+"START2","That… is the mission for which you were summoned…","それが……召喚された貴方の使命……","그것이…… 소환된 너에게 주어진 사명이다……","这就是……你被召唤到此地的使命……","這就是……你被召喚到此地的使命……","Itulah misi yang membuatmu dipanggil ke dunia ini"
+"START1","Save… the one who is imprisoned…","囚われし者を……救いなさい……","사로잡힌 자를…… 구하여라……","去……救出那被囚之人……","去……救出那被囚之人……","Selamatkan dia yang terkurung"
+"BODY_OF_PLUNDER","Body of Plunder","略奪の体","약탈의 육신","掠夺之体","掠奪之體","Tubuh Perampas"
+"MELEE_WEAPON","Melee Weapon","近接武器","근접 무기","近战武器","近戰武器","Melee Weapon"
+"EVELYN_PENDANT","Evelyn's Pendant","イヴリンのペンダント","이브린의 펜던트","艾芙琳的吊坠","艾芙琳的吊墜","Liontin Evelyn"
+"PENETRATOR_ROUND","Penetrator Round","貫通弾","관통탄","穿透弹","穿透彈","Penetrator Round"
+"DENSE_PELLET_LOAD","Dense Pellet Load","鋼球強化ペレット弾","강화 산탄","钢珠强化弹","鋼珠強化彈","Muatan Gotri Padat"
+"BACK","Back","戻る","뒤로가기","返回","返回","Kembali"
+"HOLY_WATER","Noa's Holy Water","ノアの聖水","노아의 성수","诺亚的圣水","諾亞的聖水","Air Suci Noa"
+"BLESSING_OF_THE_ANGEL_SPEC","Upon death, instantly revive with full health.","死亡した時、その場で最大体力まで即座に回復する。","사망 시, 즉시 최대 체력으로 회복된다.","死亡时，立即恢复至最大生命值。","死亡時，立即回復至最大生命值。","Saat mati, langsung bangkit kembali dengan HP penuh."
+"BODY_OF_PLUNDER_SPEC","By engaging in physical union with a maiden, a part of her ability can be copied.","異性との肉体的な交わりによって、相手の能力の一部を複製することができる。","이성과의 육체적 결합을 통해 상대의 능력 일부를 복제할 수 있다.","通过与异性进行肉体交合，可复制对方一部分能力。","透過與異性進行肉體交合，可複製對方一部分能力。","Dengan menjalin penyatuan fisik bersama seorang gadis, sebagian kemampuannya dapat disalin."
+"SETTINGS","Settings","設定","설정","设置","設定","Pengaturan"
+"ACTIVE_SKILL","Active Skill","アクティブスキル","액티브 스킬","主动技能","主動技能","Active Skill"
+"AT_AMMO","Ammo","弾薬","탄약","弹药","彈藥","Ammo"
+"VALETTE_KATANA","Valette's Katana","ヴァレットの刀","발레트의 카타나","瓦蕾特的刀","瓦蕾特的刀","Katana Valette"
+"RELOAD_TIME","Reload Time","リロード時間","재장전 시간","换弹时间","換彈時間","Reload Time"
+"REMOVE","Remove","外す","해제","卸下","卸下","Lepas"
+"MATTER_CREATION_DES","The ancient principle of transmuting stone to gold—some call it a forbidden art.
+Yet she claims it to be nothing more than an extension of knowledge, the ultimate form of alchemy.
+So long as the raw essence and structure are known, the void itself may be given form.","古の「黄金錬成」の理。禁忌と呼ぶ者もいる。
+だが彼女に言わせれば、それは知識の延長にすぎず、錬金術の究極形態である。
+原料と構造さえ知れば、虚無をも実体へと変えることができる。","고대의 '금석술'의 이치, 어떤 이는 그것을 금기로 부른다.
+그러나 그녀는 그것이 단지 지식의 연장이며 연금술의 궁극적 형태라 말한다.
+원료와 구조만 알면, 무(無)조차 실체로 굳어지게 할 수 있다.","古老的“点石成金”之理，亦有人称之为禁忌。
+但她却说这不过是知识的延伸，炼金术的终极形态。
+只要知晓原料与结构，便能令虚无凝为实质。","古老的「點石成金」之理，亦有人稱之為禁忌。
+然而在她眼中，這不過是知識的延伸，鍊金術的究極形態。
+只要知曉原料與結構，便能令虛無凝為實質。","Prinsip kuno mengubah batu menjadi emassebagian orang menyebutnya ilmu terlarang.
+Namun ia mengklaimnya tak lebih dari perluasan pengetahuan, bentuk tertinggi dari alkimia.
+Selama esensi dasar dan strukturnya diketahui, kehampaan sekalipun dapat diberi wujud."
+"Mode Tanpa Batas","Endless Mode","????????","?? ??","????","????","Mode Tanpa Batas"
+"ENDLESS_MODE","Endless Mode","????????","?? ??","????","????","Mode Tanpa Batas"
+"ENDLESS_SHOP","Upgrade Weapons & Add-ons","????????????","?? ? ??? ??","???????","???????","Upgrade Senjata & Add-on"
+"ENDLESS_EQUIP_ADDON","Equip Weapon Add-ons","?????????","?? ??? ??","??????","??????","Pasang Add-on Senjata"
+"ENDLESS_NEXT_WAVE","Continue to Next Wave","?????????","?? ???? ??","?????","?????","Lanjut ke Gelombang Berikutnya"
+"BLESSING","Noa's Blessing","?????","??? ??","?????","?????","Mohon Berkah Noa"

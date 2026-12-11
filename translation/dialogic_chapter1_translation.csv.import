@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bjenqkggl02o7"
+
+[deps]
+
+files=["res://translation/dialogic_chapter1_translation.en.translation", "res://translation/dialogic_chapter1_translation.ja.translation", "res://translation/dialogic_chapter1_translation.ko.translation", "res://translation/dialogic_chapter1_translation.zh_CN.translation", "res://translation/dialogic_chapter1_translation.zh_TW.translation", "res://translation/dialogic_chapter1_translation.id.translation"]
+
+source_file="res://translation/dialogic_chapter1_translation.csv"
+dest_files=["res://translation/dialogic_chapter1_translation.en.translation", "res://translation/dialogic_chapter1_translation.ja.translation", "res://translation/dialogic_chapter1_translation.ko.translation", "res://translation/dialogic_chapter1_translation.zh_CN.translation", "res://translation/dialogic_chapter1_translation.zh_TW.translation", "res://translation/dialogic_chapter1_translation.id.translation"]
+
+[params]
+
+compress=true
+delimiter=0

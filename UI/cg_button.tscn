@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://cddp0wui36i4n"]
+
+[ext_resource type="Texture2D" uid="uid://3fg0mfra13op" path="res://resources/CG/cg11b.png" id="1"]
+[ext_resource type="Script" uid="uid://80atjiqtvqp0" path="res://scripts/UI/cg_button.gd" id="2"]
+
+[node name="CgButton" type="TextureButton"]
+texture_filter = 2
+custom_minimum_size = Vector2(192, 108)
+offset_right = 40.0
+offset_bottom = 40.0
+texture_normal = ExtResource("1")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("2")

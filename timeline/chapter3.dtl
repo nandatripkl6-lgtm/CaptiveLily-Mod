@@ -1,0 +1,1214 @@
+label 3-9-start #id:31e
+[signal arg="light"]
+（また、戻ってきたか……） #id:31f
+[signal arg="start_finish"]
+[end_timeline]
+label 3-9-Lili #id:320
+[voice path="res://Voice/L278.ogg" volume="0.0" bus="Voice"]
+PreLiliane: ……あら？ #id:321
+[voice path="res://Voice/L279.ogg" volume="0.0" bus="Voice"]
+PreLiliane: こんな深い場所まで、人間が足を運ぶなんて……珍しいわね #id:322
+- 念のため確認するが…… #id:323
+- お前は、リリ……なのか？ #id:324
+[voice path="res://Voice/L280.ogg" volume="0.0" bus="Voice"]
+PreLiliane: リリ？……懐かしいわね #id:325
+[voice path="res://Voice/L281.ogg" volume="0.0" bus="Voice"]
+PreLiliane: その名で呼ばれていたのは……もう、ずっと昔のことよ #id:326
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="break_chain"]
+[background fade="0.5"]
+join PreLiliane (2) center
+[voice path="res://Voice/L282.ogg" volume="0.0" bus="Voice"]
+PreLiliane: あなた、魔王軍の使いじゃないわよね #id:327
+[voice path="res://Voice/L283.ogg" volume="0.0" bus="Voice"]
+PreLiliane: どうしてこんなところに？ #id:328
+- お前を外に連れ出すためだ #id:329
+[voice path="res://Voice/L284.ogg" volume="0.0" bus="Voice"]
+PreLiliane: わたしを……？ #id:32a
+[voice path="res://Voice/L285.ogg" volume="0.0" bus="Voice"]
+PreLiliane (1): ふふっ……なにそれ、お姫様でも助けに来たつもり？ #id:32b
+[voice path="res://Voice/L286.ogg" volume="0.0" bus="Voice"]
+PreLiliane: ……まぁ、いいわ。わざわざここまで来て、鎖まで解いてくれたんだもの #id:32c
+[voice path="res://Voice/L287.ogg" volume="0.0" bus="Voice"]
+PreLiliane: せっかくだし、少し体を動かしてみようかしら #id:32d
+[voice path="res://Voice/L288.ogg" volume="0.0" bus="Voice"]
+PreLiliane: じゃあ、私は先に行くわね #id:32e
+leave PreLiliane
+[signal arg="tLiliane_teleport"]
+[wait time="2.0"]
+[signal arg="touch_heroin_finish"]
+[end_timeline]
+label 3-8-Lili #id:32f
+join PreEvelyn (2) center
+[voice path="res://Voice/E001.ogg" volume="0.0" bus="Voice"]
+PreEvelyn: リリアンヌ……また勝手なことをして #id:330
+[voice path="res://Voice/E002.ogg" volume="0.0" bus="Voice"]
+PreEvelyn: 面倒事を増やさないで。すぐ牢に戻りなさい #id:331
+join Liliane (1) center
+[voice path="res://Voice/L289.ogg" volume="0.0" bus="Voice"]
+Liliane: そんな冷たく言わないで #id:332
+[voice path="res://Voice/L290.ogg" volume="0.0" bus="Voice"]
+Liliane: 少しくらい目をつぶってくれてもいいでしょう？ #id:333
+[voice path="res://Voice/E003.ogg" volume="0.0" bus="Voice"]
+PreEvelyn (1): ……まさか、ここから出るつもりじゃないでしょうね？ #id:334
+[voice path="res://Voice/E004.ogg" volume="0.0" bus="Voice"]
+PreEvelyn: あなた自身が一番わかっているはずよ。そんなことをしたらどうなるか #id:335
+[voice path="res://Voice/L291.ogg" volume="0.0" bus="Voice"]
+Liliane: もちろん、わかってるわ。でも心配しないで #id:336
+[voice path="res://Voice/E005.ogg" volume="0.0" bus="Voice"]
+PreEvelyn (2): はぁ……仕方ないわね #id:337
+[voice path="res://Voice/E006.ogg" volume="0.0" bus="Voice"]
+PreEvelyn (1): でも、私の目の届く範囲で行動すること。いい？ #id:338
+leave --All--
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="3-level8"]
+[wait time="4.0"]
+[background fade="0.5"]
+join Liliane (1) center
+[voice path="res://Voice/L292.ogg" volume="0.0" bus="Voice"]
+Liliane: まったく……真面目なんだから、イヴリンちゃんは #id:339
+[voice path="res://Voice/L293.ogg" volume="0.0" bus="Voice"]
+Liliane: ……あの子のこと、気になる？ #id:33a
+[voice path="res://Voice/L294.ogg" volume="0.0" bus="Voice"]
+Liliane: 彼女は戦乙女、この牢の看守よ #id:33b
+- ……戦乙女？ #id:33c
+- 知り合いなのか #id:33d
+[voice path="res://Voice/L295.ogg" volume="0.0" bus="Voice"]
+Liliane: まぁね #id:33e
+[voice path="res://Voice/L296.ogg" volume="0.0" bus="Voice"]
+Liliane: ふぅ……ずっと鎖に繋がれっぱなしで、少し疲れちゃったわね #id:33f
+[voice path="res://Voice/L297.ogg" volume="0.0" bus="Voice"]
+Liliane: 早くベッドで横になりたいわ。先に行っているわね #id:340
+leave Liliane
+[signal arg="tLiliane_teleport"]
+[wait time="2.0"]
+[end_timeline]
+label 3-7-Sui1 #id:341
+join Sui center
+[voice path="res://Voice/S162.ogg" volume="0.0" bus="Voice"]
+Sui: ……誰？ #id:342
+[voice path="res://Voice/S163.ogg" volume="0.0" bus="Voice"]
+Sui: まだ準備中なんだけど。商品も揃っていないわ #id:343
+- スイ…… #id:344
+- よかった、また会えたな #id:345
+[voice path="res://Voice/S164.ogg" volume="0.0" bus="Voice"]
+Sui: ……どうして私の名前を？ #id:346
+[voice path="res://Voice/S165.ogg" volume="0.0" bus="Voice"]
+Sui: 私たち、初対面のはずだけど #id:347
+[voice path="res://Voice/S166.ogg" volume="0.0" bus="Voice"]
+Sui: リリアンヌの知り合い？ #id:348
+leave Sui
+[end_timeline]
+label 3-7-Sui2 #id:349
+join Sui center
+[voice path="res://Voice/S167.ogg" volume="0.0" bus="Voice"]
+Sui: ……なにか用？ #id:34a
+[voice path="res://Voice/S168.ogg" volume="0.0" bus="Voice"]
+Sui: 弾薬……？ 言っている意味がよくわからないわ #id:34b
+[voice path="res://Voice/S169.ogg" volume="0.0" bus="Voice"]
+Sui: それが「弾薬」？見たことがない形状ね。何に使うもの？ #id:34c
+[voice path="res://Voice/S170.ogg" volume="0.0" bus="Voice"]
+Sui: これと一緒に使うの？ #id:34d
+[voice path="res://Voice/S171.ogg" volume="0.0" bus="Voice"]
+Sui: 少し、見せてもらえる？ #id:34e
+[voice path="res://Voice/S172cut.ogg" volume="0.0" bus="Voice"]
+Sui: ふむ……細長い筒状。材質は金属…… #id:34f
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[voice path="res://Voice/S173.ogg" volume="0.0" bus="Voice"]
+Sui: この先端は？ #id:350
+[sound path="res://sound/SFX/pistol_fire.ogg" volume="0.0" bus="SFX"]
+[wait time="0.2" hide_text="false"]
+[voice path="res://Voice/S174.ogg" volume="0.0" bus="Voice"]
+Sui (4): きゃっ！？ #id:351
+[wait time="1.0"]
+[background fade="0.5"]
+[voice path="res://Voice/S175.ogg" volume="0.0" bus="Voice"]
+Sui: ……な、なに、今の…… #id:352
+[voice path="res://Voice/S176.ogg" volume="0.0" bus="Voice"]
+Sui: すごい威力、驚いた…… #id:353
+[voice path="res://Voice/S177.ogg" volume="0.0" bus="Voice"]
+Sui (2): ……でも、魔力の反応はない #id:354
+[voice path="res://Voice/S178.ogg" volume="0.0" bus="Voice"]
+Sui: 興味深いわね #id:355
+leave Sui
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[wait time="2.0"]
+…… #id:356
+[background fade="0.5"]
+join Sui center
+[voice path="res://Voice/S179.ogg" volume="0.0" bus="Voice"]
+Sui: なるほど…… #id:357
+[voice path="res://Voice/S180.ogg" volume="0.0" bus="Voice"]
+Sui: 引き金の動きで内部のバネが解放され、金属部品が底部を叩いて火花を生む…… #id:358
+[voice path="res://Voice/S181.ogg" volume="0.0" bus="Voice"]
+Sui: 螺旋の溝で弾を安定させ、直進させる構造…… #id:359
+[voice path="res://Voice/S182.ogg" volume="0.0" bus="Voice"]
+Sui: 理屈は理解できるけれど……こんなの初めて見た #id:35a
+[voice path="res://Voice/S183.ogg" volume="0.0" bus="Voice"]
+Sui: ……それで？君はこれに使う「弾薬」が欲しいんだったわね #id:35b
+[voice path="res://Voice/S184.ogg" volume="0.0" bus="Voice"]
+Sui: 私の力なら、それを複製するくらい造作もない…… #id:35c
+[voice path="res://Voice/S185.ogg" volume="0.0" bus="Voice"]
+Sui: ただし、対価は必要よ。一応商売だからね #id:35d
+[voice path="res://Voice/S186.ogg" volume="0.0" bus="Voice"]
+Sui: こんな奇妙な道具を持ち合わせている君は、普通の人間じゃないわね #id:35e
+[voice path="res://Voice/S187.ogg" volume="0.0" bus="Voice"]
+Sui: 弾薬の代金は、君が持っている「知識」よ #id:35f
+[voice path="res://Voice/S188.ogg" volume="0.0" bus="Voice"]
+Sui: 今日は、とりあえず見せてもらった弾薬を試作してみる #id:360
+[voice path="res://Voice/S189.ogg" volume="0.0" bus="Voice"]
+Sui: 次に来たときは、知ってることを聞かせてね #id:361
+leave Sui
+[end_timeline]
+label 3-7-Lili #id:362
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="start_campfire_talk"]
+[background fade="0.5"]
+join Liliane (1) center
+[voice path="res://Voice/L298.ogg" volume="0.0" bus="Voice"]
+Liliane: 改めて、挨拶しておきましょうか。私はリリアンヌ…… #id:363
+[voice path="res://Voice/L299.ogg" volume="0.0" bus="Voice"]
+Liliane: 「リリ」は、わたしが幼い頃の愛称よ #id:364
+[voice path="res://Voice/L300.ogg" volume="0.0" bus="Voice"]
+Liliane: その名を覚えている人なんて……もう残っていないはずなんだけれど #id:365
+[voice path="res://Voice/L301.ogg" volume="0.0" bus="Voice"]
+Liliane: そう呼ぶということは……あなた、昔のわたしと何か縁があったのかしら？ #id:366
+[voice path="res://Voice/L302.ogg" volume="0.0" bus="Voice"]
+Liliane (4): ……でも変ね。イヴリンちゃん以外、人間の中に私と関わりのある者なんているはずないのに #id:367
+[voice path="res://Voice/L303.ogg" volume="0.0" bus="Voice"]
+Liliane: あなた……名前は？ #id:368
+[voice path="res://Voice/L304.ogg" volume="0.0" bus="Voice"]
+Liliane: ……ルド？ #id:369
+[voice path="res://Voice/L305.ogg" volume="0.0" bus="Voice"]
+Liliane: それ、本当なの？ #id:36a
+[voice path="res://Voice/L306.ogg" volume="0.0" bus="Voice"]
+Liliane (5): ……ぷっ……あはははっ！ #id:36b
+[voice path="res://Voice/L307.ogg" volume="0.0" bus="Voice"]
+Liliane (3): その名前、わたしが子どもの頃に飼っていた大きな黒犬と同じなのよ #id:36c
+[voice path="res://Voice/L308.ogg" volume="0.0" bus="Voice"]
+Liliane: おかしなこともあるものね、本当に面白いわ #id:36d
+[voice path="res://Voice/L309.ogg" volume="0.0" bus="Voice"]
+Liliane: イヴリンちゃんにも、あとで教えてあげなくちゃ #id:36e
+- 魔王なのに、戦乙女と仲がいいんだな #id:36f
+[voice path="res://Voice/L310.ogg" volume="0.0" bus="Voice"]
+Liliane (1): もちろん。この牢獄でできた、わたしのお友達だもの #id:370
+[voice path="res://Voice/L311.ogg" volume="0.0" bus="Voice"]
+Liliane: もっとも、そのイヴリンちゃんが、わたしをここに放り込んだ張本人なんだけど #id:371
+[voice path="res://Voice/L312.ogg" volume="0.0" bus="Voice"]
+Liliane: 興味があるなら、その辺りの詳しい話は、あの子に聞くといいわ #id:372
+[voice path="res://Voice/L313.ogg" volume="0.0" bus="Voice"]
+Liliane: それより……さっきからずっと、あなたの体からおいしそうな匂いがするのよね #id:373
+[voice path="res://Voice/L314.ogg" volume="0.0" bus="Voice"]
+Liliane: ただの人間のようだけど……どうしてこんな、いい匂いのする魔力を纏ってるのかしら #id:374
+[voice path="res://Voice/L315.ogg" volume="0.0" bus="Voice"]
+Liliane (3): その魔力……ちょっと味見してみたくなるわね #id:375
+[voice path="res://Voice/L316.ogg" volume="0.0" bus="Voice"]
+Liliane: ……ふふっ、冗談よ #id:376
+[voice path="res://Voice/L317.ogg" volume="0.0" bus="Voice"]
+Liliane (1): さて、わたしは少し休ませてもらうわ #id:377
+[voice path="res://Voice/L318.ogg" volume="0.0" bus="Voice"]
+Liliane: あなたは……地上を目指すの？ #id:378
+[voice path="res://Voice/L319.ogg" volume="0.0" bus="Voice"]
+Liliane: ふーん……好きにするといいわ #id:379
+- リリアンヌも一緒に行かないか？ #id:37a
+[voice path="res://Voice/L320.ogg" volume="0.0" bus="Voice"]
+Liliane (2): そもそも、わたしには地上を目指す理由なんてないのよ #id:37b
+[voice path="res://Voice/L321.ogg" volume="0.0" bus="Voice"]
+Liliane: ……それに、動くのは嫌。面倒だもの #id:37c
+[voice path="res://Voice/L322.ogg" volume="0.0" bus="Voice"]
+Liliane (3): ……もしかして、一人で戦うのが心配なの？ #id:37d
+[voice path="res://Voice/L323.ogg" volume="0.0" bus="Voice"]
+Liliane: ふふっ、可愛いところもあるのね #id:37e
+[voice path="res://Voice/L324.ogg" volume="0.0" bus="Voice"]
+Liliane (1): それじゃあ、これをあげるわ #id:37f
+[voice path="res://Voice/L325.ogg" volume="0.0" bus="Voice"]
+Liliane: せっかく、この牢獄で面白そうなことを見つけたのに、死なれたら困るもの #id:380
+leave Liliane
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="end_campfire_talk"]
+[background fade="0.5"]
+[signal arg="get_ring"]
+[end_timeline]
+label 3-7-Evelyn #id:381
+join Evelyn (2) center
+[voice path="res://Voice/E007.ogg" volume="0.0" bus="Voice"]
+Evelyn: はぁ……厄介ね。王国に知られたら面倒なことになるのに #id:382
+[voice path="res://Voice/E008.ogg" volume="0.0" bus="Voice"]
+Evelyn (1): リリアンヌを外に出したのは、貴方ね？ #id:383
+[voice path="res://Voice/E009.ogg" volume="0.0" bus="Voice"]
+Evelyn: 魔王軍の者かと思ったけれど……違うのね #id:384
+[voice path="res://Voice/E010.ogg" volume="0.0" bus="Voice"]
+Evelyn: 人間、それも魔力回路を持たない人間 #id:385
+[voice path="res://Voice/E011.ogg" volume="0.0" bus="Voice"]
+Evelyn: どうやってここに入ったのかは知らないわ。でも…… #id:386
+[voice path="res://Voice/E012.ogg" volume="0.0" bus="Voice"]
+Evelyn: まさか、リリアンヌを救い出そうとしているんじゃないでしょうね？ #id:387
+- 彼女をここから出す #id:388
+- それが俺に与えられた使命だ #id:389
+[voice path="res://Voice/E013.ogg" volume="0.0" bus="Voice"]
+Evelyn: 無理よ #id:38a
+[voice path="res://Voice/E014.ogg" volume="0.0" bus="Voice"]
+Evelyn (2): まったく……どこの物好きが、そんな使命を与えたのやら #id:38b
+[voice path="res://Voice/E015.ogg" volume="0.0" bus="Voice"]
+Evelyn: そもそも、他でもない、リリアンヌ自身が、救い出されることを望んでいないわ #id:38c
+- どうして？ #id:38d
+[voice path="res://Voice/E016.ogg" volume="0.0" bus="Voice"]
+Evelyn (1): ……知ったところで、貴方にはどうすることもできない #id:38e
+[voice path="res://Voice/E017.ogg" volume="0.0" bus="Voice"]
+Evelyn: これは、貴方の手に負える問題じゃないの #id:38f
+[voice path="res://Voice/E018.ogg" volume="0.0" bus="Voice"]
+Evelyn: だから、諦めなさい。今なら……見逃してあげる #id:390
+[voice path="res://Voice/E019.ogg" volume="0.0" bus="Voice"]
+Evelyn: 貴方の使命とやらも、ここで終わりよ #id:391
+leave Evelyn
+[end_timeline]
+label 3-6-Sui #id:392
+join Sui center
+[voice path="res://Voice/S190.ogg" volume="0.0" bus="Voice"]
+Sui: 来たのね。待っていたわ #id:393
+[voice path="res://Voice/S191.ogg" volume="0.0" bus="Voice"]
+Sui: さ、君の知識を聞かせて #id:394
+leave Sui
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="2.0"]
+[background fade="0.5"]
+join Sui center
+[voice path="res://Voice/S192.ogg" volume="0.0" bus="Voice"]
+Sui: ……なるほど。別の世界の技術、ね #id:395
+[voice path="res://Voice/S193.ogg" volume="0.0" bus="Voice"]
+Sui: にわかには信じがたい話だけど、そう考えれば……あの道具の仕組みも筋が通る #id:396
+- 魔力が使えない世界だから #id:397
+- 代わりに科学が発展したんだ #id:398
+[voice path="res://Voice/S194.ogg" volume="0.0" bus="Voice"]
+Sui: 「科学」？ #id:399
+[voice path="res://Voice/S195.ogg" volume="0.0" bus="Voice"]
+Sui: ……理を究める学問、か。いい響きだ #id:39a
+[voice path="res://Voice/S196.ogg" volume="0.0" bus="Voice"]
+Sui: それ、私にとってはとても価値のあるものよ #id:39b
+[voice path="res://Voice/S197.ogg" volume="0.0" bus="Voice"]
+Sui: ねぇ、君の世界のこと、もっと教えてくれない？ #id:39c
+[voice path="res://Voice/S198.ogg" volume="0.0" bus="Voice"]
+Sui: ……そうね。君の知識は、弾薬の対価で済むような安い品じゃない #id:39d
+[voice path="res://Voice/S199.ogg" volume="0.0" bus="Voice"]
+Sui: その価値に見合う報酬、用意しないといけない #id:39e
+[voice path="res://Voice/S200.ogg" volume="0.0" bus="Voice"]
+Sui: こうしましょう #id:39f
+[voice path="res://Voice/S201.ogg" volume="0.0" bus="Voice"]
+Sui: 私を満足させてくれたら……なんでも一つ、欲しいものをあげる。どう？ #id:3a0
+[voice path="res://Voice/S202.ogg" volume="0.0" bus="Voice"]
+Sui: ……交渉成立ね。じゃあ、続けましょう #id:3a1
+[voice path="res://Voice/S203.ogg" volume="0.0" bus="Voice"]
+Sui: なにから話してもらおうかな #id:3a2
+[voice path="res://Voice/S204.ogg" volume="0.0" bus="Voice"]
+Sui: 魔力のない世界での生活なんて、想像がつかないもの #id:3a3
+[voice path="res://Voice/S205.ogg" volume="0.0" bus="Voice"]
+Sui: たとえば……離れた場所に行くとき、どうやって移動する？ #id:3a4
+- ……長くなるけど、いいか？ #id:3a5
+[voice path="res://Voice/S206.ogg" volume="0.0" bus="Voice"]
+Sui: もちろん。時間ならたっぷりある #id:3a6
+leave Sui
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="2.0"]
+[background fade="0.5"]
+join Sui (4) center
+[voice path="res://Voice/S207.ogg" volume="0.0" bus="Voice"]
+Sui: ……へぇ、水を沸かして出る蒸気が力を生むなんて #id:3a7
+[voice path="res://Voice/S208.ogg" volume="0.0" bus="Voice"]
+Sui: 面白い……本当に面白い #id:3a8
+[voice path="res://Voice/S209.ogg" volume="0.0" bus="Voice"]
+Sui: 君の世界では、その「蒸気機関」が魔力の代わりなの？ #id:3a9
+- いや、俺の時代にはもっと進歩したものがあった #id:3aa
+- ガソリンを燃やして動くエンジンとか #id:3ab
+[voice path="res://Voice/S210.ogg" volume="0.0" bus="Voice"]
+Sui: ガソリン……エンジン…… #id:3ac
+[voice path="res://Voice/S211.ogg" volume="0.0" bus="Voice"]
+Sui: それも教えて！ #id:3ad
+leave Sui
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="2.0"]
+[background fade="0.5"]
+[end_timeline]
+label 3-6-Evelyn #id:3ae
+join Evelyn center
+[voice path="res://Voice/E020.ogg" volume="0.0" bus="Voice"]
+Evelyn: ……貴方、本当に引き下がる気はないのね #id:3af
+[voice path="res://Voice/E021.ogg" volume="0.0" bus="Voice"]
+Evelyn: 魔力回路も持たないのに……よくここまで来たわ #id:3b0
+- リリアンヌについて聞きたいことがある #id:3b1
+[voice path="res://Voice/E022.ogg" volume="0.0" bus="Voice"]
+Evelyn: 答える義務はないけれど…… #id:3b2
+[voice path="res://Voice/E023.ogg" volume="0.0" bus="Voice"]
+Evelyn: ……まぁでも、そこまでして進むなら、少しは考えを改めるわ #id:3b3
+[voice path="res://Voice/E024.ogg" volume="0.0" bus="Voice"]
+Evelyn (4): そうね……この層のゴーレムを倒せたら、貴方の質問に答えてあげる。どうかしら？ #id:3b4
+- わかった、やってやる #id:3b5
+[voice path="res://Voice/E025.ogg" volume="0.0" bus="Voice"]
+Evelyn (1): それと……もし傷を負ったら来なさい #id:3b6
+[voice path="res://Voice/E026.ogg" volume="0.0" bus="Voice"]
+Evelyn: 貴方の努力に免じて、癒してあげる #id:3b7
+- ……お前、治癒ができるのか？ #id:3b8
+[voice path="res://Voice/E027.ogg" volume="0.0" bus="Voice"]
+Evelyn (4): 当然よ。戦乙女になる前は、聖教に仕えていた聖女だから #id:3b9
+[voice path="res://Voice/E028.ogg" volume="0.0" bus="Voice"]
+Evelyn (1): ……身体の相談？ いいわ、言ってみて #id:3ba
+[voice path="res://Voice/E029.ogg" volume="0.0" bus="Voice"]
+Evelyn: ふむ……身体に押し返されるような感覚……この世界そのものに拒まれているような力……ね #id:3bb
+[voice path="res://Voice/E030.ogg" volume="0.0" bus="Voice"]
+Evelyn: これは、病ではないわ #id:3bc
+[voice path="res://Voice/E031.ogg" volume="0.0" bus="Voice"]
+Evelyn: 言われてから気付いたけれど、貴方の体には……時空跳躍を経た者特有の、時間法則の残滓が残っている #id:3bd
+[voice path="res://Voice/E032.ogg" volume="0.0" bus="Voice"]
+Evelyn: つまり、時空をこえてここに来たのね？ #id:3be
+- ……時空跳躍？ #id:3bf
+[voice path="res://Voice/E033.ogg" volume="0.0" bus="Voice"]
+Evelyn: ええ。ただし、それは一時の歪み #id:3c0
+[voice path="res://Voice/E034.ogg" volume="0.0" bus="Voice"]
+Evelyn: この時代は、貴方が本来属する時間ではない #id:3c1
+[voice path="res://Voice/E035.ogg" volume="0.0" bus="Voice"]
+Evelyn: だから、世界の修正力が、貴方という異物を外へ押し戻そうとしているのよ #id:3c2
+- つまり、ここには長くはいられない？ #id:3c3
+[voice path="res://Voice/E036.ogg" volume="0.0" bus="Voice"]
+Evelyn: そういうこと #id:3c4
+[voice path="res://Voice/E037.ogg" volume="0.0" bus="Voice"]
+Evelyn: いずれ、自分の時代へ戻されるでしょうね #id:3c5
+[voice path="res://Voice/E038.ogg" volume="0.0" bus="Voice"]
+Evelyn: だから……貴方が言っていた「リリアンヌを救い出すのが使命」なんて話は、ただの勘違いよ #id:3c6
+[voice path="res://Voice/E039.ogg" volume="0.0" bus="Voice"]
+Evelyn: きっと、自分の時代の誰かとリリアンヌを、重ねて見てしまっているだけ #id:3c7
+leave Evelyn
+[end_timeline]
+label 3-6-Lili #id:3c8
+join Liliane center
+[voice path="res://Voice/L326.ogg" volume="0.0" bus="Voice"]
+Liliane: ……あら、淑女の部屋に突然来るなんて……なにか用かしら？ #id:3c9
+- 下の階で姿が見えなかったから、少し気になって #id:3ca
+[voice path="res://Voice/L327.ogg" volume="0.0" bus="Voice"]
+Liliane: 少し気になって……それだけ？ #id:3cb
+[wait time="0.5" hide_text="false"]
+[voice path="res://Voice/L329.ogg" volume="0.0" bus="Voice"]
+Liliane (4): あら？ その胸のペンダント……イヴリンちゃんのものよね？ #id:3cc
+[voice path="res://Voice/L330.ogg" volume="0.0" bus="Voice"]
+Liliane: まさか、あの子がそれを託していたなんて……意外ね #id:3cd
+[voice path="res://Voice/L331.ogg" volume="0.0" bus="Voice"]
+Liliane (2): そういえば、あなたはもう知っているでしょう？わたしが魔王だということを #id:3ce
+[voice path="res://Voice/L332a.ogg" volume="0.0" bus="Voice"]
+Liliane: そして、あなたは人間。相容れない存在 #id:3cf
+[voice path="res://Voice/L333.ogg" volume="0.0" bus="Voice"]
+Liliane: それなのに、どうしてこんなにも執着するの？ #id:3d0
+[voice path="res://Voice/L334.ogg" volume="0.0" bus="Voice"]
+Liliane: 魔王は悪い存在……人間の敵なのよ #id:3d1
+- リリアンヌがどういう人なのか、俺は知っている #id:3d2
+- お前は俺に危害を加えたりしない #id:3d3
+[voice path="res://Voice/L335.ogg" volume="0.0" bus="Voice"]
+Liliane (1): じゃあ……もし、今からわたしがあなたを襲う……と言ったら？ #id:3d4
+[voice path="res://Voice/L336.ogg" volume="0.0" bus="Voice"]
+Liliane: あなたの魔力が、どれだけわたしを惹きつけるか……自覚してないみたいね #id:3d5
+[voice path="res://Voice/L337.ogg" volume="0.0" bus="Voice"]
+Liliane: まぁいいわ……久しぶりに、楽しませてもらおうかしら #id:3d6
+[voice path="res://Voice/L328.ogg" volume="0.0" bus="Voice"]
+Liliane: ふふ……こっちに来なさい #id:3d7
+leave Liliane
+jump hscene/h9a
+[end_timeline]
+label 3-5-Sui #id:3d8
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="2.0"]
+[background fade="0.5"]
+join Sui center
+[voice path="res://Voice/S212.ogg" volume="0.0" bus="Voice"]
+Sui: ……つまり、この世界のあらゆるもの……空気も、水も、鉄も、人間の体も #id:3d9
+[voice path="res://Voice/S213.ogg" volume="0.0" bus="Voice"]
+Sui: 全て「原子」という小さな粒でできている、ってこと？ #id:3da
+[voice path="res://Voice/S214.ogg" volume="0.0" bus="Voice"]
+Sui: 君の世界では、それが当たり前の知識なんだ…… #id:3db
+[voice path="res://Voice/S215.ogg" volume="0.0" bus="Voice"]
+Sui: この世界でそんなことを言えば、すぐに異端扱いされる。牢に放り込まれるのがオチよ #id:3dc
+[voice path="res://Voice/S216.ogg" volume="0.0" bus="Voice"]
+Sui: ……そんなに身構えなくてもいいわ #id:3dd
+[voice path="res://Voice/S217.ogg" volume="0.0" bus="Voice"]
+Sui: ここには私しかいないし……それに、君はもう牢の中にいるんでしょう？ #id:3de
+[voice path="res://Voice/S218.ogg" volume="0.0" bus="Voice"]
+Sui: でも……実は、私も似たようなことを考えていたの #id:3df
+[voice path="res://Voice/S219.ogg" volume="0.0" bus="Voice"]
+Sui: まだ言ってなかったかな……私の能力は「錬金術」よ #id:3e0
+[voice path="res://Voice/S220.ogg" volume="0.0" bus="Voice"]
+Sui: この能力があるから、私は色々なものを簡単に作り出せる…… #id:3e1
+[voice path="res://Voice/S221.ogg" volume="0.0" bus="Voice"]
+Sui: だからこそ気づいたの。世界の全ては、様々な「最小単位」で成り立っているんじゃないか、って #id:3e2
+[voice path="res://Voice/S222.ogg" volume="0.0" bus="Voice"]
+Sui: そして、それぞれの最小単位には性質の違いがあって、その組み合わせで物の違いを生み出す…… #id:3e3
+[voice path="res://Voice/S223.ogg" volume="0.0" bus="Voice"]
+Sui: でもそんな、神を否定する、冒涜的な理論なんて、誰も話を聞こうとしない…… #id:3e4
+[voice path="res://Voice/S224.ogg" volume="0.0" bus="Voice"]
+Sui: 結局、私は一族を追放された #id:3e5
+[voice path="res://Voice/S225.ogg" volume="0.0" bus="Voice"]
+Sui: ……でも今は、悪くなかったと思っている #id:3e6
+[voice path="res://Voice/S226.ogg" volume="0.0" bus="Voice"]
+Sui: こうして誰かと、禁忌めいた話を語り合えるなんて……初めて #id:3e7
+- スイはどうして、この地下牢に？ #id:3e8
+[voice path="res://Voice/S227.ogg" volume="0.0" bus="Voice"]
+Sui: 追放されてから……私は長い間、放浪の旅商人をしていたの #id:3e9
+[voice path="res://Voice/S228.ogg" volume="0.0" bus="Voice"]
+Sui: 人間の街にも、魔族の領地にも。行ける場所は、どこへでもね #id:3ea
+[voice path="res://Voice/S229.ogg" volume="0.0" bus="Voice"]
+Sui: その旅の途中で、リリアンヌと出会った。……気づけば友人になっていたわ #id:3eb
+[voice path="res://Voice/S230.ogg" volume="0.0" bus="Voice"]
+Sui: その彼女が戦乙女に負け、ここへ投獄されたと聞いて、様子を見に来たの #id:3ec
+[voice path="res://Voice/S231.ogg" volume="0.0" bus="Voice"]
+Sui: 会って、話して……それでまた旅に戻るつもりだった #id:3ed
+[voice path="res://Voice/S232.ogg" volume="0.0" bus="Voice"]
+Sui: でも、この地下牢の最下層は、特殊な細工が施されているみたいで…… #id:3ee
+[voice path="res://Voice/S233.ogg" volume="0.0" bus="Voice"]
+Sui: この空間を直接繋げることができなかった #id:3ef
+[voice path="res://Voice/S234.ogg" volume="0.0" bus="Voice"]
+Sui: だから……君が彼女をここまで連れてきてくれて助かった #id:3f0
+[voice path="res://Voice/S235.ogg" volume="0.0" bus="Voice"]
+Sui: 礼を言う #id:3f1
+leave Sui
+[end_timeline]
+label 3-5-Lili1 #id:3f2
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="start_campfire_talk2"]
+[background fade="0.5"]
+join Liliane center
+[voice path="res://Voice/L342.ogg" volume="0.0" bus="Voice"]
+Liliane: あら、おかえりなさい。無事なようでなによりだわ #id:3f3
+join Evelyn center
+[voice path="res://Voice/E040.ogg" volume="0.0" bus="Voice"]
+Evelyn: まさか、あのゴーレムまで倒すなんて……やるじゃない #id:3f4
+[voice path="res://Voice/E041.ogg" volume="0.0" bus="Voice"]
+Evelyn (2): 何その顔。少し褒められたくらいで調子に乗らないことね #id:3f5
+[voice path="res://Voice/E042.ogg" volume="0.0" bus="Voice"]
+Evelyn: 本物の強者には、まだ程遠いわ #id:3f6
+[voice path="res://Voice/E043.ogg" volume="0.0" bus="Voice"]
+Evelyn (1): それに……そんな努力も、結局は無駄になる……全く、愚かしい男 #id:3f7
+[voice path="res://Voice/E044.ogg" volume="0.0" bus="Voice"]
+Evelyn: でも……リリアンヌを救おうとする、その気持ちだけは本物みたい #id:3f8
+[voice path="res://Voice/E045.ogg" volume="0.0" bus="Voice"]
+Evelyn: そこだけは、認めてあげる #id:3f9
+- ……なら、全部教えてくれ #id:3fa
+[voice path="res://Voice/E046.ogg" volume="0.0" bus="Voice"]
+Evelyn (2): はぁ……約束だものね、仕方ない……どこから話すべきかしら #id:3fb
+[voice path="res://Voice/E047.ogg" volume="0.0" bus="Voice"]
+Evelyn (1): そうね……リリアンヌと初めて出会ったのは、戦場だった #id:3fc
+[voice path="res://Voice/E048.ogg" volume="0.0" bus="Voice"]
+Evelyn: 私は王国の命令で魔王討伐軍を率い、魔族領へ進軍していた #id:3fd
+[voice path="res://Voice/E049.ogg" volume="0.0" bus="Voice"]
+Evelyn: けれど、その道中で目にした光景は――教え込まれてきた魔族像とは似ても似つかなかった #id:3fe
+[voice path="res://Voice/E050.ogg" volume="0.0" bus="Voice"]
+Evelyn: 村を襲うでもなく、力を誇示するでもなく #id:3ff
+[voice path="res://Voice/E051.ogg" volume="0.0" bus="Voice"]
+Evelyn: ただ暮らし、笑い、子供が走り回る……そんなありふれた日常だった #id:400
+[voice path="res://Voice/L343.ogg" volume="0.0" bus="Voice"]
+Liliane: ふふん、わたしは平和主義者だからね #id:401
+[voice path="res://Voice/E052.ogg" volume="0.0" bus="Voice"]
+Evelyn: 胸に芽生えた疑念から目を背けて……私はそのまま前へ進んだ #id:402
+[voice path="res://Voice/E053.ogg" volume="0.0" bus="Voice"]
+Evelyn: 「魔族は悪だ」――そう信じ込まされてきたから #id:403
+[voice path="res://Voice/E054.ogg" volume="0.0" bus="Voice"]
+Evelyn: そして、私は魔王と戦い、勝った #id:404
+[voice path="res://Voice/L344.ogg" volume="0.0" bus="Voice"]
+Liliane: 時を止められる相手に勝てるわけないからね。私だって弱くないよ～ #id:405
+[voice path="res://Voice/E055.ogg" volume="0.0" bus="Voice"]
+Evelyn (2): ……リリアンヌ、口を挟まないでちょうだい #id:406
+[voice path="res://Voice/L345.ogg" volume="0.0" bus="Voice"]
+Liliane: はーい #id:407
+[voice path="res://Voice/E056.ogg" volume="0.0" bus="Voice"]
+Evelyn (1): ……私は、正義の為に戦いたい。その一心で、王国の刃……戦乙女となったの #id:408
+[voice path="res://Voice/E057.ogg" volume="0.0" bus="Voice"]
+Evelyn: 魔王を倒せば平和が来ると……本気で、そう信じていたの #id:409
+[voice path="res://Voice/E058.ogg" volume="0.0" bus="Voice"]
+Evelyn: この牢獄の本性を知るまでは #id:40a
+[voice path="res://Voice/E059.ogg" volume="0.0" bus="Voice"]
+Evelyn: 貴方、王国が魔王をここに閉じ込めた理由を知っている？ #id:40b
+[voice path="res://Voice/E060.ogg" volume="0.0" bus="Voice"]
+Evelyn: この牢獄は、「魔力抽出装置」よ #id:40c
+[voice path="res://Voice/E061.ogg" volume="0.0" bus="Voice"]
+Evelyn: リリアンヌの体に宿る莫大な魔力を、少しずつ吸い上げ……王国へ送っているの #id:40d
+[voice path="res://Voice/E062.ogg" volume="0.0" bus="Voice"]
+Evelyn: その魔力で戦を起こし、人間も魔族も関係なく領土を奪う……それが、上の連中の目的よ #id:40e
+[voice path="res://Voice/E063.ogg" volume="0.0" bus="Voice"]
+Evelyn: 正義のために戦乙女になったはずの私は……結局、戦を拡大させただけだった #id:40f
+[voice path="res://Voice/E064.ogg" volume="0.0" bus="Voice"]
+Evelyn: ……皮肉な話でしょう？ #id:410
+- じゃあ、魔王を解放すればいいじゃないか #id:411
+[voice path="res://Voice/E065.ogg" volume="0.0" bus="Voice"]
+Evelyn (3): できるものなら、私だってそうしたいわよ！ #id:412
+[voice path="res://Voice/E072.ogg" volume="0.0" bus="Voice"]
+Evelyn (1): 魔王が外へ出た瞬間、体内の魔力が暴走し、自我を失った怪物となり、周囲を無差別に破壊する #id:413
+[voice path="res://Voice/E075.ogg" volume="0.0" bus="Voice"]
+Evelyn: だから彼女を縛っているのは、私じゃない #id:414
+[voice path="res://Voice/E076.ogg" volume="0.0" bus="Voice"]
+Evelyn (2): 戦乙女なんて、万が一のための保険みたいな存在よ #id:415
+- 聖教の施した「魔力封印」…… #id:416
+- イヴリンも関わっていたのか？ #id:417
+[voice path="res://Voice/E077.ogg" volume="0.0" bus="Voice"]
+Evelyn (3): ……っ。あれは……仕方なかったのよ！ #id:418
+[voice path="res://Voice/E078.ogg" volume="0.0" bus="Voice"]
+Evelyn (1): 償いたいと思っている。ずっと #id:419
+[voice path="res://Voice/E079.ogg" volume="0.0" bus="Voice"]
+Evelyn: ……だけど、無理なの。聖教にいたからこそ分かるの……この封印がどれほど強固か #id:41a
+[voice path="res://Voice/E069.ogg" volume="0.0" bus="Voice"]
+Evelyn: この牢獄の中にいる限り、魔王の魔力は少しずつ搾り取られ、王都へと送られていく #id:41b
+[voice path="res://Voice/E080.ogg" volume="0.0" bus="Voice"]
+Evelyn: 一度起動してしまえば、もう誰にも止められない #id:41c
+[voice path="res://Voice/E081.ogg" volume="0.0" bus="Voice"]
+Evelyn: 彼女の魔力が尽きる、その日まで……呪いは続く #id:41d
+[voice path="res://Voice/E082.ogg" volume="0.0" bus="Voice"]
+Evelyn: だから……何も持たない貴方に、彼女を救うことなんてできないのよ #id:41e
+[voice path="res://Voice/E083.ogg" volume="0.0" bus="Voice"]
+Evelyn: わかったなら、もう諦めなさい #id:41f
+[voice path="res://Voice/L346.ogg" volume="0.0" bus="Voice"]
+Liliane: 別に、ずっとここにいるのも悪くないけどね #id:420
+[voice path="res://Voice/L347.ogg" volume="0.0" bus="Voice"]
+Liliane: だって、可愛いイヴリンちゃんが時々来て、話し相手になってくれるし #id:421
+[voice path="res://Voice/E084.ogg" volume="0.0" bus="Voice"]
+Evelyn (2): ……馬鹿ね。貴方はこれからも……私がいなくなっても、延々と、ここに囚われたままなのよ #id:422
+[voice path="res://Voice/E085.ogg" volume="0.0" bus="Voice"]
+Evelyn (1): しかも、魔力を吸われ続ければ、記憶も少しずつ失われていく…… #id:423
+[voice path="res://Voice/E086.ogg" volume="0.0" bus="Voice"]
+Evelyn: 全て吸い尽くされた時、貴方は何もかも忘れる……それのどこが「悪くない」のよ #id:424
+[voice path="res://Voice/L348.ogg" volume="0.0" bus="Voice"]
+Liliane (2): ……うーん、それは確かに困るかも？ #id:425
+- 魔力が尽きた後なら #id:426
+- 外に出られるってことか？ #id:427
+[voice path="res://Voice/E087.ogg" volume="0.0" bus="Voice"]
+Evelyn: それも無理よ #id:428
+[voice path="res://Voice/E088.ogg" volume="0.0" bus="Voice"]
+Evelyn: 王国の学者たちの試算によれば……魔王からの魔力供給は、百年は保てるらしいの #id:429
+[voice path="res://Voice/E089.ogg" volume="0.0" bus="Voice"]
+Evelyn: その頃には、牢の看守も別の戦乙女に代わっている #id:42a
+[voice path="res://Voice/E090.ogg" volume="0.0" bus="Voice"]
+Evelyn: 魔力も記憶もないただの娘になって、どうやってこの牢獄を抜け出すつもり？ #id:42b
+[voice path="res://Voice/E093.ogg" volume="0.0" bus="Voice"]
+Evelyn: 魔族からの助けなんて望めないわ。そもそも、ここはそう簡単には入れない場所よ #id:42c
+- この地下牢の中に、誰かを召喚するのはどうだ？ #id:42d
+[voice path="res://Voice/E094.ogg" volume="0.0" bus="Voice"]
+Evelyn: ……地下牢の中に、召喚……？ #id:42e
+[voice path="res://Voice/L349.ogg" volume="0.0" bus="Voice"]
+Liliane (1): そういえば、そんな魔法もあったわね #id:42f
+[voice path="res://Voice/E095.ogg" volume="0.0" bus="Voice"]
+Evelyn: まさか……あの召喚魔法のことを言っているの？ #id:430
+[voice path="res://Voice/E096.ogg" volume="0.0" bus="Voice"]
+Evelyn (4): あれは失敗作よ。ほとんど運任せの博打 #id:431
+[voice path="res://Voice/E097.ogg" volume="0.0" bus="Voice"]
+Evelyn: 術者が望む存在を呼び出せる、なんて言われてるけど……成功率は笑っちゃうほど低いわ #id:432
+[voice path="res://Voice/E098.ogg" volume="0.0" bus="Voice"]
+Evelyn (2): むしろ、何が出てくるかわからない危険な代物よ #id:433
+[voice path="res://Voice/L350.ogg" volume="0.0" bus="Voice"]
+Liliane: でも、試してみる価値はあるんじゃない？ #id:434
+[voice path="res://Voice/E099.ogg" volume="0.0" bus="Voice"]
+Evelyn (1): だめ。危険すぎる。私は絶対に反対 #id:435
+[voice path="res://Voice/L351.ogg" volume="0.0" bus="Voice"]
+Liliane: えぇ～？ わたし、運はいいほうなんだけどなぁ #id:436
+[voice path="res://Voice/L352.ogg" volume="0.0" bus="Voice"]
+Liliane (3): 願わくは……思わず惹かれちゃうような、将来の旦那様にふさわしい、かっこよくて強い男が召喚されますように♡ #id:437
+[voice path="res://Voice/E100.ogg" volume="0.0" bus="Voice"]
+Evelyn (4): ……ふんっ。どうせ出てくるのは、そこの魔力回路すらないポンコツと同レベルよ #id:438
+[voice path="res://Voice/E101.ogg" volume="0.0" bus="Voice"]
+Evelyn (2): 百年後の戦乙女に勝てるはずがないわ #id:439
+[voice path="res://Voice/L353.ogg" volume="0.0" bus="Voice"]
+Liliane (1): じゃあ、賭けをしましょ？ #id:43a
+[voice path="res://Voice/E102.ogg" volume="0.0" bus="Voice"]
+Evelyn (1): ……賭け？ #id:43b
+[voice path="res://Voice/L354.ogg" volume="0.0" bus="Voice"]
+Liliane: ルドにイヴリンちゃんと戦ってもらうの #id:43c
+[voice path="res://Voice/L355.ogg" volume="0.0" bus="Voice"]
+Liliane: もし彼があなたに勝てたら、それは「戦乙女にだって勝てる」という証明になるでしょ？ #id:43d
+[voice path="res://Voice/E103.ogg" volume="0.0" bus="Voice"]
+Evelyn (4): ……本気？こんな雑魚……「時間停止」を使うまでもない。指一本で潰せるわ #id:43e
+[voice path="res://Voice/L356.ogg" volume="0.0" bus="Voice"]
+Liliane: 今戦えばそうかもね。だから、戦うのはあと……彼が第一層に到達したとき。それでどう？ #id:43f
+[voice path="res://Voice/L357.ogg" volume="0.0" bus="Voice"]
+Liliane: それまでの間、わたしが彼を強くするわ #id:440
+[voice path="res://Voice/L358.ogg" volume="0.0" bus="Voice"]
+Liliane: ねぇルド、聞いたわよ。ルドはこの時代の人じゃないんでしょ？ #id:441
+[voice path="res://Voice/L359.ogg" volume="0.0" bus="Voice"]
+Liliane: ここに来た理由は知らないけど……きっと、なにかのために戦っているのよね？ #id:442
+[voice path="res://Voice/L360.ogg" volume="0.0" bus="Voice"]
+Liliane: だったら、戻るまでの間にもっと強くなりなさい #id:443
+- あぁ。俺は強くならなければいけないんだ #id:444
+[voice path="res://Voice/L361.ogg" volume="0.0" bus="Voice"]
+Liliane: ふふ……じゃあ、決まりね。イヴリンちゃんも、いいでしょ？ #id:445
+[voice path="res://Voice/E104.ogg" volume="0.0" bus="Voice"]
+Evelyn: ……いいわ。賭けに乗ってあげる…… #id:446
+[voice path="res://Voice/E105.ogg" volume="0.0" bus="Voice"]
+Evelyn: ここまで来た貴方の執念……確かに見せてもらったわ #id:447
+[voice path="res://Voice/E106.ogg" volume="0.0" bus="Voice"]
+Evelyn: 折れずに第一層まで辿り着きなさい……私を、失望させないでね #id:448
+leave --All--
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="end_campfire_talk2"]
+[wait time="1.0"]
+[background fade="0.5"]
+join Liliane (2) center
+[voice path="res://Voice/L362.ogg" volume="0.0" bus="Voice"]
+Liliane: やれやれ……素直じゃないんだから。ああ見えて、根は優しいのよ、あの子 #id:449
+[voice path="res://Voice/L363.ogg" volume="0.0" bus="Voice"]
+Liliane: ……でも困ったわ #id:44a
+[voice path="res://Voice/L364.ogg" volume="0.0" bus="Voice"]
+Liliane: さっきは「強くする」なんて言っちゃったけど #id:44b
+[voice path="res://Voice/L365.ogg" volume="0.0" bus="Voice"]
+Liliane: ルドには魔力回路がないでしょう？ #id:44c
+[voice path="res://Voice/L366.ogg" volume="0.0" bus="Voice"]
+Liliane: 魔法を教えても意味がない……さて、どうしたものかしらね #id:44d
+[voice path="res://Voice/L367.ogg" volume="0.0" bus="Voice"]
+Liliane: そういえば、ルドの固有能力は？ #id:44e
+- 実は…… #id:44f
+[voice path="res://Voice/L368.ogg" volume="0.0" bus="Voice"]
+Liliane (4): へぇ、「略奪の体」……？ #id:450
+[voice path="res://Voice/L369.ogg" volume="0.0" bus="Voice"]
+Liliane: 聞いたことないわね、そんな能力 #id:451
+[voice path="res://Voice/L370.ogg" volume="0.0" bus="Voice"]
+Liliane (1): 他人の力を奪うなんて……ずいぶん面白いじゃない #id:452
+[voice path="res://Voice/L371.ogg" volume="0.0" bus="Voice"]
+Liliane: だったら、話は早いわ #id:453
+[voice path="res://Voice/L372.ogg" volume="0.0" bus="Voice"]
+Liliane: イヴリンちゃんの能力……欲しいでしょう？ #id:454
+[voice path="res://Voice/L373.ogg" volume="0.0" bus="Voice"]
+Liliane: でも、あの子はそう簡単に身体を預けるタイプじゃないものね #id:455
+[voice path="res://Voice/L374.ogg" volume="0.0" bus="Voice"]
+Liliane: ここは私が手を貸してあげるわ。任せておきなさい #id:456
+[voice path="res://Voice/L375.ogg" volume="0.0" bus="Voice"]
+Liliane: ただ……この前みたいに、ルドがすぐに果てちゃったら困るのよね？ #id:457
+[voice path="res://Voice/L376.ogg" volume="0.0" bus="Voice"]
+Liliane: だから、ベッドで訓練、してあげる…… #id:458
+[voice path="res://Voice/L377.ogg" volume="0.0" bus="Voice"]
+Liliane: あとで、わたしの部屋に来なさい #id:459
+leave Liliane
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="end_campfire_talk3"]
+[wait time="1.0"]
+[background fade="0.5"]
+[end_timeline]
+label 3-5-Lili2 #id:45a
+join Liliane center
+[voice path="res://Voice/L378.ogg" volume="0.0" bus="Voice"]
+Liliane: ふふっ……来たのね #id:45b
+leave Liliane
+[signal arg="hide_lili"]
+jump hscene/h10a
+[end_timeline]
+label 3-4-Sui #id:45c
+join Sui center
+[voice path="res://Voice/S236.ogg" volume="0.0" bus="Voice"]
+Sui: ルド。君が来るのを、楽しみにしてた #id:45d
+[voice path="res://Voice/S237.ogg" volume="0.0" bus="Voice"]
+Sui: 今回は、どんな知識を見せてくれる？ #id:45e
+leave Sui
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="2.0"]
+[background fade="0.5"]
+join Sui center
+[voice path="res://Voice/S238.ogg" volume="0.0" bus="Voice"]
+Sui: なるほど……本当に底が知れないね、君の世界は #id:45f
+[voice path="res://Voice/S239.ogg" volume="0.0" bus="Voice"]
+Sui: 「スマホ」とか「パソコン」とか……想像できないものばかり #id:460
+[voice path="res://Voice/S240.ogg" volume="0.0" bus="Voice"]
+Sui: それに、「ネット」…… #id:461
+[voice path="res://Voice/S241.ogg" volume="0.0" bus="Voice"]
+Sui: 無数の知が、互いに結びつき、誰でも手を伸ばせるなんて……まるで伝説の、神の蔵書庫みたい #id:462
+[voice path="res://Voice/S242.ogg" volume="0.0" bus="Voice"]
+Sui: そんな世界にいたら、誰でも大賢者になれるじゃない #id:463
+[voice path="res://Voice/S243.ogg" volume="0.0" bus="Voice"]
+Sui: もし、もしも可能なら……私も一度、君の世界を見てみたい #id:464
+[voice path="res://Voice/S244.ogg" volume="0.0" bus="Voice"]
+Sui: ……なんて。バカなこと言っちゃった #id:465
+[voice path="res://Voice/S245.ogg" volume="0.0" bus="Voice"]
+Sui: さて、知識の交換はここまでにしよう #id:466
+[voice path="res://Voice/S246.ogg" volume="0.0" bus="Voice"]
+Sui: これ以上話しても、私の理解が追いつかない #id:467
+[voice path="res://Voice/S247.ogg" volume="0.0" bus="Voice"]
+Sui: ともかく……「私を満足させる」という条件は、君は十分すぎるほど果たしてくれた #id:468
+[voice path="res://Voice/S248.ogg" volume="0.0" bus="Voice"]
+Sui: だから今度は、私の番 #id:469
+[voice path="res://Voice/S249.ogg" volume="0.0" bus="Voice"]
+Sui: 一つだけ……欲しいものを言って #id:46a
+[voice path="res://Voice/S250.ogg" volume="0.0" bus="Voice"]
+Sui: 私の「錬金術」の力を使えば、形ある物なら何でも作れるよ #id:46b
+- スイが欲しい #id:46c
+	[voice path="res://Voice/S251.ogg" volume="0.0" bus="Voice"]
+	Sui (4): ……わ、私？ #id:46d
+	[voice path="res://Voice/S252.ogg" volume="0.0" bus="Voice"]
+	Sui: 欲しい、って……それはどういう意味？ #id:46e
+	[voice path="res://Voice/S253.ogg" volume="0.0" bus="Voice"]
+	Sui (1): ……まさか、求婚……？ #id:46f
+	[voice path="res://Voice/S254.ogg" volume="0.0" bus="Voice"]
+	Sui: 君がくれた別世界の知識は、確かにとんでもなく貴重 #id:470
+	[voice path="res://Voice/S255.ogg" volume="0.0" bus="Voice"]
+	Sui: でも……それはだめ #id:471
+	[voice path="res://Voice/S256.ogg" volume="0.0" bus="Voice"]
+	Sui: 人間とエルフの関係なんて……最後はきっと、悲しい結末になるだけだよ #id:472
+	[voice path="res://Voice/S257.ogg" volume="0.0" bus="Voice"]
+	Sui: ……え、違う？単純に……私の体が欲しい？ #id:473
+- スイの体が欲しい #id:474
+	[voice path="res://Voice/S258.ogg" volume="0.0" bus="Voice"]
+	Sui (4): ……私の体？ #id:475
+[voice path="res://Voice/S259.ogg" volume="0.0" bus="Voice"]
+Sui: つまり……性交したい、ってこと？ #id:476
+[voice path="res://Voice/S260.ogg" volume="0.0" bus="Voice"]
+Sui (1): はぁ……そんなことでいいの？ #id:477
+[voice path="res://Voice/S261.ogg" volume="0.0" bus="Voice"]
+Sui: いいけど……また今度にしてもいい？ #id:478
+[voice path="res://Voice/S262.ogg" volume="0.0" bus="Voice"]
+Sui: 私、こういうの……何をどうすればいいのか全然分からないから #id:479
+[voice path="res://Voice/S263.ogg" volume="0.0" bus="Voice"]
+Sui: このままじゃ、きっと君を満足させられないと思う #id:47a
+[voice path="res://Voice/S264.ogg" volume="0.0" bus="Voice"]
+Sui: だから……少し調べて、勉強してからにさせて #id:47b
+[voice path="res://Voice/S265.ogg" volume="0.0" bus="Voice"]
+Sui: わたしの体なんて、どこに、そんな魅力があるっていうの？ #id:47c
+[voice path="res://Voice/S266.ogg" volume="0.0" bus="Voice"]
+Sui: ほんと、わけがわからない…… #id:47d
+leave Sui
+[end_timeline]
+label 3-4-Lili #id:47e
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="start_campfire_talk2"]
+[background fade="0.5"]
+join Evelyn (2) center
+[voice path="res://Voice/E107.ogg" volume="3.0" bus="Voice"]
+Evelyn: ……はぁ？嫌よ #id:47f
+join Liliane (2) center
+[voice path="res://Voice/L402.ogg" volume="0.0" bus="Voice"]
+Liliane: お願い、イヴリンちゃん。これも、ルドを強くするためよ #id:480
+[voice path="res://Voice/E108.ogg" volume="3.0" bus="Voice"]
+Evelyn: 馬鹿を言わないで。そんなこと、絶対にしないわ #id:481
+[voice path="res://Voice/L403.ogg" volume="0.0" bus="Voice"]
+Liliane (4): あら、そう…… #id:482
+[voice path="res://Voice/L404.ogg" volume="0.0" bus="Voice"]
+Liliane (1): 「無敗の戦乙女」も、その程度だったのね #id:483
+[voice path="res://Voice/E109.ogg" volume="0.0" bus="Voice"]
+Evelyn: ……なんですって？ #id:484
+[voice path="res://Voice/L405.ogg" volume="0.0" bus="Voice"]
+Liliane: まぁ、仕方ないわよね。聖教に育てられた「世間知らずの聖女様」だもの #id:485
+[voice path="res://Voice/L406.ogg" volume="0.0" bus="Voice"]
+Liliane: 男を知らない。自分の身体にも自信がない #id:486
+[voice path="res://Voice/L407.ogg" volume="0.0" bus="Voice"]
+Liliane (3): だから……怖いんでしょ？「負ける」のが #id:487
+[voice path="res://Voice/E110.ogg" volume="3.0" bus="Voice"]
+Evelyn (4): 負ける？この私が？ #id:488
+[voice path="res://Voice/L408.ogg" volume="0.0" bus="Voice"]
+Liliane: じゃあ、証明してみなさいよ #id:489
+[voice path="res://Voice/L409.ogg" volume="0.0" bus="Voice"]
+Liliane: 本物の強者はね、武器を握っているときだけじゃなく #id:48a
+[voice path="res://Voice/L410.ogg" volume="0.0" bus="Voice"]
+Liliane: ベッドの上でも主導権を握れるものよ #id:48b
+[voice path="res://Voice/L411.ogg" volume="0.0" bus="Voice"]
+Liliane: 誘って、翻弄して、支配して…… #id:48c
+[voice path="res://Voice/L412.ogg" volume="0.0" bus="Voice"]
+Liliane: 相手を自分の掌の上で転がして、果てさせる……それが「勝ち」 #id:48d
+[voice path="res://Voice/L413.ogg" volume="0.0" bus="Voice"]
+Liliane: ……わたしは、一度たりとも負けたことがないわよ？ #id:48e
+[voice path="res://Voice/L414.ogg" volume="0.0" bus="Voice"]
+Liliane: でも、イヴリンちゃんは怖くてできないよね #id:48f
+[voice path="res://Voice/L415.ogg" volume="0.0" bus="Voice"]
+Liliane: 逃げてもいいのよ？ただしその時点で、イヴリンちゃんの負け #id:490
+[voice path="res://Voice/E111.ogg" volume="3.0" bus="Voice"]
+Evelyn (3): 言わせておけば……！ #id:491
+[voice path="res://Voice/E112.ogg" volume="3.0" bus="Voice"]
+Evelyn: その勝負、受けてあげるわ！ #id:492
+[voice path="res://Voice/L416.ogg" volume="0.0" bus="Voice"]
+Liliane (5): ふふっ……そう来なくっちゃ #id:493
+[voice path="res://Voice/L417.ogg" volume="0.0" bus="Voice"]
+Liliane (1): それじゃあ頑張ってね、ルド #id:494
+leave --All--
+[signal arg="end_campfire_talk2"]
+jump hscene/h11a
+[end_timeline]
+label 3-4-Evelyn #id:495
+join Evelyn (3) center
+[voice path="res://Voice/E129b.ogg" volume="0.0" bus="Voice"]
+Evelyn: うぅっ…… #id:496
+[voice path="res://Voice/E130.ogg" volume="0.0" bus="Voice"]
+Evelyn: リリアンヌ……！ #id:497
+[voice path="res://Voice/E131.ogg" volume="0.0" bus="Voice"]
+Evelyn: 覚えてなさい……！絶対に仕返ししてあげる……！ #id:498
+leave Evelyn
+[end_timeline]
+label 3-3-Sui1 #id:499
+join Sui center
+[voice path="res://Voice/S267.ogg" volume="0.0" bus="Voice"]
+Sui: ……この前の話、なんだけど #id:49a
+[voice path="res://Voice/S268.ogg" volume="0.0" bus="Voice"]
+Sui: たぶん、もう……大丈夫、だと思う #id:49b
+[voice path="res://Voice/S269.ogg" volume="0.0" bus="Voice"]
+Sui: ……部屋に行こ？ #id:49c
+leave Sui
+jump hscene/h12a
+[end_timeline]
+label 3-3-Sui2 #id:49d
+join Sui center
+[voice path="res://Voice/S278.ogg" volume="0.0" bus="Voice"]
+Sui: ……ど、どうだった？ #id:49e
+[voice path="res://Voice/S279.ogg" volume="0.0" bus="Voice"]
+Sui: ……失望、してない……？ #id:49f
+- スイの体、気持ちよすぎて #id:4a0
+- またしたくなった #id:4a1
+[voice path="res://Voice/S280.ogg" volume="0.0" bus="Voice"]
+Sui: うぅ……さっきしたばかりでしょ…… #id:4a2
+[voice path="res://Voice/S281.ogg" volume="0.0" bus="Voice"]
+Sui: また今度にして…… #id:4a3
+[voice path="res://Voice/S282.ogg" volume="0.0" bus="Voice"]
+Sui (4): えっ、な、なに？次は足でって……？ #id:4a4
+[voice path="res://Voice/S283.ogg" volume="0.0" bus="Voice"]
+Sui (1): どういう意味……それ。足でどうやってするの？ #id:4a5
+[voice path="res://Voice/S284.ogg" volume="0.0" bus="Voice"]
+Sui: ……足で挟んで……？靴の匂いも……嗅ぎたい……？ #id:4a6
+[voice path="res://Voice/S285.ogg" volume="0.0" bus="Voice"]
+Sui (3): ……あのね。私、そういうのはあまり詳しくないけど #id:4a7
+[voice path="res://Voice/S286.ogg" volume="0.0" bus="Voice"]
+Sui: でも、それは……どう考えても非常識で非合理な行為 #id:4a8
+[voice path="res://Voice/S287.ogg" volume="0.0" bus="Voice"]
+Sui: まったく……俗に言う「変態」ってやつ？ #id:4a9
+leave Sui
+[end_timeline]
+label 3-3-Evelyn #id:4aa
+join Evelyn (1) center
+[voice path="res://Voice/E132.ogg" volume="0.0" bus="Voice"]
+Evelyn: この前のこと…… #id:4ab
+- ま、待って！怒ってるなら…… #id:4ac
+[voice path="res://Voice/E133.ogg" volume="0.0" bus="Voice"]
+Evelyn: 落ち着きなさい、別に怒ってないわ #id:4ad
+[voice path="res://Voice/E134.ogg" volume="0.0" bus="Voice"]
+Evelyn: ……わかってる。あれは貴方の意思じゃなかったんでしょ？ #id:4ae
+[voice path="res://Voice/E135.ogg" volume="0.0" bus="Voice"]
+Evelyn (4): あの女……リリアンヌが仕組んだことよね #id:4af
+[voice path="res://Voice/E136.ogg" volume="0.0" bus="Voice"]
+Evelyn: 想像できるわ……どうせあの女のことだから、人を弄んで、余裕ぶった顔をしてたんでしょう？ #id:4b0
+[voice path="res://Voice/E137b.ogg" volume="0.0" bus="Voice"]
+Evelyn: ……悔しいわよね？むかつくわよね？ #id:4b1
+[voice path="res://Voice/E138.ogg" volume="0.0" bus="Voice"]
+Evelyn: 貴方も被害者。だったら、この件では私たちは仲間よ #id:4b2
+[voice path="res://Voice/E139.ogg" volume="0.0" bus="Voice"]
+Evelyn: ねぇ、見てみたくないかしら？あの女が絶頂で崩れる姿を #id:4b3
+[voice path="res://Voice/E140.ogg" volume="0.0" bus="Voice"]
+Evelyn (4): ふふ……私に、いい作戦があるの #id:4b4
+- 作戦？ #id:4b5
+[voice path="res://Voice/E141.ogg" volume="0.0" bus="Voice"]
+Evelyn: リリアンヌの部屋へ行きましょう。行けばわかるわ #id:4b6
+leave Evelyn
+[end_timeline]
+label 3-3-Lili #id:4b7
+if Game.in_gallary_mode == true:
+	[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+	#把男主传送到莉莉房门口，并且显示莉莉
+	[signal arg="enter_h13_from_gallary"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+join Liliane center
+[voice path="res://Voice/L429.ogg" volume="0.0" bus="Voice"]
+Liliane: あら、ルド。また「訓練」でもしに来たの？ふふっ……もちろん大歓迎よ #id:4b8
+[voice path="res://Voice/L431.ogg" volume="0.0" bus="Voice"]
+Liliane: いいわよ、今日はどれくらいもつかしら…… #id:4b9
+leave Liliane
+[signal arg="3-3-Lili_time_stop"]
+[wait time="4.0"]
+join Evelyn (4) center
+[voice path="res://Voice/E142.ogg" volume="0.0" bus="Voice"]
+Evelyn: ……これが作戦よ #id:4ba
+[voice path="res://Voice/E143.ogg" volume="0.0" bus="Voice"]
+Evelyn: 時間が止まっている間、感覚だけはそのまま残るの #id:4bb
+[voice path="res://Voice/E144.ogg" volume="0.0" bus="Voice"]
+Evelyn: その時に感じた刺激は全て、時が動き出した瞬間、一気に押し寄せる #id:4bc
+[voice path="res://Voice/E145.ogg" volume="0.0" bus="Voice"]
+Evelyn: だから……貴方には、何度も何度も、リリアンヌを攻めてもらうわ #id:4bd
+[voice path="res://Voice/E146-retake.ogg" volume="0.0" bus="Voice"]
+Evelyn: 動けないリリアンヌを、そのまま絶頂まで……いえ、それ以上に追い詰めてあげて #id:4be
+[voice path="res://Voice/E147.ogg" volume="0.0" bus="Voice"]
+Evelyn: ふふふ……時が動き出した瞬間、あの余裕綽々の顔がどう崩れるのか……見物だわ #id:4bf
+[voice path="res://Voice/E148.ogg" volume="0.0" bus="Voice"]
+Evelyn: それじゃあ、任せたわ。……できるわよね？ #id:4c0
+leave Evelyn
+[signal arg="hide_lili"]
+jump hscene/h13a
+[end_timeline]
+label 3-2-Sui #id:4c1
+join Sui center
+[voice path="res://Voice/S288.ogg" volume="0.0" bus="Voice"]
+Sui: ……この店、弾薬販売くらいしか、まともな商売になってないんだよね #id:4c2
+[voice path="res://Voice/S289.ogg" volume="0.0" bus="Voice"]
+Sui: 他に、なにを売ろう…… #id:4c3
+[voice path="res://Voice/S290.ogg" volume="0.0" bus="Voice"]
+Sui: 私の能力は大抵のものが作れるから #id:4c4
+[voice path="res://Voice/S291.ogg" volume="0.0" bus="Voice"]
+Sui: 今まではどこへ行っても、その土地の需要に合わせて作って売ってたんだけど #id:4c5
+[voice path="res://Voice/S292.ogg" volume="0.0" bus="Voice"]
+Sui: でも、この地下牢には需要がほとんどない #id:4c6
+[voice path="res://Voice/S293.ogg" volume="0.0" bus="Voice"]
+Sui: お客さんは君だけなんだから #id:4c7
+- 武器屋はどうだ？ #id:4c8
+[voice path="res://Voice/S294.ogg" volume="0.0" bus="Voice"]
+Sui: 武器屋か……そうね #id:4c9
+[voice path="res://Voice/S295.ogg" volume="0.0" bus="Voice"]
+Sui: ルドが見せてくれた銃の構造をじっくり研究するのも、時間潰しにはちょうどいいし #id:4ca
+[voice path="res://Voice/S296.ogg" volume="0.0" bus="Voice"]
+Sui: それを作ってみようか #id:4cb
+[voice path="res://Voice/S297.ogg" volume="0.0" bus="Voice"]
+Sui: 安心して、外に流通させるつもりはないから #id:4cc
+[voice path="res://Voice/S298.ogg" volume="0.0" bus="Voice"]
+Sui: 全て、ルドのために作って置いておく #id:4cd
+[voice path="res://Voice/S299.ogg" volume="0.0" bus="Voice"]
+Sui: こんなものが外に出回ったら、世界がどうなるか分からないしね #id:4ce
+leave Sui
+[end_timeline]
+label 3-2-Lili #id:4cf
+join Evelyn (2) center
+[voice path="res://Voice/E165.ogg" volume="0.0" bus="Voice"]
+Evelyn: 床に転がって痙攣して……あれだけみっともない絶頂姿を晒したくせに…… #id:4d0
+[voice path="res://Voice/E166.ogg" volume="0.0" bus="Voice"]
+Evelyn: よくもまあ、平気な顔で現れたものね…… #id:4d1
+join Liliane (4) center
+[voice path="res://Voice/L433.ogg" volume="0.0" bus="Voice"]
+Liliane: え？あんなの、恥ずかしがるようなものじゃないわよ？ #id:4d2
+- ……この前はごめん #id:4d3
+[voice path="res://Voice/L434.ogg" volume="0.0" bus="Voice"]
+Liliane (1): ふふ、ルドが謝ることなんてないわ #id:4d4
+[voice path="res://Voice/L435.ogg" volume="0.0" bus="Voice"]
+Liliane: むしろ……癖になりそうなくらいよ♡ #id:4d5
+[voice path="res://Voice/L436.ogg" volume="0.0" bus="Voice"]
+Liliane: また今度、してもらおうかしら♡ #id:4d6
+leave Liliane
+[voice path="res://Voice/E167.ogg" volume="0.0" bus="Voice"]
+Evelyn: ……貴方、本当に破廉恥な女ね…… #id:4d7
+- イヴリン、頼みがある #id:4d8
+[voice path="res://Voice/E168.ogg" volume="0.0" bus="Voice"]
+Evelyn (1): 「心の器」の儀式？いいわよ #id:4d9
+[voice path="res://Voice/E169.ogg" volume="0.0" bus="Voice"]
+Evelyn: もう、あんなことまでした仲でしょう #id:4da
+[voice path="res://Voice/E170.ogg" volume="0.0" bus="Voice"]
+Evelyn: 今さら恥じたりしないわ #id:4db
+leave Evelyn
+[signal arg="end_campfire_talk2"]
+jump hscene/h14a
+[end_timeline]
+label 3-1-Lili #id:4dc
+join Liliane (1) center
+[voice path="res://Voice/L437.ogg" volume="0.0" bus="Voice"]
+Liliane: ……ねぇ、ルドは自分の時代に戻ったら、どうするつもり？ #id:4dd
+[voice path="res://Voice/L438.ogg" volume="0.0" bus="Voice"]
+Liliane (4): 一人の少女を救う？そうなんだ #id:4de
+[voice path="res://Voice/L439.ogg" volume="0.0" bus="Voice"]
+Liliane (1): ねえ、その子ってどんな女の子？ #id:4df
+[voice path="res://Voice/L440.ogg" volume="0.0" bus="Voice"]
+Liliane: ……冷静で、強くて、いつも一緒に戦ってくれる #id:4e0
+[voice path="res://Voice/L441.ogg" volume="0.0" bus="Voice"]
+Liliane: けれど、本当は優しくて、とても繊細な子…… #id:4e1
+[voice path="res://Voice/L442.ogg" volume="0.0" bus="Voice"]
+Liliane: なるほど、わたしとは正反対ね #id:4e2
+[voice path="res://Voice/L443.ogg" volume="0.0" bus="Voice"]
+Liliane: その子にとって、ルドはきっと「お姫様を救う王子様」ってところかしら #id:4e3
+[voice path="res://Voice/L444b.ogg" volume="0.0" bus="Voice"]
+Liliane: 少し、羨ましいわ……その女の子が、わたしだったらよかったのに #id:4e4
+[voice path="res://Voice/L445.ogg" volume="0.0" bus="Voice"]
+Liliane: ……イヴリンちゃんと戦う覚悟はできた？ #id:4e5
+[voice path="res://Voice/L446.ogg" volume="0.0" bus="Voice"]
+Liliane (1): できたなら、行きなさい。……頑張ってね、ルド #id:4e6
+leave Liliane
+[end_timeline]
+label 3-1-Sui #id:4e7
+join Sui (1) center
+[voice path="res://Voice/S300.ogg" volume="0.0" bus="Voice"]
+Sui: イヴリンと戦う…… #id:4e8
+[voice path="res://Voice/S301.ogg" volume="0.0" bus="Voice"]
+Sui: まさか、そんな展開になってたなんて #id:4e9
+[voice path="res://Voice/S302.ogg" volume="0.0" bus="Voice"]
+Sui: 残念だけど、私には手伝えることがないよ #id:4ea
+[voice path="res://Voice/S303.ogg" volume="0.0" bus="Voice"]
+Sui: 本当に大丈夫？ #id:4eb
+[voice path="res://Voice/S304.ogg" volume="0.0" bus="Voice"]
+Sui: 魔法を使えない君が、人類最強の戦乙女と戦うなんて #id:4ec
+[voice path="res://Voice/S305.ogg" volume="0.0" bus="Voice"]
+Sui: 応援したい気持ちはあるけど……どう考えても無茶だよ？ #id:4ed
+- 実は…… #id:4ee
+[voice path="res://Voice/S306.ogg" volume="0.0" bus="Voice"]
+Sui (4): ……え？「略奪の体」……？ #id:4ef
+[voice path="res://Voice/S307.ogg" volume="0.0" bus="Voice"]
+Sui: 私の能力も奪ったの……？ #id:4f0
+[voice path="res://Voice/S308.ogg" volume="0.0" bus="Voice"]
+Sui (1): じゃあ今は、自分で弾薬を作れるってこと？ #id:4f1
+[voice path="res://Voice/S309.ogg" volume="0.0" bus="Voice"]
+Sui (3): ……そっか。あのとき、欲しがったのは……私じゃなくて、私の能力だったんだ…… #id:4f2
+[voice path="res://Voice/S310.ogg" volume="0.0" bus="Voice"]
+Sui: 最低…… #id:4f3
+leave Sui
+[end_timeline]
+label 3-boss1 #id:4f4
+join Evelyn (4) center
+[voice path="res://Voice/E179.ogg" volume="0.0" bus="Voice"]
+Evelyn: よくここまで辿り着いたわね…… #id:4f5
+[voice path="res://Voice/E180.ogg" volume="0.0" bus="Voice"]
+Evelyn: 安心しなさい。手加減くらいはしてあげるから。「時間停止」なんて使わないわ #id:4f6
+[voice path="res://Voice/E181.ogg" volume="0.0" bus="Voice"]
+Evelyn: そんなものを使ったら、貴方が可哀想だもの #id:4f7
+[voice path="res://Voice/E182.ogg" volume="0.0" bus="Voice"]
+Evelyn: その身に刻みなさい、格の違いというものを #id:4f8
+leave Evelyn
+[signal arg="1st_ballte_start"]
+[end_timeline]
+label 3-boss2 #id:4f9
+join Evelyn (2) center
+[voice path="res://Voice/E183.ogg" volume="0.0" bus="Voice"]
+Evelyn: ま、待ちなさい！私の負けよ！ #id:4fa
+leave Evelyn
+[signal arg="1st_ballte_end"]
+[end_timeline]
+label 3-0-Lili1 #id:4fb
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="start_campfire_talk2"]
+[background fade="0.5"]
+join Liliane (4) center
+[voice path="res://Voice/L447.ogg" volume="0.0" bus="Voice"]
+Liliane: ……あらあら、珍しくボロボロね、イヴリンちゃん #id:4fc
+join Evelyn (3) center
+[voice path="res://Voice/E184.ogg" volume="0.0" bus="Voice"]
+Evelyn: くっ……「時間停止」を使えば勝てたのに……！ #id:4fd
+[voice path="res://Voice/E185.ogg" volume="0.0" bus="Voice"]
+Evelyn: 卑怯者！この私の技を、私に向けるなんて……！ #id:4fe
+[voice path="res://Voice/L448.ogg" volume="0.0" bus="Voice"]
+Liliane (1): 言い訳はみっともないわよ、イヴリンちゃん #id:4ff
+[voice path="res://Voice/L449.ogg" volume="0.0" bus="Voice"]
+Liliane: 今さら何を言っても、負けは負けよ #id:500
+[voice path="res://Voice/E186.ogg" volume="0.0" bus="Voice"]
+Evelyn: ぐぬぬ……ちょ、ちょっと手を抜いただけなんだからっ！ #id:501
+[voice path="res://Voice/L450.ogg" volume="0.0" bus="Voice"]
+Liliane: はいはい #id:502
+[voice path="res://Voice/L451.ogg" volume="0.0" bus="Voice"]
+Liliane: やるわね、ルド。まさかここまで強くなるなんて……あら？ #id:503
+leave --All--
+[signal arg="player_get_transparent"]
+[wait time="3.0"]
+join Liliane (2) center
+[voice path="res://Voice/L452.ogg" volume="0.0" bus="Voice"]
+Liliane: ねぇ、体……少し透けてきてない？ #id:504
+join Evelyn center
+[voice path="res://Voice/E187.ogg" volume="0.0" bus="Voice"]
+Evelyn: どうやら、この時代に滞在できる時間が……限界に近いようね #id:505
+[voice path="res://Voice/L453.ogg" volume="0.0" bus="Voice"]
+Liliane: ……イヴリンちゃん、約束よ。召喚魔法を使ってもらうわ #id:506
+[voice path="res://Voice/L454.ogg" volume="0.0" bus="Voice"]
+Liliane: ルドも、最後まで見ていくわよね？ #id:507
+leave --All--
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="end_campfire_talk2"]
+[wait time="1.0"]
+[background fade="0.5"]
+[end_timeline]
+label 3-0-Sui #id:508
+join Sui center
+[voice path="res://Voice/S311.ogg" volume="0.0" bus="Voice"]
+Sui: もうすぐここを離れるって、聞いた #id:509
+[voice path="res://Voice/S312.ogg" volume="0.0" bus="Voice"]
+Sui: 元の世界に帰るの？ #id:50a
+[voice path="res://Voice/S313.ogg" volume="0.0" bus="Voice"]
+Sui: ……えっ？未来に……？ #id:50b
+[voice path="res://Voice/S314.ogg" volume="0.0" bus="Voice"]
+Sui: 五十年後と、百年後に、またここへ戻ってくるってこと？ #id:50c
+[voice path="res://Voice/S315.ogg" volume="0.0" bus="Voice"]
+Sui: なんだ、それならまた会えるじゃない #id:50d
+[voice path="res://Voice/S316.ogg" volume="0.0" bus="Voice"]
+Sui: じゃあ、そのときまで……私はここで待ってる #id:50e
+[voice path="res://Voice/S317.ogg" volume="0.0" bus="Voice"]
+Sui: 武器屋を開くって決めたんだから #id:50f
+[voice path="res://Voice/S318.ogg" volume="0.0" bus="Voice"]
+Sui: あなたという唯一のお客さんに、買ってもらわないと困る #id:510
+[voice path="res://Voice/S319.ogg" volume="0.0" bus="Voice"]
+Sui: ……寂しくないのか、って？ #id:511
+[voice path="res://Voice/S320.ogg" volume="0.0" bus="Voice"]
+Sui: 百年なんて、人間にとっては長いけど…… #id:512
+[voice path="res://Voice/S321.ogg" volume="0.0" bus="Voice"]
+Sui: エルフには、ほんの少しの時間だよ #id:513
+[voice path="res://Voice/S322.ogg" volume="0.0" bus="Voice"]
+Sui: ……でも、その頃の君は、きっと私のことなんて覚えてないんだろうね #id:514
+[voice path="res://Voice/S323.ogg" volume="0.0" bus="Voice"]
+Sui: 今の出来事は、百年後のあなたにとって「未来」なんだから #id:515
+[voice path="res://Voice/S324.ogg" volume="0.0" bus="Voice"]
+Sui: そう考えると……ちょっと寂しいかも #id:516
+[voice path="res://Voice/S325.ogg" volume="0.0" bus="Voice"]
+Sui: ……あ、もう時間みたいだね #id:517
+- 行ってくる #id:518
+[voice path="res://Voice/S326.ogg" volume="0.0" bus="Voice"]
+Sui: ……いってらっしゃい #id:519
+leave Sui
+[end_timeline]
+label 3-0-Lili2 #id:51a
+[signal arg="light2"]
+[wait time="1.0"]
+join Evelyn center
+[voice path="res://Voice/E188.ogg" volume="3.0" bus="Voice"]
+Evelyn: ……場所はここでいいわね #id:51b
+[voice path="res://Voice/E189.ogg" volume="3.0" bus="Voice"]
+Evelyn: リリアンヌが囚われていた階層だし、召喚された者もすぐに気付くはず #id:51c
+[voice path="res://Voice/E190.ogg" volume="3.0" bus="Voice"]
+Evelyn: 魔法陣の展開は、私が行うわ。発動の時間指定は…… #id:51d
+[voice path="res://Voice/E191.ogg" volume="3.0" bus="Voice"]
+Evelyn: ……百年後。リリアンヌの魔力がほぼ吸いつくされる頃ね #id:51e
+[voice path="res://Voice/E192.ogg" volume="3.0" bus="Voice"]
+Evelyn: リリアンヌは、心の中で「呼びたい者」の姿を強く思い浮かべて #id:51f
+[voice path="res://Voice/E193.ogg" volume="3.0" bus="Voice"]
+Evelyn: ……変なこと、考えないでよね？ #id:520
+join Liliane center
+[voice path="res://Voice/L455.ogg" volume="0.0" bus="Voice"]
+Liliane: はい、質問！ #id:521
+[voice path="res://Voice/L456.ogg" volume="0.0" bus="Voice"]
+Liliane: 召喚された人は、どうやって「自分がなにをすべきか」を知るんですか？ #id:522
+[voice path="res://Voice/E194.ogg" volume="3.0" bus="Voice"]
+Evelyn: ……なるほど、それは問題ね #id:523
+[voice path="res://Voice/E195.ogg" volume="3.0" bus="Voice"]
+Evelyn: そうね……「録音石」を残しておくのはどうかしら？ #id:524
+[voice path="res://Voice/E196.ogg" volume="3.0" bus="Voice"]
+Evelyn: 召喚された瞬間、同時に言葉が流れるようにしておけばいい #id:525
+[voice path="res://Voice/L457.ogg" volume="0.0" bus="Voice"]
+Liliane: それ、いいわね！ #id:526
+[voice path="res://Voice/E197.ogg" volume="3.0" bus="Voice"]
+Evelyn: それじゃあ、始めるわよ……こほん…… #id:527
+[voice path="res://Voice/E198.ogg" volume="3.0" bus="Voice"]
+Evelyn: 「囚われし者を……救いなさい……」 #id:528
+[voice path="res://Voice/E199.ogg" volume="3.0" bus="Voice"]
+Evelyn: 「それが……召喚された貴方の使命……」 #id:529
+[voice path="res://Voice/E200.ogg" volume="3.0" bus="Voice"]
+Evelyn: 「元の世界へ帰りたければ……使命を果たしなさい……」 #id:52a
+[voice path="res://Voice/L458.ogg" volume="0.0" bus="Voice"]
+Liliane: ぷっ……イヴリンちゃん、そんな真面目な声出すなんて、似合わなすぎ #id:52b
+[voice path="res://Voice/E201cut.ogg" volume="3.0" bus="Voice"]
+Evelyn (3): ちょっと！笑わないでよ！こっちは真剣なんだから！ #id:52c
+[voice path="res://Voice/E202.ogg" volume="3.0" bus="Voice"]
+Evelyn (1): ……でも、正直少し不安ね。これだけでいいのかしら…… #id:52d
+[voice path="res://Voice/E203.ogg" volume="3.0" bus="Voice"]
+Evelyn: うーん……そうだ、近くに私のペンダントも置いておくわ #id:52e
+[voice path="res://Voice/E204.ogg" volume="3.0" bus="Voice"]
+Evelyn: 時間の力が宿ってる……きっと助けになるはずだから #id:52f
+[voice path="res://Voice/L459.ogg" volume="0.0" bus="Voice"]
+Liliane (4): えっ？そのペンダント…… #id:530
+[voice path="res://Voice/E205.ogg" volume="3.0" bus="Voice"]
+Evelyn: どうしたの？リリアンヌ #id:531
+[voice path="res://Voice/L460.ogg" volume="0.0" bus="Voice"]
+Liliane (1): ……ううん、なんでもないわ #id:532
+[voice path="res://Voice/E206.ogg" volume="3.0" bus="Voice"]
+Evelyn: よし、これで準備は完了ね #id:533
+[voice path="res://Voice/E207.ogg" volume="3.0" bus="Voice"]
+Evelyn: 残り時間も少ないわ。ここで、やり残したことはある？ #id:534
+leave --All--
+[signal arg="player_get_transparent2"]
+[wait time="2.0"]
+（もう、体がほぼ透明に……） #id:535
+（……強い時間の力を感じる） #id:536
+- もう行かなきゃ #id:537
+join Evelyn center
+[voice path="res://Voice/E208.ogg" volume="3.0" bus="Voice"]
+Evelyn: そう……なら、早く行ってきなさい #id:538
+join Liliane center
+[voice path="res://Voice/L461.ogg" volume="0.0" bus="Voice"]
+Liliane: ルド！あなたに会えて、よかったわ！ #id:539
+[voice path="res://Voice/L462.ogg" volume="0.0" bus="Voice"]
+Liliane: ……百年後が楽しみね #id:53a
+leave --All--
+[signal arg="chapter3_end"]
+[end_timeline]

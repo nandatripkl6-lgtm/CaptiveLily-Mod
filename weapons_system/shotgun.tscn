@@ -1,0 +1,104 @@
+[gd_scene load_steps=11 format=3 uid="uid://lkt4g81p4ajw"]
+
+[ext_resource type="PackedScene" uid="uid://crww7r7yivibf" path="res://weapons_system/rangedweapon.tscn" id="1"]
+[ext_resource type="Script" uid="uid://4gh6tjkgb6rv" path="res://scripts/weapons/shotgun.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://c4w3qjgyfctx1" path="res://weapons_system/weapon_sprites/shell_shotgun.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://nnmmxvgt0h87" path="res://weapons_system/weapon_sprites/weapons.png" id="4"]
+[ext_resource type="PackedScene" uid="uid://betto5kvwitc4" path="res://weapons_system/bullet.tscn" id="5"]
+[ext_resource type="Texture2D" uid="uid://cyyw4j17iykxp" path="res://weapons_system/ThrowBullet_Muzzle/[FULL_MUZZLE_FLASH] Shotgun_V1.02.png" id="6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6a11j"]
+atlas = ExtResource("4")
+region = Rect2(14, 29, 63, 23)
+
+[sub_resource type="Animation" id="Animation_fpisb"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Muzzle/MuzzleFlashEffect:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Muzzle/MuzzleFlashLight:energy")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_6a11j"]
+resource_name = "fire"
+length = 0.2
+step = 0.02
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Muzzle/MuzzleFlashEffect:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.02, 0.04, 0.06, 0.1, 0.14, 0.18, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5, 6, 0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Muzzle/MuzzleFlashLight:energy")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.04, 0.08),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 5.0, 0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_rf46a"]
+_data = {
+&"RESET": SubResource("Animation_fpisb"),
+&"fire": SubResource("Animation_6a11j")
+}
+
+[node name="Shotgun" instance=ExtResource("1")]
+script = ExtResource("2")
+bullet_number = 3
+shell_sprite = ExtResource("3")
+weapon_type = "Shotgun"
+weapon_icon = SubResource("AtlasTexture_6a11j")
+projectile_scene = ExtResource("5")
+
+[node name="WeaponSprite" parent="." index="0"]
+position = Vector2(15, 2)
+texture = ExtResource("4")
+region_enabled = true
+region_rect = Rect2(150, 35, 55, 12)
+
+[node name="Muzzle" parent="." index="1"]
+position = Vector2(41, 0)
+
+[node name="MuzzleFlashEffect" parent="Muzzle" index="0"]
+position = Vector2(-24, 1)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("6")
+hframes = 7
+region_enabled = true
+region_rect = Rect2(0, 0, 1120, 32)
+
+[node name="FireAnimation" parent="." index="2"]
+libraries = {
+&"": SubResource("AnimationLibrary_rf46a")
+}

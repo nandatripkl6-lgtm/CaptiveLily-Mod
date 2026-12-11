@@ -1,0 +1,74 @@
+[gd_scene load_steps=11 format=3 uid="uid://b0gxhywhsvm00"]
+
+[ext_resource type="Script" uid="uid://dx5rlbplo703y" path="res://scripts/effects/heal_effect.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cy6alqc6b2hn1" path="res://resources/specialeffects/Regen.png" id="2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_swvxx"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_od4s4"]
+atlas = ExtResource("2")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cih4y"]
+atlas = ExtResource("2")
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yjplp"]
+atlas = ExtResource("2")
+region = Rect2(288, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7j3je"]
+atlas = ExtResource("2")
+region = Rect2(384, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lhng4"]
+atlas = ExtResource("2")
+region = Rect2(0, 96, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b83u6"]
+atlas = ExtResource("2")
+region = Rect2(288, 96, 96, 96)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bvtfx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_swvxx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_od4s4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cih4y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yjplp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7j3je")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lhng4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b83u6")
+}],
+"loop": false,
+"name": &"default",
+"speed": 6.0
+}]
+
+[node name="HealEffect" type="Node2D"]
+script = ExtResource("1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(3, -56)
+scale = Vector2(1.5, 1.5)
+sprite_frames = SubResource("SpriteFrames_bvtfx")
+autoplay = "default"
+frame = 6
+frame_progress = 1.0
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]

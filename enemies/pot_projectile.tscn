@@ -1,0 +1,125 @@
+[gd_scene load_steps=17 format=3 uid="uid://ctts6gb360u7d"]
+
+[ext_resource type="Script" uid="uid://bov0j8gx7a4t7" path="res://scripts/enemies/boss_2_projectile.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cswsuqtxj1jh8" path="res://resources/enemies/Pot Creature/atk2 projectile-travelling.png" id="2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hfabe"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ugv8l"]
+atlas = ExtResource("2")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_meytc"]
+atlas = ExtResource("2")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sb7up"]
+atlas = ExtResource("2")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rhs33"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8wkni"]
+atlas = ExtResource("2")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jfrby"]
+atlas = ExtResource("2")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0v1ht"]
+atlas = ExtResource("2")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ex2c4"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2ugkp"]
+atlas = ExtResource("2")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pgdcu"]
+atlas = ExtResource("2")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7px4x"]
+atlas = ExtResource("2")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_r7506"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hfabe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ugv8l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_meytc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sb7up")
+}],
+"loop": false,
+"name": &"destroy",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rhs33")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8wkni")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jfrby")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0v1ht")
+}],
+"loop": false,
+"name": &"hit",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ex2c4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2ugkp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pgdcu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7px4x")
+}],
+"loop": true,
+"name": &"loop",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hfabe"]
+radius = 11.0454
+
+[node name="PotProjectile" type="Area2D" groups=["Parryable"]]
+collision_layer = 65536
+collision_mask = 16
+script = ExtResource("1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_r7506")
+animation = &"destroy"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_hfabe")
+
+[node name="Timer" type="Timer" parent="."]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

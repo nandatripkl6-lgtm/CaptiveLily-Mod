@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://b6nopicshhhfn"]
+
+[ext_resource type="Script" uid="uid://c2xx2mh0v6yro" path="res://scripts/UI/popup_item.gd" id="1"]
+
+[node name="PopupItem" type="Sprite2D"]
+script = ExtResource("1")

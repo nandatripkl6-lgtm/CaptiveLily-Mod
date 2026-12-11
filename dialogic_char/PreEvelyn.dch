@@ -1,0 +1,38 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+&"_translation_id": "734",
+&"color": Color(1, 1, 1, 1),
+&"custom_info": {
+"sound_mood_default": "",
+"sound_moods": {},
+"style": ""
+},
+&"default_portrait": "1",
+&"description": "",
+&"display_name": "？？？",
+&"mirror": false,
+&"nicknames": [""],
+&"offset": Vector2(350, 640),
+&"portraits": {
+"1": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Evelyn/Evelyn_01.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"2": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Evelyn/Evelyn_02.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+}
+},
+&"scale": 2.0
+}

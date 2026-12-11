@@ -1,0 +1,43 @@
+[gd_scene load_steps=8 format=3 uid="uid://ru2kmb5h6ymu"]
+
+[ext_resource type="Script" uid="uid://d35w1kxuxr5h" path="res://scripts/interactable_objects/chained_heroin.gd" id="1"]
+[ext_resource type="Shader" uid="uid://nxjv12sgo3sp" path="res://shaders/sprite_outline.gdshader" id="2"]
+[ext_resource type="Texture2D" uid="uid://clxnkqqi0a1fb" path="res://characters/maou1sprite/chain.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://o8tnm8n68vin" path="res://characters/maou1sprite/chained_heroin1.png" id="4"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_uwvd3"]
+shader = ExtResource("2")
+shader_parameter/outline_width = 0.0
+shader_parameter/outline_color = Color(1, 1, 1, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3jtua"]
+size = Vector2(60, 30)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8diov"]
+radius = 9.0
+
+[node name="ChainedHeroin" type="Area2D" node_paths=PackedStringArray("sprite")]
+script = ExtResource("1")
+sprite = NodePath("Sprite2D")
+metadata/_custom_type_script = "uid://btmqu34lfjigc"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+material = SubResource("ShaderMaterial_uwvd3")
+position = Vector2(0, -33)
+texture = ExtResource("3")
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+position = Vector2(-1, -39)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 15)
+shape = SubResource("RectangleShape2D_3jtua")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 512
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(0, 9)
+shape = SubResource("CircleShape2D_8diov")

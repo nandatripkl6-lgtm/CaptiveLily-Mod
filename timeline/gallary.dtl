@@ -1,0 +1,247 @@
+label Valette #id:5e6
+[signal arg="cat_show"]
+[wait time="2.0"]
+join Valette center
+[voice path="res://Voice/V105.ogg" volume="3.0" bus="Voice"]
+Valette: あら？こんなところに猫？ #id:5e7
+Keiko: 失礼ね。そんなに見つめないでくれる？ #id:5e8
+[voice path="res://Voice/V106.ogg" volume="-2.0" bus="Voice"]
+Valette: しゃ、喋った！？ 猫が喋ったわ！？ #id:5e9
+Keiko: そんなに驚くこと？ #id:5ea
+[voice path="res://Voice/V107.ogg" volume="-2.0" bus="Voice"]
+Valette: だって、猫が喋ってるのよ！？ #id:5eb
+Keiko: わたしはただの猫じゃない #id:5ec
+Keiko: わが名は、圭子・アリスタ・アストレル #id:5ed
+Keiko: 星の海を越えて遠い世界からやってきたのだ #id:5ee
+[voice path="res://Voice/V108.ogg" volume="3.0" bus="Voice"]
+Valette: へぇ……そう…… #id:5ef
+[voice path="res://Voice/V109.ogg" volume="3.0" bus="Voice"]
+Valette: でも、どうして……私はまたここに？たしか私は…… #id:5f0
+Keiko: ここは時空が溶け合う場所 #id:5f1
+Keiko: 異なる世界線が交わる、特別な空間 #id:5f2
+Keiko: なぜあなたがここに戻ってこられたか……。全部この男のおかげよ #id:5f3
+- 俺？ #id:5f4
+Keiko: 彼の強い願いが、この空間を生み出したの #id:5f5
+[voice path="res://Voice/V110.ogg" volume="3.0" bus="Voice"]
+Valette: ルドの願い……？ #id:5f6
+Keiko: ええ。女の子とエッチしたい、という願いね #id:5f7
+[voice path="res://Voice/V111.ogg" volume="3.0" bus="Voice"]
+Valette: ……そうだったの？ #id:5f8
+- 弁解のしようがないな…… #id:5f9
+Keiko: じゃ、私はこれで失礼するわ #id:5fa
+Keiko: あとは好きに楽しみなさい #id:5fb
+leave Valette
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="cat_disappear"]
+[background fade="0.5"]
+[end_timeline]
+label Noa #id:5fc
+join Noa (3) center
+[voice path="res://Voice/N134.ogg" volume="3.0" bus="Voice"]
+Noa: ……ここは、地下牢？ #id:5fd
+[voice path="res://Voice/N135.ogg" volume="3.0" bus="Voice"]
+Noa (1): 五十年ぶりだね、なんだか懐かしい #id:5fe
+[voice path="res://Voice/N136.ogg" volume="3.0" bus="Voice"]
+Noa (3): でも、どうして私がここに？ #id:5ff
+join Sui (1) center
+[voice path="res://Voice/S380.ogg" volume="0.0" bus="Voice"]
+Sui: どうやら、ルドの願望で作られた幻想空間に、わたしたちが巻き込まれたらしい #id:600
+[voice path="res://Voice/N137a.ogg" volume="3.0" bus="Voice"]
+Noa: 幻想空間か…… #id:601
+[voice path="res://Voice/N137b.ogg" volume="3.0" bus="Voice"]
+Noa (1): よくわかんないけど、すごいね #id:602
+- ノア、生きててよかった…… #id:603
+[voice path="res://Voice/N138.ogg" volume="3.0" bus="Voice"]
+Noa (2): ふふ、騙されたでしょ？ルドくん、いい顔してたよ #id:604
+[voice path="res://Voice/N139.ogg" volume="3.0" bus="Voice"]
+Noa (8): でもね、聖女になってから毎日忙しくて、本当死にそうだったのよ #id:605
+[voice path="res://Voice/N141.ogg" volume="3.0" bus="Voice"]
+Noa: いろいろ話したいこともあるけど、仕事が山積みなんだ…… #id:606
+[voice path="res://Voice/N142.ogg" volume="3.0" bus="Voice"]
+Noa: だからルドくん、外に出してくれない？ #id:607
+- あの、実は…… #id:608
+[voice path="res://Voice/N143.ogg" volume="3.0" bus="Voice"]
+Noa (3): え、えぇぇぇ！？ルドくんの、そういう願望を満たさないとここから出られないの？ #id:609
+[voice path="res://Voice/N144.ogg" volume="3.0" bus="Voice"]
+Noa (8): ほんとそういうとこ、昔からブレないね #id:60a
+[voice path="res://Voice/N145.ogg" volume="3.0" bus="Voice"]
+Noa (1): というわけで、スイ。ほら、出番だよ #id:60b
+[voice path="res://Voice/S381.ogg" volume="0.0" bus="Voice"]
+Sui: ……は？どうして私がそんな役をやらなきゃいけないの #id:60c
+[voice path="res://Voice/N146.ogg" volume="3.0" bus="Voice"]
+Noa (2): はぁ……ほんとスイは意地っ張りなんだから #id:60d
+[voice path="res://Voice/N147.ogg" volume="3.0" bus="Voice"]
+Noa: ほんとは嫌じゃないくせに #id:60e
+[voice path="res://Voice/S382.ogg" volume="0.0" bus="Voice"]
+Sui: 勘違いしないで。私は、誰かの性欲の都合で動くつもりはないわ #id:60f
+[voice path="res://Voice/S383.ogg" volume="0.0" bus="Voice"]
+Sui: 目的が「性欲の処理」だけなら……ノアとすればいいでしょう？ #id:610
+[voice path="res://Voice/N148.ogg" volume="3.0" bus="Voice"]
+Noa (1): でも、私なんかより、ルドくんの「願望」は絶対スイでしょ #id:611
+[voice path="res://Voice/N149.ogg" volume="3.0" bus="Voice"]
+Noa: ね？ルドくん？ #id:612
+- ……まあ、うん #id:613
+[voice path="res://Voice/S384.ogg" volume="0.0" bus="Voice"]
+Sui: やだ #id:614
+[voice path="res://Voice/N150.ogg" volume="3.0" bus="Voice"]
+Noa (2): あっそ。スイがやらないなら、私がやってあげるよ #id:615
+[voice path="res://Voice/N151.ogg" volume="3.0" bus="Voice"]
+Noa: ルドくん、ついてきて！ #id:616
+leave Noa
+[voice path="res://Voice/S385.ogg" volume="0.0" bus="Voice"]
+Sui (4): ま、まって！ #id:617
+leave Sui
+jump hscene/h16a
+[end_timeline]
+label Sui #id:618
+join Noa center
+[voice path="res://Voice/N163.ogg" volume="5.0" bus="Voice"]
+Noa: ルドくん、さっきの、気持ちよかったね～ #id:619
+[voice path="res://Voice/N164.ogg" volume="5.0" bus="Voice"]
+Noa: わたしが用意した服、意外と似合ってたでしょ？めっちゃ興奮してたしね～ #id:61a
+join Sui (3) center
+[voice path="res://Voice/S386.ogg" volume="0.0" bus="Voice"]
+Sui: …… #id:61b
+[voice path="res://Voice/N165.ogg" volume="5.0" bus="Voice"]
+Noa: 欲しくなったら、また来てね #id:61c
+[voice path="res://Voice/N166.ogg" volume="5.0" bus="Voice"]
+Noa (2): わたしなら、いつでも相手してあげるよ？ #id:61d
+[voice path="res://Voice/S387.ogg" volume="0.0" bus="Voice"]
+Sui: ……ッ #id:61e
+[voice path="res://Voice/N167.ogg" volume="5.0" bus="Voice"]
+Noa (1): ……スイちゃんにも頑張ってほしいなあ #id:61f
+[voice path="res://Voice/N168.ogg" volume="5.0" bus="Voice"]
+Noa: このままだと、スイちゃんだけしてないことになっちゃうし？ #id:620
+[voice path="res://Voice/S388.ogg" volume="0.0" bus="Voice"]
+Sui: ルド……っ！部屋に行くよ！ #id:621
+leave --All--
+jump hscene/h17a
+[end_timeline]
+label Evelyn #id:622
+join Liliane (1) center
+[voice path="res://Voice/L524.ogg" volume="0.0" bus="Voice"]
+Liliane: まさか、ルドもここに召喚されたなんてね #id:623
+join Evelyn (1) center
+[voice path="res://Voice/E209.ogg" volume="3.0" bus="Voice"]
+Evelyn: この空間……どうなっているのよ。出られないし……理解不能だわ…… #id:624
+[voice path="res://Voice/L525.ogg" volume="0.0" bus="Voice"]
+Liliane: でも、危険な気配はないから、別にいいんじゃないかしら #id:625
+- その、実は…… #id:626
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="2.0"]
+[background fade="0.5"]
+[voice path="res://Voice/L526.ogg" volume="0.0" bus="Voice"]
+Liliane: ……なるほどね #id:627
+[voice path="res://Voice/L527.ogg" volume="0.0" bus="Voice"]
+Liliane (3): ふふっ、わたしとしたいなら、いつでも大歓迎よ！ #id:628
+[voice path="res://Voice/L528.ogg" volume="0.0" bus="Voice"]
+Liliane: それとも……もうひとつの姿のわたしが良かったりする？ #id:629
+[voice path="res://Voice/L529.ogg" volume="0.0" bus="Voice"]
+Liliane: 今のわたしなら、年齢や体つきくらい変えるのは簡単よ #id:62a
+[voice path="res://Voice/L530.ogg" volume="0.0" bus="Voice"]
+Liliane: ねぇ、どっちが好みなの、ルド？ #id:62b
+[voice path="res://Voice/E210.ogg" volume="0.0" bus="Voice"]
+Evelyn (3): 冗談言わないでよ #id:62c
+[voice path="res://Voice/E211.ogg" volume="1.0" bus="Voice"]
+Evelyn: 貴方の欲望が満たされないと、出られないということ？ #id:62d
+[voice path="res://Voice/E212.ogg" volume="1.0" bus="Voice"]
+Evelyn: それではまるで、性欲処理の道具みたいじゃない…… #id:62e
+[voice path="res://Voice/E213.ogg" volume="1.0" bus="Voice"]
+Evelyn: だ、誰がそんなことするのよ！ #id:62f
+[voice path="res://Voice/L531.ogg" volume="0.0" bus="Voice"]
+Liliane (1): ここではあなたの意思なんて通らないわよ、イヴリンちゃん？ #id:630
+[voice path="res://Voice/L532.ogg" volume="0.0" bus="Voice"]
+Liliane (3): 時を止めてするあの感じ……本当に忘れられないのよね #id:631
+[voice path="res://Voice/L533.ogg" volume="0.0" bus="Voice"]
+Liliane: 実はずっと……もう一度してみたい、って思ってたの #id:632
+[voice path="res://Voice/E214.ogg" volume="2.0" bus="Voice"]
+Evelyn (2): ……ほんと、貴方って救いようのない女ね #id:633
+[voice path="res://Voice/E215.ogg" volume="2.0" bus="Voice"]
+Evelyn: はぁ……本当は嫌だけど…… #id:634
+[voice path="res://Voice/E216.ogg" volume="2.0" bus="Voice"]
+Evelyn (1): ルド……ここが貴方の願いの力で作られた空間なら、仕方ないわね #id:635
+[voice path="res://Voice/E217.ogg" volume="2.0" bus="Voice"]
+Evelyn: 拒否したら、永遠に外に出られないんでしょう？ #id:636
+[voice path="res://Voice/E218.ogg" volume="2.0" bus="Voice"]
+Evelyn: ……全く、どうしてもしたいというなら、してあげてもいいわよ #id:637
+leave --All--
+jump Evelyn1
+label Evelyn1 #id:73d
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+# #eve出现 传送男主
+[signal arg="h15_enter_from_story"]
+[wait time="2.0"]
+[background fade="0.5"]
+join Evelyn center
+[voice path="res://Voice/E219.ogg" volume="1.0" bus="Voice"]
+Evelyn: それじゃあ、始めるわよ #id:638
+[voice path="res://Voice/E220.ogg" volume="1.0" bus="Voice"]
+Evelyn: ……けれど、その前に #id:639
+leave Evelyn
+[signal arg="player_room_time_stop"]
+[wait time="4.0"]
+join Evelyn (4) center
+[voice path="res://Voice/E221.ogg" volume="1.0" bus="Voice"]
+Evelyn: してあげてもいい、とは言ったけれど…… #id:63a
+[voice path="res://Voice/E222.ogg" volume="1.0" bus="Voice"]
+Evelyn: 別に、貴方に仕返ししないなんて一言も言ってないわよ #id:63b
+[voice path="res://Voice/E223.ogg" volume="1.0" bus="Voice"]
+Evelyn: 私はね、根に持つタイプの人間なの #id:63c
+[voice path="res://Voice/E224.ogg" volume="1.0" bus="Voice"]
+Evelyn: これまで私にやってきたこと……全部まとめて返してあげる #id:63d
+[voice path="res://Voice/E225.ogg" volume="1.0" bus="Voice"]
+Evelyn: 覚悟しなさい、ルド #id:63e
+[voice path="res://Voice/E226.ogg" volume="1.0" bus="Voice"]
+Evelyn: 積み重なる快感に、貴方はどこまで耐えられるかしら？ #id:63f
+leave Evelyn
+# #eve 消失
+[signal arg="h15_enter_from_story2"]
+jump hscene/h15a
+[end_timeline]
+label Evelyn2 #id:640
+join Evelyn (4) center
+[voice path="res://Voice/E227.ogg" volume="1.0" bus="Voice"]
+Evelyn: これで、いいわね #id:641
+[signal arg="player_room_time_restart"]
+[wait time="1.0"]
+[signal arg="player_cum"]
+[sound path="res://sound/hvoice/snd_master_triplecum.ogg" volume="0.0" bus="SFX"]
+[wait time="2.3"]
+[voice path="res://Voice/E228.ogg" volume="1.0" bus="Voice"]
+Evelyn: ふふ……これで少しはわかったでしょう？ #id:642
+[voice path="res://Voice/E229.ogg" volume="1.0" bus="Voice"]
+Evelyn: 貴方が私にしたことへの報いよ、ルド #id:643
+leave Evelyn
+[background arg="res://resources/UI/BlackCover.png" fade="1.0"]
+[wait time="2.0"]
+[sound path="res://sound/SFX/down_to_floor.ogg" volume="0.0" bus="SFX"]
+[wait time="1.0"]
+[voice path="res://Voice/E230.ogg" volume="1.0" bus="Voice"]
+Evelyn: えっ……ちょ、ちょっと……ルド？ #id:644
+[voice path="res://Voice/E231.ogg" volume="1.0" bus="Voice"]
+Evelyn: ルド……？ #id:645
+[voice path="res://Voice/E232.ogg" volume="-2.0" bus="Voice"]
+Evelyn: ちょ、ちょっと待って、本当に倒れたの！？ #id:646
+[voice path="res://Voice/E233.ogg" volume="-3.0" bus="Voice"]
+Evelyn: 嘘でしょ……！？ ルド、返事しなさいよ！ #id:647
+[signal arg="h15over"]
+[wait time="4.0"]
+[background fade="0.5"]
+join Liliane (2) center
+[voice path="res://Voice/L534.ogg" volume="0.0" bus="Voice"]
+Liliane: ……やりすぎよ、イヴリンちゃん #id:648
+join Evelyn (3) center
+[voice path="res://Voice/E234.ogg" volume="1.0" bus="Voice"]
+Evelyn: ご、ごめんなさい…… #id:649
+leave --All--
+[end_timeline]
+label V7th #id:73e
+七代目戦乙女…… #id:73f
+戦ってた時は、俺たちを散々苦しめてくれたよな #id:740
+どうだ？ 捕虜になった気分は？ #id:741
+PreLiliane: …… #id:742
+なんだ、無言か……頑固だな #id:743
+その意地がいつまで持つか、見ものだな #id:744
+jump hscene/h18a
+[end_timeline]

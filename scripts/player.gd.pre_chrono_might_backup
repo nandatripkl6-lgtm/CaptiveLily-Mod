@@ -1,0 +1,640 @@
+
+extends CharacterBody2D
+
+class_name Player
+
+@onready var sprite_2d: Sprite2D = $Sprite2D
+@onready var char_shadow: Sprite2D = $"Char-shadow"
+
+@onready var stats: PlayerStats = Game.player_stats
+@onready var weapon_manager: WeaponManager = $WeaponManager
+@onready var multiple_choices_icon: Node2D = $MultipleChoicesIcon
+@onready var melee_attack: Node2D = $MeleeAttack
+
+@onready var interaction_icon_1: AnimatedSprite2D = $MultipleChoicesIcon / InteractionIcon1
+@onready var label_1: Label = $MultipleChoicesIcon / InteractionIcon1 / Label1
+@onready var interaction_icon_2: AnimatedSprite2D = $MultipleChoicesIcon / InteractionIcon2
+@onready var label_2: Label = $MultipleChoicesIcon / InteractionIcon2 / Label2
+@onready var outline_manager: OutlineManager = $outline_manager
+
+@export var animation_player: AnimationPlayer
+@export var roll_timer: Timer
+@export var invincible_timer: Timer
+@export var limbo_hsm: LimboHSM
+
+@export var max_stamina: float = 100.0
+@export var stamina_regen: float = 25.0
+@export var stamina: float = 100.0
+
+var footstep_points: Array[Vector2] = []
+@export var footstep_min_distance: = 15.0
+@export var footstep_max_count: = 20
+@export var maou: Maou
+var _last_recorded_position: = Vector2.ZERO
+
+var acceleration: = 1500.0
+
+# =========================
+# AUTO AIM
+# =========================
+@export var auto_aim_enabled: bool = true
+@export var auto_aim_range: float = 500.0
+@export var auto_dodge_enabled: bool = true
+@export var auto_fire_enabled: bool = true
+
+var roll_stamina: = 25.0
+
+var direction: Vector2
+
+var roll_requested: = false
+
+var melee_holding: = false
+
+var pending_damage: Damage = null
+
+var interacting_with: Interactable
+var interaction_options: Array = []
+var current_option_index: = 0:
+    set(v):
+        current_option_index = v
+        set_icon_UI()
+
+var _invincible_next_id: = 1
+var _invincible_requests: = {}
+var maou_power_invincible_id = -1
+var time_stop_invincible_id = -1
+
+@export var is_in_slash_protection: = false
+@export var core_module_slot: String = ""
+@export var core_module_range: float = 440.0
+var _core_module_timer: float = 0.0
+var _cached_golem_stone_scene: PackedScene = null
+var _active_core_fx_count: int = 0
+
+
+
+
+func _ready() -> void :
+    _last_recorded_position = global_position
+    Game.inventory_data.item_get.connect(popup)
+    Game.player = self
+    Game.player_stats.died.connect(_on_player_died)
+    Game.player_skill.skill_signal.connect(_skill_on)
+
+    Game.cursor.check_weapon_cursor()
+    if Game.dialogue_manager.has_seen("3-0-Lili1") and Game.current_chapter == 3:
+        $Sprite2D.self_modulate.a = 0.6
+
+
+func popup(id):
+    var path: = "res://resources/UI/icon/%s.png" % id
+    if not ResourceLoader.exists(path):
+        path = "res://weapons_system/attachment_sprite/%s.png" % id
+        if not ResourceLoader.exists(path):
+            return
+
+    var picture: = load(path)
+    var popup_inst = load("res://UI/popup_item.tscn").instantiate()
+    popup_inst.texture = picture
+    popup_inst.position = Vector2(0, -85)
+    add_child(popup_inst)
+
+
+func _on_player_died():
+    interacting_with = null
+
+
+func get_current_weapon() -> WeaponBase:
+    return weapon_manager.current_weapon
+
+
+func is_alive() -> bool:
+    return limbo_hsm.get_active_state().name != "DeadState"
+
+
+func can_roll() -> bool:
+    return roll_timer.is_stopped() and stamina >= roll_stamina
+
+
+func mouse_direction() -> Vector2:
+    return (get_global_mouse_position() - global_position).normalized()
+
+
+# =========================
+# AUTO AIM TARGET SEARCH
+# =========================
+func get_auto_aim_target() -> Node2D:
+    if not auto_aim_enabled:
+        return null
+
+    var best_target: Node2D = null
+    var best_distance_squared: float = auto_aim_range * auto_aim_range
+
+    var enemies = get_tree().get_nodes_in_group("enemies")
+
+    for candidate in enemies:
+        if not is_instance_valid(candidate):
+            continue
+
+        if not (candidate is Node2D):
+            continue
+
+        var enemy := candidate as Node2D
+
+        if not enemy.has_method("get_body_center"):
+            continue
+
+        var enemy_stats = enemy.get("stats")
+
+        if enemy_stats == null:
+            continue
+
+        var health = enemy_stats.get("health")
+
+        if typeof(health) == TYPE_INT or typeof(health) == TYPE_FLOAT:
+            if health <= 0:
+                continue
+
+        var target_position: Vector2 = enemy.get_body_center()
+
+        var distance_squared := global_position.distance_squared_to(target_position)
+
+        if distance_squared < best_distance_squared:
+            best_distance_squared = distance_squared
+            best_target = enemy
+
+    return best_target
+
+
+# =========================
+# AUTO AIM POSITION
+# =========================
+func get_auto_aim_position() -> Vector2:
+    var target := get_auto_aim_target()
+
+    if target != null:
+        return target.get_body_center()
+
+    return get_global_mouse_position()
+
+
+func is_controllable() -> bool:
+    return not limbo_hsm.get_active_state().name in ["RollState", "DeadState", "HurtState", "PerfectRoll"]
+
+
+func is_reloading() -> bool:
+    var c_weapon = weapon_manager.current_weapon
+    if c_weapon and "is_loading" in c_weapon and c_weapon.is_loading:
+        return true
+    else:
+        return false
+
+
+func set_outline(type: String) -> void :
+    match type:
+        "clean":
+            outline_manager.release_outline("buffer")
+        "normal":
+            outline_manager.request_outline(
+                "buffer",
+                OutlineManager.PRIORITY_BUFFER,
+                Color.WHITE,
+                1.0,
+                1.0
+            )
+
+
+func register_interactable(v: Interactable, options: Array) -> void :
+    if not is_alive():
+        return
+    interacting_with = v
+    interaction_options = options
+    set_icon_UI()
+
+
+func unregister_interactable() -> void :
+    interacting_with = null
+    interaction_options = []
+    current_option_index = 0
+
+
+func set_icon_UI():
+    if interaction_options.is_empty():
+        interaction_icon_1.hide()
+        interaction_icon_2.hide()
+        return
+
+    if interaction_options.size() == 1:
+        interaction_icon_1.show()
+        interaction_icon_1.play("default")
+        label_1.text = interaction_options[0]
+        interaction_icon_2.hide()
+        label_2.text = ""
+        interaction_icon_1.self_modulate.a = 1.0
+        label_1.self_modulate.a = 1.0
+    elif interaction_options.size() == 2:
+        interaction_icon_1.show()
+        interaction_icon_1.play("arrow")
+        label_1.text = interaction_options[0]
+        interaction_icon_2.show()
+        interaction_icon_2.play("arrow")
+        label_2.text = interaction_options[1]
+        if current_option_index == 0:
+            interaction_icon_1.self_modulate.a = 1.0
+            label_1.self_modulate.a = 1.0
+            interaction_icon_2.self_modulate.a = 0.0
+            label_2.self_modulate.a = 0.5
+        elif current_option_index == 1:
+            interaction_icon_1.self_modulate.a = 0.0
+            label_1.self_modulate.a = 0.5
+            interaction_icon_2.self_modulate.a = 1.0
+            label_2.self_modulate.a = 1.0
+
+
+func stamina_recover():
+    stamina = max_stamina
+
+
+func cancel_reload():
+    var c_weapon = weapon_manager.current_weapon
+    if c_weapon and c_weapon.has_method("cancel_reload"):
+        c_weapon.cancel_reload()
+
+
+func _unhandled_input(event):
+    if not is_controllable() or not Game.can_player_input():
+        return
+
+    if event.is_action_pressed("roll") and can_roll():
+        roll_requested = true
+        roll_timer.start()
+
+    if limbo_hsm.get_active_state().name == "BufferState":
+        return
+
+    if Game.is_in_battle:
+        if event.is_action_pressed("skill_q"):
+            Game.player_skill.power_of_maou_available()
+        if event.is_action_pressed("skill_e"):
+            Game.player_skill.law_of_time_available()
+        if event.is_action_pressed("skill_t"):
+            Game.player_skill.matter_creation_available()
+
+    if limbo_hsm.get_active_state().name == "MeleeAttack":
+        return
+
+    if event.is_action_pressed("weapon_slot_1"):
+        weapon_manager.switch_to_slot(1)
+    if event.is_action_pressed("weapon_slot_2"):
+        weapon_manager.switch_to_slot(2)
+    if event.is_action_pressed("weapon_slot_3"):
+        weapon_manager.switch_to_slot(3)
+    if event.is_action_pressed("weapon_slot_4"):
+        weapon_manager.switch_to_slot(4)
+    if event.is_action_pressed("swith_weapon_next"):
+        weapon_manager.switch_to_next()
+    if event.is_action_pressed("swith_weapon_previous"):
+        weapon_manager.switch_to_previous()
+
+    if event.is_action_pressed("reload"):
+        weapon_manager.reload()
+
+    if interacting_with:
+        if event.is_action_pressed("interact"):
+            if interaction_options.size() == 1:
+                interacting_with.interact(interaction_options[0])
+            elif interaction_options.size() == 2:
+                interacting_with.interact(interaction_options[current_option_index])
+        if event.is_action_pressed("all_up") or event.is_action_pressed("all_down"):
+            if interaction_options.size() == 2:
+                if current_option_index == 0:
+                    current_option_index = 1
+                elif current_option_index == 1:
+                    current_option_index = 0
+            else:
+                current_option_index = 0
+
+
+func _process(delta: float) -> void :
+    if roll_timer.is_stopped():
+        stamina = clampf(stamina + stamina_regen * delta, 0, max_stamina)
+
+    if interacting_with and Game.can_player_input():
+        multiple_choices_icon.show()
+    else:
+        multiple_choices_icon.hide()
+
+    if Input.is_action_just_released("melee_attack"):
+        melee_holding = false
+
+    if not Game.can_player_input():
+        melee_holding = false
+        return
+
+    if is_controllable() and limbo_hsm.get_active_state().name != "BufferState":
+        if get_tree().current_scene.name != "SafeRoom":
+            attack()
+            rotate_face()
+        elif not is_zero_approx(direction.x):
+            sprite_2d.flip_h = false if direction.x > 0 else true
+
+
+func _physics_process(_delta: float) -> void :
+    _update_core_module_auto_attack(get_physics_process_delta_time())
+    direction = Input.get_vector("move_left", "move_right", "move_up", "move_down") if Game.can_player_input() else Vector2.ZERO
+
+    if !maou:
+        return
+    if global_position.distance_to(maou.global_position) < 75.0:
+        footstep_points.clear()
+        return
+    var dist = global_position.distance_to(_last_recorded_position)
+    if dist > footstep_min_distance:
+        footstep_points.append(global_position)
+        _last_recorded_position = global_position
+        if footstep_points.size() > footstep_max_count:
+            footstep_points.pop_front()
+
+
+func attack():
+    if Game.weapon_current_stats.quick_slot_5 != "":
+        if Input.is_action_pressed("melee_attack"):
+            melee_holding = true
+    if weapon_manager.current_weapon:
+        if Input.is_action_pressed("shoot") or (auto_fire_enabled and weapon_manager.current_weapon is RangedWeapon and get_auto_aim_target() != null):
+            if weapon_manager.current_weapon.has_method("start_charge"):
+                weapon_manager.current_weapon.start_charge()
+            else:
+                weapon_manager.current_weapon.shoot()
+        if Input.is_action_just_released("shoot"):
+            if weapon_manager.current_weapon.has_method("release_charge"):
+                weapon_manager.current_weapon.release_charge()
+
+
+# =========================
+# AUTO AIM ROTATION
+# =========================
+
+
+func rotate_face() -> void:
+        var aim_position: Vector2 = get_auto_aim_position()
+
+        if MobileInput.is_mobile_aim_active():
+                aim_position = MobileInput.get_mobile_aim_position()
+
+                var auto_target = get_auto_aim_target()
+                if auto_target != null:
+                        aim_position = auto_target.get_body_center()
+
+        weapon_manager.rotate_face(aim_position)
+
+        if aim_position.x > global_position.x:
+                weapon_manager.scale.y = 1
+                sprite_2d.flip_h = false
+        else:
+                weapon_manager.scale.y = -1
+                sprite_2d.flip_h = true
+
+
+
+
+func _on_hurtbox_hurt(damage: Damage) -> void :
+    if stats.health <= 0:
+        return
+    if limbo_hsm.get_active_state().name in ["RollState", "PerfectRoll"]:
+        return
+    if is_in_slash_protection and damage.damage_type == damage.DamageType.PROJECTILE:
+        return
+    pending_damage = damage
+
+
+func _sfx_footstep():
+    SoundManager.play_sfx("Footstep3")
+
+
+func _skill_on(skill_name, arg):
+    match skill_name:
+        "matter_creation":
+            if arg:
+                outline_manager.request_outline(
+                    "matter_creation",
+                    OutlineManager.PRIORITY_SKILL,
+                    Color.CORAL,
+                    2.0,
+                    0.0
+                )
+            else:
+                outline_manager.release_outline("matter_creation")
+
+        "power_of_maou":
+            if arg:
+                outline_manager.request_outline(
+                    "power_of_maou",
+                    OutlineManager.PRIORITY_SKILL,
+                    Color.CRIMSON,
+                    2.0,
+                    0.0
+                )
+                maou_power_invincible_id = request_invincible("power_of_maou")
+            else:
+                outline_manager.release_outline("power_of_maou")
+                release_invincible(maou_power_invincible_id)
+                maou_power_invincible_id = -1
+
+        "law_of_time":
+            if arg:
+                Game.effect_manager.time_stop_effect(true)
+                get_tree().paused = true
+                PhysicsServer2D.set_active(true)
+                time_stop_invincible_id = request_invincible("time_stop")
+            else:
+                Game.effect_manager.time_stop_effect(false)
+                get_tree().paused = false
+                release_invincible(time_stop_invincible_id)
+                time_stop_invincible_id = -1
+
+
+func request_invincible(source: String = "") -> int:
+    var id: = _invincible_next_id
+    _invincible_next_id += 1
+    _invincible_requests[id] = source
+    _update_invincible_state()
+    return id
+
+
+func release_invincible(id: int) -> void :
+    if _invincible_requests.erase(id):
+        _update_invincible_state()
+
+
+func clear_all_invincible() -> void :
+    _invincible_requests.clear()
+    _update_invincible_state()
+
+
+func is_invincible() -> bool:
+    return not _invincible_requests.is_empty()
+
+
+func _update_invincible_state() -> void :
+    $Hurtbox / CollisionShape2D.set_deferred("disabled", is_invincible())
+    $Hurtbox2 / CollisionShape2D.set_deferred("disabled", is_invincible())
+
+
+
+func _get_active_core_module_id() -> String :
+    if core_module_slot != "":
+        return core_module_slot
+    if Game != null and Game.equipped_core_module != "":
+        return Game.equipped_core_module
+    return ""
+
+func _find_nearest_core_target(max_range: float) -> Node2D :
+    var best_target: Node2D = null
+    var best_dist: float = max_range
+    for node in get_tree().get_nodes_in_group("enemies"):
+        if not is_instance_valid(node) or not (node is Node2D):
+            continue
+        var n2d := node as Node2D
+        if not n2d.is_visible_in_tree():
+            continue
+        var st = n2d.get("stats")
+        if st != null and "health" in st and st.health <= 0:
+            continue
+        var d: float = global_position.distance_to(n2d.global_position)
+        if d < best_dist:
+            best_dist = d
+            best_target = n2d
+    return best_target
+
+func _apply_core_damage(target_enemy: Node2D, base_amount: int, dmg_type: int, knockback: float = 60.0) -> void :
+    var dmg := Damage.new()
+    dmg.amount = base_amount
+    dmg.damage_type = dmg_type
+    dmg.source = self
+    dmg.direction = (target_enemy.global_position - global_position).normalized()
+    dmg.damage_position = target_enemy.global_position
+    dmg.knockback = knockback
+
+    var hurtbox := target_enemy.get_node_or_null("Hurtbox")
+    if hurtbox != null and hurtbox.has_signal("hurt"):
+        hurtbox.hurt.emit(dmg)
+    else:
+        var est = target_enemy.get("stats")
+        if est != null and est.has_method("take_damage"):
+            est.take_damage(dmg)
+
+func _fire_red_chain_core(target_enemy: Node2D) -> void :
+    var chain_line := Line2D.new()
+    chain_line.width = 5.5
+    chain_line.default_color = Color(1.0, 0.12, 0.18, 0.96)
+    chain_line.points = PackedVector2Array([global_position, target_enemy.global_position])
+    if get_parent() != null:
+        get_parent().add_child(chain_line)
+    else:
+        add_child(chain_line)
+
+    var rc_lv: int = maxi(1, int(Game.inventory_data.items.get("red_chain", 1)))
+    var dup_bonus: int = (rc_lv - 1) * 14
+    var wave_bonus: int = int(Game.endless_wave) * 4 if Game.is_endless_mode else 0
+    _apply_core_damage(target_enemy, 38 + dup_bonus + wave_bonus, Damage.DamageType.PROJECTILE, 70.0)
+
+    var tw := create_tween()
+    tw.tween_property(chain_line, "modulate:a", 0.0, 0.24)
+    tw.tween_callback(chain_line.queue_free)
+
+func _fire_golem_stone_core(target_enemy: Node2D) -> void :
+    var proj_path := "res://enemies/boss_4_skill.tscn"
+    if _cached_golem_stone_scene == null and ResourceLoader.exists(proj_path):
+        _cached_golem_stone_scene = load(proj_path) as PackedScene
+    var packed := _cached_golem_stone_scene
+    if packed != null:
+        var proj := packed.instantiate()
+        proj.global_position = global_position
+        if "skill_mode" in proj:
+            proj.skill_mode = 1
+        var proj_container := get_tree().current_scene.get_node_or_null("Projectiles") if get_tree().current_scene != null else null
+        if proj_container != null:
+            proj_container.add_child(proj)
+        elif get_parent() != null:
+            get_parent().add_child(proj)
+    var wave_bonus: int = int(Game.endless_wave) * 5 if Game.is_endless_mode else 0
+    _apply_core_damage(target_enemy, 45 + wave_bonus, Damage.DamageType.EXPLOSION, 110.0)
+
+func _fire_law_of_time_order_core(target_enemy: Node2D) -> void :
+    var center_pos: Vector2 = target_enemy.global_position if is_instance_valid(target_enemy) else global_position
+    var lot_lv: int = maxi(1, int(Game.inventory_data.items.get("law_of_time_order", 1)))
+    var area_radius: float = minf(360.0, 290.0 + float(lot_lv - 1) * 10.0)
+    var dup_bonus: int = (lot_lv - 1) * 24
+    var wave_bonus: int = int(Game.endless_wave) * 8 if Game.is_endless_mode else 0
+    var total_aoe_dmg: int = 115 + dup_bonus + wave_bonus
+
+    if _active_core_fx_count < 6:
+        _active_core_fx_count += 1
+        var ring := Line2D.new()
+        ring.width = 5.0
+        ring.closed = true
+        ring.default_color = Color(0.72, 0.25, 1.0, 0.90)
+        var pts := PackedVector2Array()
+        for i in range(18):
+            var ang: float = (TAU / 18.0) * float(i)
+            pts.append(center_pos + Vector2(cos(ang), sin(ang)) * area_radius)
+        ring.points = pts
+        if get_parent() != null:
+            get_parent().add_child(ring)
+        else:
+            add_child(ring)
+        var tw := create_tween()
+        tw.tween_property(ring, "scale", Vector2(1.12, 1.12), 0.22)
+        tw.parallel().tween_property(ring, "modulate:a", 0.0, 0.22)
+        tw.tween_callback(func():
+            _active_core_fx_count = maxi(0, _active_core_fx_count - 1)
+            if is_instance_valid(ring):
+                ring.queue_free()
+        )
+
+    var hit_any := false
+    for node in get_tree().get_nodes_in_group("enemies"):
+        if not is_instance_valid(node) or not (node is Node2D):
+            continue
+        var en2d := node as Node2D
+        if not en2d.is_visible_in_tree():
+            continue
+        var st = en2d.get("stats")
+        if st != null and "health" in st and st.health <= 0:
+            continue
+        if center_pos.distance_to(en2d.global_position) <= area_radius:
+            _apply_core_damage(en2d, total_aoe_dmg, Damage.DamageType.EXPLOSION, 140.0)
+            hit_any = true
+    if not hit_any and is_instance_valid(target_enemy):
+        _apply_core_damage(target_enemy, total_aoe_dmg, Damage.DamageType.EXPLOSION, 140.0)
+
+func _update_core_module_auto_attack(delta: float) -> void :
+    var active_id := _get_active_core_module_id()
+    if active_id == "":
+        return
+    if Game == null or Game.pause or Game.is_in_story:
+        return
+    if not Game.is_in_battle and not Game.is_endless_mode:
+        return
+    _core_module_timer -= delta
+    if _core_module_timer > 0.0:
+        return
+
+    var target_enemy := _find_nearest_core_target(core_module_range)
+    if target_enemy == null:
+        _core_module_timer = 0.25
+        return
+
+    match active_id:
+        "red_chain":
+            _core_module_timer = 1.05
+            _fire_red_chain_core(target_enemy)
+        "golem_stone":
+            _core_module_timer = 1.45
+            _fire_golem_stone_core(target_enemy)
+        "law_of_time_order":
+            _core_module_timer = 0.85
+            _fire_law_of_time_order_core(target_enemy)
+        _:
+            _core_module_timer = 0.5

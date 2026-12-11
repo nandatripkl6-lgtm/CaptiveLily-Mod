@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://p3tq2h2666sc"]
+
+[ext_resource type="Texture2D" uid="uid://bnbffcvry2uju" path="res://resources/UI/panel/staminabox.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dd3u2iy2gujsc" path="res://resources/UI/panel/stamina.png" id="2"]
+[ext_resource type="Script" uid="uid://bh5yh3s3jgwnv" path="res://scripts/UI/stamina_bar.gd" id="3"]
+
+[node name="TextureProgressBar" type="TextureProgressBar"]
+visible = false
+offset_right = 40.0
+offset_bottom = 40.0
+step = 0.0
+value = 100.0
+fill_mode = 3
+texture_under = ExtResource("1")
+texture_progress = ExtResource("2")
+script = ExtResource("3")
+
+[node name="Timer" type="Timer" parent="."]
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

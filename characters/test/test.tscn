@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://e8e12hetei02"]
+
+[ext_resource type="Texture2D" uid="uid://oxk1msd580bh" path="res://characters/test/valkyrie3rd_ChargeAttack.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://8hb4l166pb4l" path="res://characters/test/valkyrie3rd_ChargeAttack_EF.png" id="2"]
+
+[node name="test" type="Node2D"]
+
+[node name="Valkyrie3RdChargeAttack" type="Sprite2D" parent="."]
+position = Vector2(0, -91)
+texture = ExtResource("1")
+hframes = 6
+frame = 1
+region_enabled = true
+region_rect = Rect2(1656, 0, 2484, 235)
+
+[node name="Valkyrie3RdChargeAttackEf" type="Sprite2D" parent="."]
+position = Vector2(0, -91)
+texture = ExtResource("2")
+hframes = 6
+frame = 1
+region_enabled = true
+region_rect = Rect2(1656, 0, 2484, 235)

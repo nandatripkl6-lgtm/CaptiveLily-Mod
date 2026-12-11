@@ -1,0 +1,104 @@
+[gd_scene load_steps=15 format=3 uid="uid://dum0oqau2ngh7"]
+
+[ext_resource type="Script" uid="uid://duydol2srmc6r" path="res://scripts/enemies/3_rd_slash.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bf0y2yxkoglvf" path="res://characters/valkyrie3th/slash.png" id="2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qpqra"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 529, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vneys"]
+atlas = ExtResource("2")
+region = Rect2(529, 0, 529, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hp4vl"]
+atlas = ExtResource("2")
+region = Rect2(1058, 0, 529, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kbkfe"]
+atlas = ExtResource("2")
+region = Rect2(1587, 0, 529, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1pnde"]
+atlas = ExtResource("2")
+region = Rect2(2116, 0, 529, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n51dy"]
+atlas = ExtResource("2")
+region = Rect2(2645, 0, 529, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_edhws"]
+atlas = ExtResource("2")
+region = Rect2(3174, 0, 529, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6oo76"]
+atlas = ExtResource("2")
+region = Rect2(3703, 0, 529, 13)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qbrmi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qpqra")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vneys")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hp4vl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kbkfe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1pnde")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n51dy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_edhws")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6oo76")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="Gradient" id="Gradient_yxjc5"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0.501961, 0, 0, 1, 1, 0, 0, 0, 0.501961, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_uh612"]
+gradient = SubResource("Gradient_yxjc5")
+fill_to = Vector2(0, 1)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_uh612"]
+a = Vector2(-500, 0)
+b = Vector2(500, 0)
+
+[node name="3rd_slash" type="Area2D"]
+z_index = 1
+collision_layer = 0
+collision_mask = 16
+script = ExtResource("1")
+metadata/_custom_type_script = "uid://xhtso5wvlmq7"
+
+[node name="slash" type="AnimatedSprite2D" parent="."]
+scale = Vector2(2.5, 1)
+sprite_frames = SubResource("SpriteFrames_qbrmi")
+offset = Vector2(40, 0)
+
+[node name="predict" type="Sprite2D" parent="."]
+visible = false
+scale = Vector2(30, 0.02)
+texture = SubResource("GradientTexture2D_uh612")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+visible = false
+shape = SubResource("SegmentShape2D_uh612")
+disabled = true
+
+[connection signal="animation_finished" from="slash" to="." method="_on_slash_animation_finished"]

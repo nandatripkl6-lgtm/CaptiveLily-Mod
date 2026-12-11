@@ -1,0 +1,45 @@
+[gd_scene load_steps=5 format=3 uid="uid://crww7r7yivibf"]
+
+[ext_resource type="Script" uid="uid://c4cdibe1uvvoe" path="res://scripts/weapons/rangedweapon.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://djf122g5jdemd" path="res://shaders/light.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://brt2woiwijrsm" path="res://resources/UI/panel/progress_under.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://djwu6hgw1wnpq" path="res://resources/UI/panel/progress.png" id="4"]
+
+[node name="RangedWeapon" type="Node2D"]
+process_mode = 3
+script = ExtResource("1")
+
+[node name="WeaponSprite" type="Sprite2D" parent="."]
+
+[node name="Muzzle" type="Marker2D" parent="."]
+position = Vector2(30, 0)
+metadata/_edit_group_ = true
+
+[node name="MuzzleFlashEffect" type="Sprite2D" parent="Muzzle"]
+region_rect = Rect2(0, 0, 320, 64)
+
+[node name="MuzzleFlashLight" type="PointLight2D" parent="Muzzle"]
+color = Color(1, 1, 0.501961, 1)
+energy = 0.0
+texture = ExtResource("2")
+
+[node name="FireAnimation" type="AnimationPlayer" parent="."]
+
+[node name="ReloadBar" type="Node2D" parent="."]
+
+[node name="ReloadProgressBar" type="TextureProgressBar" parent="ReloadBar"]
+visible = false
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_right = 46.0
+offset_bottom = 8.0
+grow_horizontal = 0
+max_value = 1.0
+step = 0.0
+value = 1.0
+texture_under = ExtResource("3")
+texture_progress = ExtResource("4")
+texture_progress_offset = Vector2(2, 2)
+tint_under = Color(0, 0, 0, 1)
+tint_progress = Color(0.501407, 0.501406, 0.501406, 1)

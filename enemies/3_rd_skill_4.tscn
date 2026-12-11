@@ -1,0 +1,51 @@
+[gd_scene load_steps=6 format=3 uid="uid://ceddaasav3diq"]
+
+[ext_resource type="Script" uid="uid://bkhed3isj262y" path="res://scripts/enemies/3_rd_skill_4.gd" id="1"]
+
+[sub_resource type="Gradient" id="Gradient_dbl3v"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0.501961, 0, 0, 0.501961, 0.501961, 0, 0, 0, 0.501961, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_qm4pj"]
+gradient = SubResource("Gradient_dbl3v")
+width = 579
+height = 340
+fill = 1
+fill_to = Vector2(1, 1)
+
+[sub_resource type="Gradient" id="Gradient_4ba8s"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0.501961, 0, 0, 0.501961, 0.501961, 0, 0, 0.501961, 0.501961, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_yyad2"]
+gradient = SubResource("Gradient_4ba8s")
+width = 579
+height = 340
+fill = 1
+fill_to = Vector2(1, 1)
+
+[node name="3rd_skill4" type="Node2D"]
+z_index = -1
+script = ExtResource("1")
+
+[node name="Node2D" type="Node2D" parent="."]
+
+[node name="area1" type="Sprite2D" parent="Node2D"]
+rotation = 3.14159
+texture = SubResource("GradientTexture2D_qm4pj")
+centered = false
+
+[node name="area2" type="Sprite2D" parent="Node2D"]
+texture = SubResource("GradientTexture2D_qm4pj")
+centered = false
+
+[node name="cover1" type="Sprite2D" parent="Node2D"]
+modulate = Color(1, 1, 1, 0)
+texture = SubResource("GradientTexture2D_yyad2")
+centered = false
+
+[node name="cover2" type="Sprite2D" parent="Node2D"]
+modulate = Color(1, 1, 1, 0)
+scale = Vector2(-1, -1)
+texture = SubResource("GradientTexture2D_yyad2")
+centered = false

@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://drnsjrendu2aj"]
+
+[ext_resource type="Texture2D" uid="uid://38p5hm7jrf02" path="res://resources/UI/recollection/LiliFera_unfocused.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dakqsa8m87o3d" path="res://resources/UI/recollection/LiliFera.png" id="2"]
+[ext_resource type="Script" uid="uid://bciymeo6j6jvk" path="res://scripts/UI/recollection_button.gd" id="3"]
+
+[node name="RecollectionButton" type="TextureButton" groups=["RecollectionButton"]]
+custom_minimum_size = Vector2(160, 240)
+texture_normal = ExtResource("1")
+texture_focused = ExtResource("2")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("3")
+
+[connection signal="focus_entered" from="." to="." method="_on_focus_entered"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]

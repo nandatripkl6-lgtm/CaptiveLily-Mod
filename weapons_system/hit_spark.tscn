@@ -1,0 +1,72 @@
+[gd_scene load_steps=9 format=3 uid="uid://cghsjc8yn0suv"]
+
+[ext_resource type="Script" uid="uid://bha6hayrvmm3c" path="res://scripts/weapons/hit_spark.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://ruhi5sohmkx3" path="res://resources/effects/point.png" id="2"]
+
+[sub_resource type="Curve" id="Curve_0wsm8"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.991632, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_28ovy"]
+curve = SubResource("Curve_0wsm8")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_6ylmj"]
+particle_flag_disable_z = true
+direction = Vector3(-1, 0, 0)
+initial_velocity_min = 150.0
+initial_velocity_max = 200.0
+gravity = Vector3(0, 98, 0)
+scale_min = 0.01
+scale_max = 0.01
+scale_curve = SubResource("CurveTexture_28ovy")
+color = Color(1, 1, 0.768627, 1)
+hue_variation_min = -2.23517e-08
+hue_variation_max = -2.23517e-08
+turbulence_noise_strength = 0.0
+turbulence_noise_scale = 7.955
+
+[sub_resource type="Curve" id="Curve_edoi7"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.748954, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_68hvs"]
+curve = SubResource("Curve_edoi7")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_7p6h8"]
+particle_flag_disable_z = true
+direction = Vector3(-1, 0, 0)
+spread = 90.0
+initial_velocity_min = 10.0
+initial_velocity_max = 100.0
+gravity = Vector3(0, 0, 0)
+linear_accel_min = -100.0
+linear_accel_max = -100.0
+scale_min = 0.04
+scale_max = 0.08
+scale_curve = SubResource("CurveTexture_68hvs")
+color = Color(0.768627, 0.768627, 0.768627, 0.12549)
+
+[node name="HitSpark" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Spark" type="GPUParticles2D" parent="."]
+emitting = false
+amount = 2
+texture = ExtResource("2")
+lifetime = 0.15
+one_shot = true
+explosiveness = 1.0
+trail_enabled = true
+trail_lifetime = 0.1
+process_material = SubResource("ParticleProcessMaterial_6ylmj")
+
+[node name="Dust" type="GPUParticles2D" parent="."]
+emitting = false
+amount = 20
+texture = ExtResource("2")
+lifetime = 0.6
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_7p6h8")
+
+[connection signal="finished" from="Dust" to="." method="_on_dust_finished"]

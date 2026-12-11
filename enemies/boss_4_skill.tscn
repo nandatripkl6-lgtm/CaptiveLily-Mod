@@ -1,0 +1,269 @@
+[gd_scene load_steps=3 format=3 uid="uid://dxdvpdq2qf2af"]
+
+[ext_resource type="Script" uid="uid://dmelypmjuyu7j" path="res://scripts/enemies/boss_4_skill.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://j5ilq53785x2" path="res://enemies/boss_4_projectiles.tscn" id="2"]
+
+[node name="Boss4Skill" type="Node2D"]
+y_sort_enabled = true
+script = ExtResource("1")
+
+[node name="group1" type="Node2D" parent="."]
+visible = false
+y_sort_enabled = true
+
+[node name="Boss4Projectiles2" parent="group1" instance=ExtResource("2")]
+position = Vector2(0, -60)
+
+[node name="Boss4Projectiles3" parent="group1" instance=ExtResource("2")]
+position = Vector2(0, -90)
+
+[node name="Boss4Projectiles4" parent="group1" instance=ExtResource("2")]
+position = Vector2(0, -120)
+
+[node name="Boss4Projectiles5" parent="group1" instance=ExtResource("2")]
+position = Vector2(0, -150)
+
+[node name="Boss4Projectiles6" parent="group1" instance=ExtResource("2")]
+position = Vector2(0, -180)
+
+[node name="Boss4Projectiles7" parent="group1" instance=ExtResource("2")]
+position = Vector2(0, -210)
+
+[node name="Boss4Projectiles8" parent="group1" instance=ExtResource("2")]
+position = Vector2(0, -240)
+
+[node name="Boss4Projectiles9" parent="group1" instance=ExtResource("2")]
+position = Vector2(0, -270)
+
+[node name="Boss4Projectiles11" parent="group1" instance=ExtResource("2")]
+position = Vector2(0, 60)
+
+[node name="Boss4Projectiles12" parent="group1" instance=ExtResource("2")]
+position = Vector2(0, 90)
+
+[node name="Boss4Projectiles13" parent="group1" instance=ExtResource("2")]
+position = Vector2(0, 120)
+
+[node name="Boss4Projectiles14" parent="group1" instance=ExtResource("2")]
+position = Vector2(0, 150)
+
+[node name="Boss4Projectiles15" parent="group1" instance=ExtResource("2")]
+position = Vector2(0, 180)
+
+[node name="Boss4Projectiles16" parent="group1" instance=ExtResource("2")]
+position = Vector2(0, 210)
+
+[node name="Boss4Projectiles17" parent="group1" instance=ExtResource("2")]
+position = Vector2(0, 240)
+
+[node name="Boss4Projectiles18" parent="group1" instance=ExtResource("2")]
+position = Vector2(0, 270)
+
+[node name="Boss4Projectiles19" parent="group1" instance=ExtResource("2")]
+position = Vector2(-90, 0)
+
+[node name="Boss4Projectiles20" parent="group1" instance=ExtResource("2")]
+position = Vector2(-180, 0)
+
+[node name="Boss4Projectiles21" parent="group1" instance=ExtResource("2")]
+position = Vector2(-270, 0)
+
+[node name="Boss4Projectiles22" parent="group1" instance=ExtResource("2")]
+position = Vector2(-360, 0)
+
+[node name="Boss4Projectiles23" parent="group1" instance=ExtResource("2")]
+position = Vector2(-450, 0)
+
+[node name="Boss4Projectiles24" parent="group1" instance=ExtResource("2")]
+position = Vector2(-540, 0)
+
+[node name="Boss4Projectiles25" parent="group1" instance=ExtResource("2")]
+position = Vector2(540, 0)
+
+[node name="Boss4Projectiles26" parent="group1" instance=ExtResource("2")]
+position = Vector2(450, 0)
+
+[node name="Boss4Projectiles27" parent="group1" instance=ExtResource("2")]
+position = Vector2(360, 0)
+
+[node name="Boss4Projectiles28" parent="group1" instance=ExtResource("2")]
+position = Vector2(270, 0)
+
+[node name="Boss4Projectiles29" parent="group1" instance=ExtResource("2")]
+position = Vector2(180, 0)
+
+[node name="Boss4Projectiles30" parent="group1" instance=ExtResource("2")]
+position = Vector2(90, 0)
+
+[node name="Boss4Projectiles32" parent="group1" instance=ExtResource("2")]
+position = Vector2(330, -150)
+
+[node name="Boss4Projectiles33" parent="group1" instance=ExtResource("2")]
+position = Vector2(270, -120)
+
+[node name="Boss4Projectiles34" parent="group1" instance=ExtResource("2")]
+position = Vector2(210, -90)
+
+[node name="Boss4Projectiles35" parent="group1" instance=ExtResource("2")]
+position = Vector2(150, -60)
+
+[node name="Boss4Projectiles36" parent="group1" instance=ExtResource("2")]
+position = Vector2(90, -30)
+
+[node name="Boss4Projectiles37" parent="group1" instance=ExtResource("2")]
+position = Vector2(390, -180)
+
+[node name="Boss4Projectiles38" parent="group1" instance=ExtResource("2")]
+position = Vector2(450, -210)
+
+[node name="Boss4Projectiles39" parent="group1" instance=ExtResource("2")]
+position = Vector2(510, -240)
+
+[node name="Boss4Projectiles40" parent="group1" instance=ExtResource("2")]
+position = Vector2(-270, 120)
+
+[node name="Boss4Projectiles41" parent="group1" instance=ExtResource("2")]
+position = Vector2(-330, 150)
+
+[node name="Boss4Projectiles42" parent="group1" instance=ExtResource("2")]
+position = Vector2(-390, 180)
+
+[node name="Boss4Projectiles43" parent="group1" instance=ExtResource("2")]
+position = Vector2(-450, 210)
+
+[node name="Boss4Projectiles44" parent="group1" instance=ExtResource("2")]
+position = Vector2(-510, 240)
+
+[node name="Boss4Projectiles45" parent="group1" instance=ExtResource("2")]
+position = Vector2(-210, 90)
+
+[node name="Boss4Projectiles46" parent="group1" instance=ExtResource("2")]
+position = Vector2(-150, 60)
+
+[node name="Boss4Projectiles47" parent="group1" instance=ExtResource("2")]
+position = Vector2(-90, 30)
+
+[node name="Boss4Projectiles48" parent="group1" instance=ExtResource("2")]
+position = Vector2(-90, -30)
+
+[node name="Boss4Projectiles49" parent="group1" instance=ExtResource("2")]
+position = Vector2(-270, -120)
+
+[node name="Boss4Projectiles50" parent="group1" instance=ExtResource("2")]
+position = Vector2(-330, -150)
+
+[node name="Boss4Projectiles51" parent="group1" instance=ExtResource("2")]
+position = Vector2(-390, -180)
+
+[node name="Boss4Projectiles52" parent="group1" instance=ExtResource("2")]
+position = Vector2(-450, -210)
+
+[node name="Boss4Projectiles53" parent="group1" instance=ExtResource("2")]
+position = Vector2(-510, -240)
+
+[node name="Boss4Projectiles54" parent="group1" instance=ExtResource("2")]
+position = Vector2(-210, -90)
+
+[node name="Boss4Projectiles55" parent="group1" instance=ExtResource("2")]
+position = Vector2(-150, -60)
+
+[node name="Boss4Projectiles56" parent="group1" instance=ExtResource("2")]
+position = Vector2(510, 240)
+
+[node name="Boss4Projectiles57" parent="group1" instance=ExtResource("2")]
+position = Vector2(330, 150)
+
+[node name="Boss4Projectiles58" parent="group1" instance=ExtResource("2")]
+position = Vector2(270, 120)
+
+[node name="Boss4Projectiles59" parent="group1" instance=ExtResource("2")]
+position = Vector2(210, 90)
+
+[node name="Boss4Projectiles60" parent="group1" instance=ExtResource("2")]
+position = Vector2(150, 60)
+
+[node name="Boss4Projectiles61" parent="group1" instance=ExtResource("2")]
+position = Vector2(90, 30)
+
+[node name="Boss4Projectiles62" parent="group1" instance=ExtResource("2")]
+position = Vector2(390, 180)
+
+[node name="Boss4Projectiles63" parent="group1" instance=ExtResource("2")]
+position = Vector2(450, 210)
+
+[node name="group2" type="Node2D" parent="."]
+visible = false
+y_sort_enabled = true
+
+[node name="Boss4Projectiles10" parent="group2" instance=ExtResource("2")]
+position = Vector2(0, -60)
+
+[node name="Boss4Projectiles31" parent="group2" instance=ExtResource("2")]
+position = Vector2(0, 60)
+
+[node name="Boss4Projectiles64" parent="group2" instance=ExtResource("2")]
+position = Vector2(-90, 0)
+
+[node name="Boss4Projectiles65" parent="group2" instance=ExtResource("2")]
+position = Vector2(90, 0)
+
+[node name="Boss4Projectiles66" parent="group2" instance=ExtResource("2")]
+position = Vector2(60, -30)
+
+[node name="Boss4Projectiles67" parent="group2" instance=ExtResource("2")]
+position = Vector2(-60, 30)
+
+[node name="Boss4Projectiles68" parent="group2" instance=ExtResource("2")]
+position = Vector2(-60, -30)
+
+[node name="Boss4Projectiles69" parent="group2" instance=ExtResource("2")]
+position = Vector2(60, 30)
+
+[node name="Boss4Projectiles11" parent="group2" instance=ExtResource("2")]
+position = Vector2(90, -60)
+
+[node name="Boss4Projectiles32" parent="group2" instance=ExtResource("2")]
+position = Vector2(90, 60)
+
+[node name="Boss4Projectiles70" parent="group2" instance=ExtResource("2")]
+position = Vector2(-180, 0)
+
+[node name="Boss4Projectiles71" parent="group2" instance=ExtResource("2")]
+position = Vector2(180, 0)
+
+[node name="Boss4Projectiles72" parent="group2" instance=ExtResource("2")]
+position = Vector2(150, -30)
+
+[node name="Boss4Projectiles73" parent="group2" instance=ExtResource("2")]
+position = Vector2(-150, 30)
+
+[node name="Boss4Projectiles74" parent="group2" instance=ExtResource("2")]
+position = Vector2(-150, -30)
+
+[node name="Boss4Projectiles75" parent="group2" instance=ExtResource("2")]
+position = Vector2(150, 30)
+
+[node name="Boss4Projectiles76" parent="group2" instance=ExtResource("2")]
+position = Vector2(-90, -60)
+
+[node name="Boss4Projectiles77" parent="group2" instance=ExtResource("2")]
+position = Vector2(-90, 60)
+
+[node name="Boss4Projectiles78" parent="group2" instance=ExtResource("2")]
+position = Vector2(-45, 90)
+
+[node name="Boss4Projectiles79" parent="group2" instance=ExtResource("2")]
+position = Vector2(45, 90)
+
+[node name="Boss4Projectiles81" parent="group2" instance=ExtResource("2")]
+position = Vector2(-45, -90)
+
+[node name="Boss4Projectiles82" parent="group2" instance=ExtResource("2")]
+position = Vector2(45, -90)
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

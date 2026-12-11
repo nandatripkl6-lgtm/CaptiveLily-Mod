@@ -1,0 +1,121 @@
+[gd_scene load_steps=18 format=3 uid="uid://b02mk64i1aq4b"]
+
+[ext_resource type="Script" uid="uid://b8qsmpowmmysy" path="res://scripts/interactable_objects/wooden_door.gd" id="1"]
+[ext_resource type="Shader" uid="uid://nxjv12sgo3sp" path="res://shaders/sprite_outline.gdshader" id="2"]
+[ext_resource type="Texture2D" uid="uid://cwfb0dlmn47f7" path="res://resources/props/horizontal-wooden door - opening animation.png" id="3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kocmi"]
+size = Vector2(96, 49)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mbsqt"]
+size = Vector2(96, 13)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0c2ck"]
+size = Vector2(8, 81)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vcnub"]
+resource_local_to_scene = true
+shader = ExtResource("2")
+shader_parameter/outline_width = 0.0
+shader_parameter/outline_color = Color(1, 1, 1, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0c2ck"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 96, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n6vha"]
+atlas = ExtResource("3")
+region = Rect2(96, 0, 96, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k1x78"]
+atlas = ExtResource("3")
+region = Rect2(192, 0, 96, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3yke7"]
+atlas = ExtResource("3")
+region = Rect2(288, 0, 96, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mjjtk"]
+atlas = ExtResource("3")
+region = Rect2(384, 0, 96, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jmvpl"]
+atlas = ExtResource("3")
+region = Rect2(480, 0, 96, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0bbbw"]
+atlas = ExtResource("3")
+region = Rect2(576, 0, 96, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pk0eh"]
+atlas = ExtResource("3")
+region = Rect2(672, 0, 96, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s7qm7"]
+atlas = ExtResource("3")
+region = Rect2(768, 0, 96, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u5go0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0c2ck")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n6vha")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k1x78")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3yke7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mjjtk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jmvpl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0bbbw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pk0eh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s7qm7")
+}],
+"loop": false,
+"name": &"open",
+"speed": 18.0
+}]
+
+[node name="WoodenDoor" type="Area2D" node_paths=PackedStringArray("sprite")]
+collision_layer = 0
+script = ExtResource("1")
+sprite = NodePath("AnimatedSprite2D")
+options = ["OPEN"]
+metadata/_custom_type_script = "uid://btmqu34lfjigc"
+
+[node name="InteractArea" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_kocmi")
+
+[node name="Collision" type="StaticBody2D" parent="."]
+collision_layer = 256
+collision_mask = 21519
+
+[node name="CollisionArea" type="CollisionShape2D" parent="Collision"]
+shape = SubResource("RectangleShape2D_mbsqt")
+
+[node name="CollisionArea2" type="CollisionShape2D" parent="Collision"]
+position = Vector2(-39, -41)
+shape = SubResource("RectangleShape2D_0c2ck")
+disabled = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+material = SubResource("ShaderMaterial_vcnub")
+position = Vector2(0, -69)
+scale = Vector2(1.5, 1.5)
+sprite_frames = SubResource("SpriteFrames_u5go0")
+animation = &"open"
+metadata/_edit_lock_ = true

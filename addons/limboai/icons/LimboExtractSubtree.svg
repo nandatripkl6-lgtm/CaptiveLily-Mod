@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generator: visioncortex VTracer 0.6.4 -->
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="16" height="16">
+<path d="M0,0 L6,0 L6,1 L4,1 L4,3 L0,3 Z M7,1 L9,1 L9,3 L11,3 L11,4 L9,4 L9,6 L7,6 L7,4 L5,4 L5,3 L7,3 Z M2,4 L4,4 L4,7 L3,7 L3,9 L4,9 L4,13 L3,13 L3,14 L2,14 Z M10,7 L16,7 L16,10 L10,10 Z M10,12 L16,12 L16,16 L10,16 L10,15 L3,15 L3,14 L4,14 L4,13 L10,13 Z " fill="#C48EF2" opacity="0.5019608" transform="translate(0,0)"/>
+<path d="M0,0 L6,0 L6,3 L0,3 Z " fill="#C38EF1" transform="translate(10,7)"/>
+<path d="M0,0 L2,0 L2,2 L4,2 L4,3 L2,3 L2,5 L0,5 L0,3 L-2,3 L-2,2 L0,2 Z " fill="#8EEF97" transform="translate(7,1)"/>
+<path d="M0,0 L6,0 L6,4 L0,4 Z " fill="#C38EF1" transform="translate(10,12)"/>
+<path d="M0,0 L6,0 L6,1 L4,1 L4,3 L0,3 Z " fill="#C38EF1" transform="translate(0,0)"/>
+<path d="M0,0 L6,0 L6,1 L0,1 Z " fill="#C38DF2" opacity="0.5176471" transform="translate(4,8)"/>
+<path d="M0,0 L6,0 L6,1 L0,1 Z " fill="#C38EF1" opacity="0.015686275" transform="translate(10,10)"/>
+<path d="M0,0 L6,0 L6,1 L0,1 Z " fill="#C48EF1" opacity="0.4862745" transform="translate(4,7)"/>
+<path d="M0,0 L6,0 L6,1 L0,1 Z " fill="#C38EF1" opacity="0.9882353" transform="translate(10,6)"/>
+<path d="M0,0 L2,0 L2,1 L0,1 Z " fill="#C38EF1" opacity="0.99607843" transform="translate(2,3)"/>
+<path d="M0,0 L1,0 L1,1 L0,1 Z " fill="#C38EF1" opacity="0.7607843" transform="translate(3,8)"/>
+<path d="M0,0 L2,0 L2,1 L0,1 Z " fill="#8DF097" opacity="0.5176471" transform="translate(7,6)"/>
+<path d="M0,0 L2,0 L2,1 L0,1 Z " fill="#8DF097" opacity="0.5176471" transform="translate(9,4)"/>
+<path d="M0,0 L2,0 L2,1 L0,1 Z " fill="#8DF097" opacity="0.5176471" transform="translate(5,4)"/>
+<path d="M0,0 L2,0 L2,1 L0,1 Z " fill="#C38EF1" opacity="0.9882353" transform="translate(0,3)"/>
+<path d="M0,0 L2,0 L2,1 L0,1 Z " fill="#8EEF96" opacity="0.4862745" transform="translate(9,2)"/>
+<path d="M0,0 L2,0 L2,1 L0,1 Z " fill="#8EEF96" opacity="0.4862745" transform="translate(5,2)"/>
+<path d="M0,0 L2,0 L2,1 L0,1 Z " fill="#C38DF2" opacity="0.5176471" transform="translate(4,1)"/>
+<path d="M0,0 L2,0 L2,1 L0,1 Z " fill="#8EEF96" opacity="0.4862745" transform="translate(7,0)"/>
+<path d="M0,0 L1,0 L1,1 L0,1 Z " fill="#C490F4" opacity="0.2509804" transform="translate(2,14)"/>
+<path d="M0,0 L1,0 L1,1 L0,1 Z " fill="#C48EF1" opacity="0.7529412" transform="translate(3,13)"/>
+<path d="M0,0 L1,0 L1,1 L0,1 Z " fill="#C38DF1" opacity="0.74509805" transform="translate(3,7)"/>
+</svg>

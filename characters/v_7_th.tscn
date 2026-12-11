@@ -1,0 +1,49 @@
+[gd_scene load_steps=8 format=3 uid="uid://dtavk03ah6lg3"]
+
+[ext_resource type="Script" uid="uid://bw0alsjux62fb" path="res://scripts/character/v_7_th.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bojjc76vm5itp" path="res://characters/7th/valkyrie7rd_face.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dilk0lrvo7rwv" path="res://characters/sprites/char-shadow.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://chng5gyvvu26v" path="res://resources/UI/exclamationmark.png" id="4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u0avs"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 12, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4we4d"]
+atlas = ExtResource("4")
+region = Rect2(12, 0, 12, 18)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pjgif"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u0avs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4we4d")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[node name="V7th" type="Area2D"]
+script = ExtResource("1")
+metadata/_custom_type_script = "uid://btmqu34lfjigc"
+
+[node name="Valkyrie7RdFace" type="Sprite2D" parent="."]
+position = Vector2(2, -38)
+texture = ExtResource("2")
+flip_h = true
+
+[node name="Char-shadow" type="Sprite2D" parent="Valkyrie7RdFace"]
+show_behind_parent = true
+position = Vector2(-2, 38)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("3")
+
+[node name="ExclamationMark" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(0, -86)
+sprite_frames = SubResource("SpriteFrames_pjgif")
+autoplay = "default"

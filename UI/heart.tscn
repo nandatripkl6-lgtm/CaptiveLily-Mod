@@ -1,0 +1,149 @@
+[gd_scene load_steps=28 format=3 uid="uid://c4dvuoc2urit8"]
+
+[ext_resource type="Script" uid="uid://b1r6ja1es6rk" path="res://scripts/UI/heart.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bh7qhxjwxac1r" path="res://resources/UI/hearts/HeartDetailed_Empty.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://qxhypytdjcsj" path="res://resources/UI/hearts/HeartDetailed_Bounce1.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://cjh0ioyp1320w" path="res://resources/UI/hearts/HeartDetailed_Bounce2.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cjobt8x0t5txa" path="res://resources/UI/hearts/HeartDetailed_Bounce3.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://6puu353741il" path="res://resources/UI/hearts/HeartDetailed_Bounce4.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://bhig27wrfr8eo" path="res://resources/UI/hearts/HeartDetailed_Bounce5.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://dutubjf3fghp" path="res://resources/UI/hearts/HeartDetailed_Full.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://dbjog8v61vocg" path="res://resources/UI/hearts/HeartDetailed_Damage1.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://dauv6s7infuu1" path="res://resources/UI/hearts/HeartDetailed_Damage2.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://dsmmqjwetn7cj" path="res://resources/UI/hearts/HeartDetailed_Damage3.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://xfke21lt2qui" path="res://resources/UI/hearts/HeartDetailed_Damage4.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://crhvhk6spf2y6" path="res://resources/UI/hearts/HeartDetailed_Damage5.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://7lyx0gockdgu" path="res://resources/UI/hearts/HeartDetailed_Damage6.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://obijevav4c2g" path="res://resources/UI/hearts/HeartDetailed_Heal1.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://e5eolkh27bpy" path="res://resources/UI/hearts/HeartDetailed_Heal2.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://b1a03yjmgaknb" path="res://resources/UI/hearts/HeartDetailed_Heal3.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://duxfdsj172cs3" path="res://resources/UI/hearts/HeartDetailed_Heal4.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://d17g47jrnxryt" path="res://resources/UI/hearts/HeartDetailed_Heal5.png" id="19"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2pndc"]
+
+[sub_resource type="Animation" id="Animation_u8wsa"]
+resource_name = "Bounce"
+length = 4.0
+loop_mode = 1
+step = 0.08
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Heart:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.08, 0.16, 0.24, 0.32, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8")]
+}
+
+[sub_resource type="Animation" id="Animation_kiaj3"]
+resource_name = "Damage"
+length = 0.48
+step = 0.08
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Heart:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.08, 0.16, 0.24, 0.32, 0.4, 0.48),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("9"), ExtResource("10"), ExtResource("11"), ExtResource("12"), ExtResource("13"), ExtResource("14"), ExtResource("2")]
+}
+
+[sub_resource type="Animation" id="Animation_216u4"]
+resource_name = "Heal"
+length = 0.4
+step = 0.08
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Heart:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.08, 0.16, 0.24, 0.32, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("15"), ExtResource("16"), ExtResource("17"), ExtResource("18"), ExtResource("19"), ExtResource("8")]
+}
+
+[sub_resource type="Animation" id="Animation_rudrx"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Heart:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2")]
+}
+
+[sub_resource type="Animation" id="Animation_42i1q"]
+resource_name = "empty"
+length = 0.08
+step = 0.08
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Heart:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2")]
+}
+
+[sub_resource type="Animation" id="Animation_u617r"]
+resource_name = "full"
+length = 0.08
+step = 0.08
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Heart:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("8")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_u8w74"]
+_data = {
+&"Bounce": SubResource("Animation_u8wsa"),
+&"Damage": SubResource("Animation_kiaj3"),
+&"Heal": SubResource("Animation_216u4"),
+&"RESET": SubResource("Animation_rudrx"),
+&"empty": SubResource("Animation_42i1q"),
+&"full": SubResource("Animation_u617r")
+}
+
+[node name="Heart" type="PanelContainer"]
+theme_override_styles/panel = SubResource("StyleBoxEmpty_2pndc")
+script = ExtResource("1")
+
+[node name="Heart" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+texture = ExtResource("2")
+stretch_mode = 5
+
+[node name="HeartAnimation" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_u8w74")
+}

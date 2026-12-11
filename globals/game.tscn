@@ -1,0 +1,616 @@
+[gd_scene load_steps=34 format=3 uid="uid://bl8w2gtn1badg"]
+
+[ext_resource type="Script" uid="uid://bxtqgfwbo1cmm" path="res://scripts/globals/game.gd" id="1"]
+[ext_resource type="Script" uid="uid://8wrj0xa28wd8" path="res://scripts/globals/inventory.gd" id="2"]
+[ext_resource type="Script" uid="uid://bxaljv3fqyjnb" path="res://scripts/classes/PlayerStats.gd" id="3"]
+[ext_resource type="Script" uid="uid://bhf33sbuev6co" path="res://scripts/globals/player_skill.gd" id="4"]
+[ext_resource type="Script" uid="uid://ci0dt7jicuq8n" path="res://scripts/globals/weapon_currentstats.gd" id="5"]
+[ext_resource type="Script" uid="uid://bs8kttw8tvqkd" path="res://scripts/globals/effect_manager.gd" id="6"]
+[ext_resource type="Script" uid="uid://ba1kcoksayos7" path="res://scripts/globals/flag_manager.gd" id="7"]
+[ext_resource type="Script" uid="uid://cpbtwpy8mx4hp" path="res://scripts/globals/dialogue_manager.gd" id="8"]
+[ext_resource type="Script" uid="uid://dwe1e30f1erhy" path="res://scripts/globals/event_bus.gd" id="9"]
+[ext_resource type="Script" uid="uid://c6oq0d8x4ia02" path="res://scripts/globals/time_scale_manager.gd" id="10"]
+[ext_resource type="Texture2D" uid="uid://bykg8ljdydo65" path="res://resources/UI/cursor/pointer_scifi_a.png" id="11"]
+[ext_resource type="Script" uid="uid://bsyymqcrilocj" path="res://scripts/globals/cursor.gd" id="12"]
+[ext_resource type="Script" uid="uid://crlpq15wyf40o" path="res://scripts/globals/cinema_mode.gd" id="13"]
+[ext_resource type="Shader" uid="uid://bdftm52aoesvr" path="res://shaders/vignette.gdshader" id="14"]
+[ext_resource type="Shader" uid="uid://bxj6d33x4e7ku" path="res://shaders/perfect_roll.gdshader" id="15"]
+[ext_resource type="Shader" uid="uid://ddsca67r8jchi" path="res://shaders/blur.gdshader" id="16"]
+
+[sub_resource type="Gradient" id="Gradient_06wfu"]
+offsets = PackedFloat32Array(0, 0.498054, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_u0hhh"]
+gradient = SubResource("Gradient_06wfu")
+fill_to = Vector2(0, 1)
+
+[sub_resource type="Gradient" id="Gradient_ie6ya"]
+offsets = PackedFloat32Array(0, 0.498054, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_6dsdn"]
+gradient = SubResource("Gradient_ie6ya")
+fill_from = Vector2(1, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nqac0"]
+shader = ExtResource("14")
+shader_parameter/alpha = 0.2
+shader_parameter/inner_radius = 0.8
+shader_parameter/outer_radius = 1.2
+shader_parameter/red_intensity = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ie6ya"]
+shader = ExtResource("15")
+shader_parameter/blur_center = Vector2(0.5, 0.5)
+shader_parameter/blur_power = 0.0
+shader_parameter/sampling_count = 6
+shader_parameter/aberration_px = 0.0
+shader_parameter/aberration_mix = 1.0
+shader_parameter/radius = 1.0
+shader_parameter/width = 0.0
+shader_parameter/feather = 0.135
+shader_parameter/vignette_strength = 0.0
+shader_parameter/vignette_radius = 0.0
+shader_parameter/vignette_softness = 0.25
+shader_parameter/flash_intensity = 0.0
+shader_parameter/flash_radius = 0.0
+shader_parameter/flash_softness = 1.0
+
+[sub_resource type="Animation" id="Animation_3q0u3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("PerfectRollEffect:material:shader_parameter/blur_power")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("PerfectRollEffect:material:shader_parameter/aberration_px")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("PerfectRollEffect:material:shader_parameter/vignette_strength")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("PerfectRollEffect:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("ColorRect2:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("CinemaMode/Vignette:material:shader_parameter/alpha")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.2]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("CinemaMode/Vignette:material:shader_parameter/inner_radius")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.8]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("CanvasLayer/TimeStop:material:shader_parameter/grayscale_amount")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("CanvasLayer/TimeStop:material:shader_parameter/blur_strength")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("CanvasLayer/TimeStop:material:shader_parameter/flash_strength")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_ojkwq"]
+resource_name = "cum"
+length = 0.2
+step = 0.02
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect2:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.02, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.501961), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_u0hhh"]
+resource_name = "death_effect"
+length = 0.25
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PerfectRollEffect:material:shader_parameter/blur_power")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.015, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("PerfectRollEffect:material:shader_parameter/aberration_px")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.25),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [10.0, 0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("PerfectRollEffect:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"force_clear_time_stop_effect"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_j4t3q"]
+resource_name = "fade"
+step = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_06wfu"]
+resource_name = "fade_out"
+step = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_nnybr"]
+resource_name = "perfect_roll_effect"
+length = 0.3
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PerfectRollEffect:material:shader_parameter/blur_power")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.015, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("PerfectRollEffect:material:shader_parameter/aberration_px")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [10.0, 0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("PerfectRollEffect:material:shader_parameter/vignette_strength")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.1, 0.2, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.5, 0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("PerfectRollEffect:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="Animation" id="Animation_6dsdn"]
+resource_name = "save_game"
+length = 3.0
+step = 1.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5, 3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("EventBus")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(1.5),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"sleep"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_x6wqj"]
+resource_name = "time_restart_effect"
+length = 0.5
+step = 0.01
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/TimeStop:material:shader_parameter/grayscale_amount")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CanvasLayer/TimeStop:material:shader_parameter/blur_strength")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.01, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 4.0, 0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CanvasLayer/TimeStop:material:shader_parameter/flash_strength")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.01, 0.05, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 1.0, 0.0, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_yfpvt"]
+resource_name = "time_stop_effect"
+step = 0.01
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/TimeStop:material:shader_parameter/grayscale_amount")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.49, 0.51, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0.0, 0.0, 1.0, 1.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CanvasLayer/TimeStop:material:shader_parameter/blur_strength")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 4.0, 0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CanvasLayer/TimeStop:material:shader_parameter/flash_strength")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.45, 0.5, 0.55, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0, 1.0, 0.0, 0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ehmke"]
+_data = {
+&"RESET": SubResource("Animation_3q0u3"),
+&"cum": SubResource("Animation_ojkwq"),
+&"death_effect": SubResource("Animation_u0hhh"),
+&"fade": SubResource("Animation_j4t3q"),
+&"fade_out": SubResource("Animation_06wfu"),
+&"perfect_roll_effect": SubResource("Animation_nnybr"),
+&"save_game": SubResource("Animation_6dsdn"),
+&"time_restart_effect": SubResource("Animation_x6wqj"),
+&"time_stop_effect": SubResource("Animation_yfpvt")
+}
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nnybr"]
+shader = ExtResource("16")
+shader_parameter/grayscale_amount = 0.0
+shader_parameter/blur_strength = 0.0
+shader_parameter/flash_strength = 0.0
+
+[node name="Game" type="CanvasLayer"]
+process_mode = 3
+layer = 3
+script = ExtResource("1")
+
+[node name="InventoryData" type="Node" parent="."]
+script = ExtResource("2")
+
+[node name="PlayerStats" type="Node" parent="."]
+script = ExtResource("3")
+
+[node name="PlayerSkill" type="Node" parent="."]
+script = ExtResource("4")
+
+[node name="WeaponCurrentStats" type="Node" parent="."]
+script = ExtResource("5")
+
+[node name="EffectManager" type="Node" parent="."]
+script = ExtResource("6")
+
+[node name="FlagManager" type="Node" parent="."]
+script = ExtResource("7")
+
+[node name="DialogueManager" type="Node" parent="."]
+script = ExtResource("8")
+
+[node name="EventBus" type="Node" parent="."]
+script = ExtResource("9")
+
+[node name="TimeScaleManager" type="Node" parent="."]
+script = ExtResource("10")
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="."]
+layer = 6
+
+[node name="Cursor" type="Sprite2D" parent="CanvasLayer2"]
+z_index = 99
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("11")
+offset = Vector2(13, 13)
+script = ExtResource("12")
+
+[node name="CinemaMode" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("13")
+
+[node name="Upper" type="TextureRect" parent="CinemaMode"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = -108.0
+grow_horizontal = 2
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_u0hhh")
+
+[node name="Lower" type="TextureRect" parent="CinemaMode"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = 108.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_6dsdn")
+
+[node name="Vignette" type="ColorRect" parent="CinemaMode"]
+material = SubResource("ShaderMaterial_nqac0")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ColorRect" type="ColorRect" parent="."]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 4
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+metadata/_edit_lock_ = true
+
+[node name="ColorRect2" type="ColorRect" parent="."]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PerfectRollEffect" type="ColorRect" parent="."]
+visible = false
+material = SubResource("ShaderMaterial_ie6ya")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+unique_name_in_owner = true
+process_mode = 3
+libraries = {
+&"": SubResource("AnimationLibrary_ehmke")
+}
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="TimeStop" type="ColorRect" parent="CanvasLayer"]
+material = SubResource("ShaderMaterial_nnybr")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2

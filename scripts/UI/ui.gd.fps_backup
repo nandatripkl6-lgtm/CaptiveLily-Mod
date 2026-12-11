@@ -1,0 +1,158 @@
+extends CanvasLayer
+class_name UIControler
+
+@onready var weapon_indicator: Control = $WeaponIndicator
+@onready var player_indicator: Control = $PlayerIndicator
+@onready var shop: Control = $Shop
+@onready var test_info: Label = $TestInfo
+@onready var weapon_box: Control = %WeaponBox
+@onready var boss_hp_bar: Control = $BossHPBar
+@onready var pause_menu: Control = $PauseMenu
+
+@export var h_scene_controller: Node2D
+
+const RECOLLECTION_PANEL = preload("res://UI/recollection_panel.tscn")
+var recollection_panel: Control = null
+const CG_GALLERY_PANEL = preload("res://UI/cg_panel.tscn")
+var cg_gallery_panel: Control = null
+
+@export var cg_viewer: TextureRect
+
+
+func _ready() -> void :
+	Game.UI = self
+	_create_mod_menu()
+
+
+
+func is_ui_clear() -> bool:
+	return !shop.visible and !weapon_box.visible and !pause_menu.visible and !recollection_panel and !cg_gallery_panel
+
+
+func _unhandled_input(event: InputEvent) -> void :
+	if event.is_action_pressed("escape"):
+		if Game.can_player_input() and not Game.player_skill.is_law_of_time_on:
+			pause_menu.visible = true
+			return
+		if shop.visible:
+			shop.visible = false
+		if weapon_box.visible:
+			weapon_box.visible = false
+		if pause_menu.visible:
+			pause_menu.visible = false
+		if recollection_panel:
+			recollection_panel.close()
+		if cg_gallery_panel:
+			cg_gallery_panel.close()
+
+
+func show_recollection_panel(character_id: String) -> void :
+	if recollection_panel:
+		return
+	recollection_panel = RECOLLECTION_PANEL.instantiate()
+	recollection_panel.character_id = character_id
+	recollection_panel.tree_exited.connect( func(): recollection_panel = null)
+	add_child(recollection_panel)
+
+
+func show_cg_gallery_panel() -> void :
+	if cg_gallery_panel:
+		return
+	cg_gallery_panel = CG_GALLERY_PANEL.instantiate()
+	cg_gallery_panel.tree_exited.connect( func(): cg_gallery_panel = null)
+	add_child(cg_gallery_panel)
+
+
+func show_goto_battle_panel():
+	if has_node("GotoBattlePanel"):
+		return
+	var panel = load("res://UI/goto_battle_panel.tscn").instantiate()
+	add_child(panel)
+
+
+func show_game_saved_info():
+	$SavedInfo.show()
+	$SavedInfo.modulate.a = 1.0
+	var tween = get_tree().create_tween()
+	tween.set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
+	tween.tween_property($SavedInfo, "modulate:a", 1.0, 3.0)
+	tween.tween_property($SavedInfo, "modulate:a", 0.0, 1.0)
+	tween.tween_callback($SavedInfo.hide)
+
+
+func show_cg(texture: Texture2D) -> void :
+	if cg_viewer == null:
+		return
+
+	cg_viewer.texture = texture
+	cg_viewer.show()
+
+
+func hide_cg() -> void :
+	if cg_viewer == null:
+		return
+
+	cg_viewer.texture = null
+	cg_viewer.hide()
+
+func _create_mod_menu() -> void:
+	var button := Button.new()
+	button.name = "ModMenuButton"
+	button.text = "MOD"
+	button.anchor_left = 1.0
+	button.anchor_right = 1.0
+	button.offset_left = -112
+	button.offset_right = -16
+	button.offset_top = 16
+	button.offset_bottom = 62
+	button.z_index = 100
+	add_child(button)
+	var panel := PanelContainer.new()
+	panel.name = "ModMenuPanel"
+	panel.anchor_left = 1.0
+	panel.anchor_right = 1.0
+	panel.offset_left = -280
+	panel.offset_right = -16
+	panel.offset_top = 72
+	panel.offset_bottom = 350
+	panel.z_index = 100
+	panel.visible = false
+	add_child(panel)
+	var layout := VBoxContainer.new()
+	panel.add_child(layout)
+	var heading := Label.new()
+	heading.text = "MOD MENU"
+	heading.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	layout.add_child(heading)
+	_add_mod_toggle(layout, "Unlimited Money", "money", Game.inventory_data.unlimited_money_enabled)
+	_add_mod_toggle(layout, "Auto Aim", "aim", Game.player.auto_aim_enabled if is_instance_valid(Game.player) else true)
+	_add_mod_toggle(layout, "Auto Dodge", "dodge", Game.player.auto_dodge_enabled if is_instance_valid(Game.player) else true)
+	_add_mod_toggle(layout, "Auto Fire", "fire", Game.player.auto_fire_enabled if is_instance_valid(Game.player) else true)
+	button.pressed.connect(_toggle_mod_menu.bind(panel))
+
+func _toggle_mod_menu(panel: PanelContainer) -> void:
+	panel.visible = not panel.visible
+
+func _add_mod_toggle(parent: VBoxContainer, label_text: String, cheat_id: String, initial_state: bool) -> void:
+	var toggle := CheckButton.new()
+	toggle.text = label_text
+	toggle.button_pressed = initial_state
+	toggle.custom_minimum_size = Vector2(0, 44)
+	toggle.toggled.connect(_on_mod_cheat_toggled.bind(cheat_id))
+	parent.add_child(toggle)
+
+func _on_mod_cheat_toggled(enabled: bool, cheat_id: String) -> void:
+	match cheat_id:
+		"money":
+			Game.inventory_data.unlimited_money_enabled = enabled
+			if enabled:
+				Game.inventory_data.money = Game.inventory_data.money
+		"aim":
+			if is_instance_valid(Game.player):
+				Game.player.auto_aim_enabled = enabled
+		"dodge":
+			if is_instance_valid(Game.player):
+				Game.player.auto_dodge_enabled = enabled
+		"fire":
+			if is_instance_valid(Game.player):
+				Game.player.auto_fire_enabled = enabled

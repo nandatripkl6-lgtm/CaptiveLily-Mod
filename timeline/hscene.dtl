@@ -1,0 +1,806 @@
+label h1a #id:64a
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="hide_lili"]
+[signal arg="h1_enter"]
+[wait time="2.0"]
+[signal arg="show_cg1a"]
+[background fade="0.5"]
+[voice path="res://Voice/L075.ogg" volume="0.0" bus="Voice"]
+Lili1: ……こ、こうで……いいの……？ #id:64b
+[voice path="res://Voice/L076.ogg" volume="0.0" bus="Voice"]
+Lili1: わかったわ…… #id:64c
+[voice path="res://Voice/L077.ogg" volume="0.0" bus="Voice"]
+Lili1: あの……見ないでくれる……？ #id:64d
+[voice path="res://Voice/L078.ogg" volume="0.0" bus="Voice"]
+Lili1: じゃあ……始めるわ。動かないでね…… #id:64e
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="hide_cg"]
+[background fade="0.5"]
+[signal arg="h_start"]
+[end_timeline]
+label h1b #id:64f
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="show_cg1b"]
+[background fade="0.5"]
+[wait time="1.0"]
+[voice path="res://Voice/L079.ogg" volume="0.0" bus="Voice"]
+Lili1 (5b): はぁ……温かい……この魔力…… #id:650
+[voice path="res://Voice/L080.ogg" volume="0.0" bus="Voice"]
+Lili1: 変な感じ……でも……嫌じゃない #id:651
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="hide_cg"]
+[signal arg="h_exit"]
+if Game.in_gallary_mode == false:
+	# #显示lili坐姿
+	[signal arg="lilisit_and_show"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+	# #继续后续剧情
+	jump chapter1/1-4-Lili3
+else:
+	# #传送回篝火
+	[signal arg="gallary_back_to_campfire"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+[end_timeline]
+label h2a #id:652
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h2_enter"]
+[wait time="2.0"]
+[background fade="0.5"]
+join Noa (2) center
+[voice path="res://Voice/N046.ogg" volume="3.0" bus="Voice"]
+Noa: それでは、始めますね #id:653
+- 待て、ノア！？ #id:654
+- なにをする気だ？ #id:655
+[voice path="res://Voice/N047.ogg" volume="3.0" bus="Voice"]
+Noa (3): えっ？魔力を採取するんですよ？ #id:656
+[voice path="res://Voice/N048.ogg" volume="3.0" bus="Voice"]
+Noa (1): スイちゃんから聞きましたよ。お兄さんの魔力は、精子に蓄えられているんですよね？ #id:657
+[voice path="res://Voice/N049.ogg" volume="3.0" bus="Voice"]
+Noa: ほんと、不思議な人ですね。普通は魔力って全身に流れてるものなんですけど…… #id:658
+[voice path="res://Voice/N050.ogg" volume="3.0" bus="Voice"]
+Noa (2): そういうわけですから……まずは、精液の中の魔力を少しだけいただきますね #id:659
+leave Noa
+[signal arg="h_start"]
+[end_timeline]
+label h2b #id:65a
+join Noa (5) center
+[voice path="res://Voice/N051.ogg" volume="3.0" bus="Voice"]
+Noa: うぅ……濃い…… #id:65b
+[voice path="res://Voice/N052.ogg" volume="3.0" bus="Voice"]
+Noa: ……っ、ごくん…… #id:65c
+[voice path="res://Voice/N053.ogg" volume="3.0" bus="Voice"]
+Noa (2): これがお兄さんの魔力……うん、これだけあれば十分ですね #id:65d
+[voice path="res://Voice/N054.ogg" volume="3.0" bus="Voice"]
+Noa: ……感じます。肌越しに、お互いの身体が繋がっていくのが…… #id:65e
+[voice path="res://Voice/N055.ogg" volume="3.0" bus="Voice"]
+Noa: あったかい……これが、自分の身体を誰かに貸すっていう感覚なんですね…… #id:65f
+leave Noa
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h_exit"]
+if Game.in_gallary_mode == false:
+	# #增加血量
+	[signal arg="increase_life"]
+	# #回到商店
+	[signal arg="gallary_back_to_noa"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+	jump chapter2/2-6-Noa2
+else:
+	# #回到商店
+	[signal arg="gallary_back_to_noa"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+[end_timeline]
+label h3a #id:660
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h3_enter"]
+[wait time="1.0"]
+[voice path="res://Voice/N066.ogg" volume="3.0" bus="Voice"]
+Noa (2): さて……また、お兄さんに精液を出してもらわないといけないんですけど…… #id:661
+[voice path="res://Voice/N067.ogg" volume="3.0" bus="Voice"]
+Noa: 今回は、どういう風にされたいですか？ #id:662
+[voice path="res://Voice/N068.ogg" volume="3.0" bus="Voice"]
+Noa (3): ……え？……はぁ、いいですけど #id:663
+[signal arg="show_cg3a"]
+[wait time="1.0"]
+[background fade="0.5"]
+[voice path="res://Voice/N069.ogg" volume="3.0" bus="Voice"]
+Noa: ……はい。お兄さんの要望通りに、靴下をおちんちんに履かせてあげましたよ #id:664
+[voice path="res://Voice/N070.ogg" volume="3.0" bus="Voice"]
+Noa: この上から、シゴけばいいんですよね？……本当に特殊な趣味をお持ちですね #id:665
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="hide_cg"]
+[background fade="0.5"]
+[signal arg="h_start"]
+[end_timeline]
+label h3b #id:666
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="show_cg3b"]
+[background fade="0.5"]
+[wait time="1.0"]
+[voice path="res://Voice/N071.ogg" volume="3.0" bus="Voice"]
+Noa: ……うわぁ……靴下の中がぐちゃぐちゃ……匂いもすごい #id:667
+[voice path="res://Voice/N072.ogg" volume="3.0" bus="Voice"]
+Noa: お兄さんの精液でマーキングされちゃったみたいですね #id:668
+[voice path="res://Voice/N073.ogg" volume="3.0" bus="Voice"]
+Noa: あーぁ……これもう履きたくないんですけど……素足で出たら怪しまれますよね #id:669
+[voice path="res://Voice/N074.ogg" volume="3.0" bus="Voice"]
+Noa (1): ところで……スイちゃんに隠れてこんなことをして……本当にいいんですか？ #id:66a
+[voice path="res://Voice/N075.ogg" volume="3.0" bus="Voice"]
+Noa: もしバレたら……どうなるんでしょう。考えると、少しゾクッとします #id:66b
+[voice path="res://Voice/N076.ogg" volume="3.0" bus="Voice"]
+Noa (2): ふふ……安心してください。私言いませんから #id:66c
+[voice path="res://Voice/N077.ogg" volume="3.0" bus="Voice"]
+Noa: このことは……私とお兄さんだけの秘密ですよ #id:66d
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="hide_cg"]
+[signal arg="h_exit"]
+if Game.in_gallary_mode == false:
+	[signal arg="increase_life"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+else:
+	# #回到商店
+	[signal arg="gallary_back_to_noa"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+[end_timeline]
+label h4a #id:66e
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="hide_valette"]
+[signal arg="h4_enter"]
+[wait time="2.0"]
+[background fade="0.5"]
+[signal arg="h_start"]
+[end_timeline]
+label h4b #id:66f
+[voice path="res://Voice/V075.ogg" volume="3.0" bus="Voice"]
+Valette: イ……イッちゃった #id:670
+[voice path="res://Voice/V076.ogg" volume="3.0" bus="Voice"]
+Valette: でも、まだ足りないよ #id:671
+[voice path="res://Voice/V077.ogg" volume="3.0" bus="Voice"]
+Valette: 続けて……もっと、感じてほしい #id:672
+[signal arg="h_exit"]
+jump h5a
+[end_timeline]
+label h5a #id:673
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h5_enter"]
+[wait time="2.0"]
+[background fade="0.5"]
+[signal arg="h_start"]
+[end_timeline]
+label h5b #id:674
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="show_cg5"]
+[background fade="0.5"]
+[wait time="1.0"]
+[voice path="res://Voice/V078.ogg" volume="3.0" bus="Voice"]
+Valette: はぁ……はぁ…… #id:675
+[voice path="res://Voice/V082.ogg" volume="3.0" bus="Voice"]
+Valette: ……変な感じ。あなたの精液に含まれてる魔力……すごく濃い…… #id:73b
+[voice path="res://Voice/V083.ogg" volume="3.0" bus="Voice"]
+Valette: 体の奥まで流れ込んできて……気持ちよくて、癖になりそう…… #id:73c
+[voice path="res://Voice/V079.ogg" volume="3.0" bus="Voice"]
+Valette: 気持ちよかったよ、ルド #id:676
+[voice path="res://Voice/V080.ogg" volume="3.0" bus="Voice"]
+Valette: もう、だめ……足に力が入らないわ…… #id:677
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="hide_cg"]
+[signal arg="h_exit"]
+if Game.in_gallary_mode == false:
+	# #删除valette本体，show做在地上的val
+	[signal arg="h5_exit"]
+	[signal arg="gallary_back_to_valette"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+	jump chapter2/2-3-Val2
+else:
+	[signal arg="gallary_back_to_valette"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+[end_timeline]
+label h6a #id:678
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="hide_lili"]
+[signal arg="h6_enter"]
+[wait time="2.0"]
+[background fade="0.5"]
+join Lili1 (5b) center
+[voice path="res://Voice/L220.ogg" volume="0.0" bus="Voice"]
+Lili1: この格好……恥ずかしい…… #id:679
+[voice path="res://Voice/L221.ogg" volume="0.0" bus="Voice"]
+Lili1: すぐ終わる、よね……？ #id:67a
+leave Lili1
+[signal arg="h_start"]
+[end_timeline]
+label h6b #id:67b
+[voice path="res://Voice/L222.ogg" volume="0.0" bus="Voice"]
+Lili1: ……はぁ、はぁ……っ……奥まで、突かれて…… #id:67c
+[voice path="res://Voice/L223.ogg" volume="0.0" bus="Voice"]
+Lili1: えっ？なに？中に出したの？ #id:67d
+[voice path="res://Voice/L224.ogg" volume="0.0" bus="Voice"]
+Lili1: 待って……この感じ……？魔力が、体の中に流れ込んできてる？ #id:67e
+[voice path="res://Voice/L225.ogg" volume="0.0" bus="Voice"]
+Lili1: それに……頭の中に、知らない記憶が…… #id:67f
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h_exit"]
+if Game.in_gallary_mode == false:
+	[signal arg="lilisit_and_show"]
+	[wait time="4.0"]
+	[background fade="0.5"]
+	jump chapter2/2-2-Lili2
+else:
+	[signal arg="gallary_back_to_campfire"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+[end_timeline]
+label h7a #id:680
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h7_enter"]
+[wait time="1.0"]
+[voice path="res://Voice/N101.ogg" volume="3.0" bus="Voice"]
+Noa: ま、待ってください……！ #id:681
+[wait time="0.5"]
+[background fade="0.5"]
+[voice path="res://Voice/N102.ogg" volume="3.0" bus="Voice"]
+Noa: 確かに、してもいいって言いましたけど……なんで、こんな体勢で……！ #id:682
+いつまでも、好き勝手できると思うなよ #id:683
+その腐った性根、叩き直してやる #id:684
+[sound path="res://sound/hvoice/snd_insert.ogg" volume="0.0" bus="SFX"]
+[voice path="res://Voice/N103.ogg" volume="3.0" bus="Voice"]
+Noa: あっ……痛いっ……ちょ、ちょっと！乱暴すぎます……っ！ #id:685
+[voice path="res://Voice/N104.ogg" volume="3.0" bus="Voice"]
+Noa: お、お願いっ……優しく、してください……！ #id:686
+[signal arg="h_start"]
+[end_timeline]
+label h7b #id:687
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h_exit"]
+if Game.in_gallary_mode == false:
+	[signal arg="h7_exit"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+	jump chapter2/2-2-Noa2
+else:
+	[signal arg="gallary_back_to_noa"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+[end_timeline]
+label h8a #id:688
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h8_enter"]
+[wait time="2.0"]
+[background fade="0.5"]
+join Sui center
+[voice path="res://Voice/S140.ogg" volume="0.0" bus="Voice"]
+Sui: 準備はできてる…… #id:689
+[voice path="res://Voice/S141.ogg" volume="0.0" bus="Voice"]
+Sui: その……来て、いいよ #id:68a
+- スイは、こういうの初めてなのか？ #id:68b
+[voice path="res://Voice/S142.ogg" volume="0.0" bus="Voice"]
+Sui: 違うよ。……さすがに、それくらいの経験はある #id:68c
+[voice path="res://Voice/S143.ogg" volume="0.0" bus="Voice"]
+Sui: そんな顔しないでよ #id:68d
+[voice path="res://Voice/S144.ogg" volume="0.0" bus="Voice"]
+Sui: ルドだって、他の女と何人もやったくせに #id:68e
+- いや、ただ、俺はスイのことをなにも知らないんだな、って…… #id:68f
+[voice path="res://Voice/S145.ogg" volume="0.0" bus="Voice"]
+Sui: そんなこと、どうでもいいから…… #id:690
+[voice path="res://Voice/S146.ogg" volume="0.0" bus="Voice"]
+Sui: 今は……黙って抱いて…… #id:691
+leave Sui
+[signal arg="h_start"]
+[end_timeline]
+label h8b #id:692
+join Sui center
+[voice path="res://Voice/S147.ogg" volume="0.0" bus="Voice"]
+Sui: ……どうだった？ #id:693
+- 今回も力が発動しなかった……なぜだ…… #id:694
+[voice path="res://Voice/S148.ogg" volume="0.0" bus="Voice"]
+Sui (3): ……女の子の中に射精しておいて、直後の感想がそれ？ #id:695
+[voice path="res://Voice/S149.ogg" volume="0.0" bus="Voice"]
+Sui: 最低…… #id:696
+leave Sui
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h_exit"]
+if Game.in_gallary_mode == false:
+	[wait time="2.0"]
+	[background fade="0.5"]
+else:
+	[signal arg="gallary_back_to_noa"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+[end_timeline]
+label h9a #id:697
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="hide_lili"]
+[signal arg="h9_enter"]
+[wait time="1.0"]
+ま、待て！ #id:698
+[voice path="res://Voice/L338.ogg" volume="0.0" bus="Voice"]
+Liliane: だーめ、もう待てない。大人しく食べられなさい #id:699
+[wait time="0.5"]
+[background fade="0.5"]
+[signal arg="h_start"]
+[end_timeline]
+label h9b #id:69a
+join Liliane (1) center
+[voice path="res://Voice/L339.ogg" volume="0.0" bus="Voice"]
+Liliane: ……もう終わり？まだ始めたばかりよ？ #id:69b
+[voice path="res://Voice/L340.ogg" volume="0.0" bus="Voice"]
+Liliane: この程度じゃ、わたしは満足できないわ #id:69c
+[voice path="res://Voice/L341.ogg" volume="0.0" bus="Voice"]
+Liliane: 次は、もう少し頑張ってもらうわよ……ルド #id:69d
+leave Liliane
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h_exit"]
+if Game.in_gallary_mode == false:
+	[wait time="2.0"]
+	[signal arg="h9_exit"]
+	[background fade="0.5"]
+else:
+	[signal arg="gallary_back_to_campfire"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+[end_timeline]
+label h10a #id:69e
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h10_enter"]
+[wait time="2.0"]
+[signal arg="show_cg10a"]
+[sound path="res://sound/SFX/skill_alarm.ogg" volume="0.0" bus="SFX"]
+[background fade="0.5"]
+こ、これは……？ #id:69f
+[voice path="res://Voice/L380.ogg" volume="0.0" bus="Voice"]
+Liliane: ん？空間魔法よ、気にしなくていいわ #id:6a0
+[voice path="res://Voice/L381.ogg" volume="0.0" bus="Voice"]
+Liliane: なんでカップを持ってるかって？ #id:6a1
+[voice path="res://Voice/L382.ogg" volume="0.0" bus="Voice"]
+Liliane: そんなの決まってるでしょう？ #id:6a2
+[voice path="res://Voice/L383.ogg" volume="0.0" bus="Voice"]
+Liliane: 無駄にしたら、もったいないじゃない #id:6a3
+[voice path="res://Voice/L384.ogg" volume="0.0" bus="Voice"]
+Liliane: ルドの美味しい魔力は……あとで全部いただくつもりなんだから #id:6a4
+[voice path="res://Voice/L385.ogg" volume="0.0" bus="Voice"]
+Liliane: さぁ、訓練を始めましょう #id:6a5
+[voice path="res://Voice/L386.ogg" volume="0.0" bus="Voice"]
+Liliane: ルドがどこまで耐えられるか、確かめてあげる #id:6a6
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="hide_cg"]
+[background fade="0.5"]
+[signal arg="h_start"]
+[end_timeline]
+label h10b #id:6a7
+join Liliane (4) center
+[voice path="res://Voice/L387.ogg" volume="0.0" bus="Voice"]
+Liliane: ……あら、もう？ #id:6a8
+[voice path="res://Voice/L388.ogg" volume="0.0" bus="Voice"]
+Liliane: 早すぎるわね、ルド #id:6a9
+[voice path="res://Voice/L389.ogg" volume="0.0" bus="Voice"]
+Liliane: それに、カップの中、半分にも満たないじゃない #id:6aa
+[voice path="res://Voice/L390.ogg" volume="0.0" bus="Voice"]
+Liliane (3): これくらいでは、まだ終わりにしてあげないわよ #id:6ab
+[voice path="res://Voice/L391.ogg" volume="0.0" bus="Voice"]
+Liliane: もう一度頑張って、我慢してみましょう #id:6ac
+leave Liliane
+[signal arg="h_continue_10-1"]
+[end_timeline]
+label h101b #id:6ad
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="show_cg10b"]
+[background fade="0.5"]
+[voice path="res://Voice/L392.ogg" volume="0.0" bus="Voice"]
+Liliane: 今度はたっぷり出たじゃない #id:6ae
+[voice path="res://Voice/L393.ogg" volume="0.0" bus="Voice"]
+Liliane: もう限界？ #id:6af
+[voice path="res://Voice/L394.ogg" volume="0.0" bus="Voice"]
+Liliane: 始める前は、あんなに勇ましかったのに #id:6b0
+[voice path="res://Voice/L395.ogg" volume="0.0" bus="Voice"]
+Liliane: もう腰が抜けてるじゃない #id:6b1
+[voice path="res://Voice/L396.ogg" volume="0.0" bus="Voice"]
+Liliane: ……やっぱりルドは、まだまだ未熟、もっと訓練が必要だわ #id:6b2
+[voice path="res://Voice/L397.ogg" volume="0.0" bus="Voice"]
+Liliane: じゃ、いただきます！ #id:6b3
+[signal arg="show_cg10c"]
+[voice path="res://Voice/L398.ogg" volume="-3.0" bus="Voice"]
+Liliane: ごく……ごく……ん…… #id:6b4
+[wait time="2.0" hide_text="false"]
+[voice path="res://Voice/L399.ogg" volume="0.0" bus="Voice"]
+Liliane: ん〜……この魔力の味……美味しい #id:6b5
+[voice path="res://Voice/L400.ogg" volume="0.0" bus="Voice"]
+Liliane: でも前回と比べて見ると、やっぱり口で飲むより、直接中に出してもらった方が吸収率がいいわね #id:6b6
+[voice path="res://Voice/L401.ogg" volume="0.0" bus="Voice"]
+Liliane: ふふ……次も楽しみにしてるわ、ルド #id:6b7
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h_exit"]
+[signal arg="hide_cg"]
+if Game.in_gallary_mode == false:
+	[signal arg="liliane_and_show"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+else:
+	[signal arg="gallary_back_to_campfire"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+[end_timeline]
+label h11a #id:6b8
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h11_enter_from_story"]
+[signal arg="h11_enter"]
+[wait time="2.0"]
+[signal arg="show_cg11a"]
+[background fade="0.5"]
+[voice path="res://Voice/E113.ogg" volume="3.0" bus="Voice"]
+Evelyn: ……ちょっと待って。どうしてリリアンヌまで、ここに……？ #id:6b9
+[voice path="res://Voice/L418.ogg" volume="0.0" bus="Voice"]
+Liliane: 勝負の結果を見届けようと思って。わたしのことは気にしないで #id:6ba
+[voice path="res://Voice/E114.ogg" volume="3.0" bus="Voice"]
+Evelyn: ……気にしないで、って……いえ、もういいわ。は、始めましょう #id:6bb
+[signal arg="show_cg11b"]
+[voice path="res://Voice/E116.ogg" volume="3.0" bus="Voice"]
+Evelyn: ひあっ……あっ、あああああっ！！ #id:6bc
+[wait time="1.0"]
+[signal arg="show_cg11c"]
+[voice path="res://Voice/E117.ogg" volume="3.0" bus="Voice"]
+Evelyn: ……な、何、今の……頭がふわっとして…… #id:6bd
+[voice path="res://Voice/L419.ogg" volume="0.0" bus="Voice"]
+Liliane: あら？まだ挿入したばかりよ #id:6be
+[voice path="res://Voice/L420.ogg" volume="0.0" bus="Voice"]
+Liliane: もしかして……もうイった？ #id:6bf
+[voice path="res://Voice/E118.ogg" volume="3.0" bus="Voice"]
+Evelyn: イった……？そ、そんな……い、いえ！違うわ！ #id:6c0
+[voice path="res://Voice/E119.ogg" volume="3.0" bus="Voice"]
+Evelyn: 今のは……ただの……っ、そ、そう、つい反射的に……！ #id:6c1
+[voice path="res://Voice/L421.ogg" volume="0.0" bus="Voice"]
+Liliane: そう？なら、問題ないわね。ルド、手加減はいらないわよ #id:6c2
+[voice path="res://Voice/E120.ogg" volume="3.0" bus="Voice"]
+Evelyn: え、あ……ま、待って！まだ動かないで！ #id:6c3
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="hide_cg"]
+[background fade="0.5"]
+[signal arg="h_start"]
+[end_timeline]
+label h11b #id:6c4
+join Evelyn (3) center
+[voice path="res://Voice/E122.ogg" volume="3.0" bus="Voice"]
+Evelyn: ……ま、待って……少し休ませ、て……っ！ #id:6c5
+join Liliane (4) center
+[voice path="res://Voice/L422.ogg" volume="0.0" bus="Voice"]
+Liliane: まさか、またイったの？ #id:6c6
+[voice path="res://Voice/E123.ogg" volume="3.0" bus="Voice"]
+Evelyn: っ、ち、違う……っ！私は、イってない……！まだ負けてないわ……！ #id:6c7
+[voice path="res://Voice/L423.ogg" volume="0.0" bus="Voice"]
+Liliane (5): ふふっ、イヴリンちゃんにこんな可愛い一面があるなんてね #id:6c8
+[voice path="res://Voice/L424.ogg" volume="0.0" bus="Voice"]
+Liliane (3): ……ルド、まだ続けられるわよね？ #id:6c9
+[voice path="res://Voice/E124.ogg" volume="3.0" bus="Voice"]
+Evelyn: ……え？ま、まだ続けるの……？ #id:6ca
+[voice path="res://Voice/E125.ogg" volume="3.0" bus="Voice"]
+Evelyn: だ、だめよ！ #id:6cb
+[voice path="res://Voice/E126.ogg" volume="0.0" bus="Voice"]
+Evelyn: っ、も、もう……やめてちょうだい……っ！ #id:6cc
+leave --All--
+[signal arg="h_continue_11-1"]
+[end_timeline]
+label h111b #id:6cd
+[voice path="res://Voice/E128.ogg" volume="3.0" bus="Voice"]
+Evelyn: …… #id:6ce
+join Liliane (4) center
+[voice path="res://Voice/L425.ogg" volume="0.0" bus="Voice"]
+Liliane: ……イヴリンちゃん？　大丈夫？ #id:6cf
+[voice path="res://Voice/L426.ogg" volume="0.0" bus="Voice"]
+Liliane: あら……気を失ってしまったみたいね #id:6d0
+[voice path="res://Voice/L427.ogg" volume="0.0" bus="Voice"]
+Liliane (1): 威勢はよかったのに……結局、大したことなかったわね、イヴリンちゃん #id:6d1
+[voice path="res://Voice/L428.ogg" volume="0.0" bus="Voice"]
+Liliane: ものの数秒で果てて、失神までするなんて……ほんと、可愛らしい雑魚おまんこね #id:6d2
+leave Liliane
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h_exit"]
+# #魔王消失
+[signal arg="h11_exit"]
+if Game.in_gallary_mode == false:
+	[wait time="2.0"]
+	# #得到技能
+	[signal arg="h11_exit2"]
+	[background fade="0.5"]
+else:
+	[signal arg="gallary_back_to_campfire"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+[end_timeline]
+label h12a #id:6d3
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h12_enter"]
+[wait time="2.0"]
+[voice path="res://Voice/S270.ogg" volume="0.0" bus="Voice"]
+Sui: えっと……確か…… #id:6d4
+[voice path="res://Voice/S271.ogg" volume="0.0" bus="Voice"]
+Sui: まずは服を脱いで……それからベッドに横になって…… #id:6d5
+[voice path="res://Voice/S272.ogg" volume="0.0" bus="Voice"]
+Sui: ……きゃっ！？　ちょ、ちょっと待って、なに……？近い、近すぎ……！ #id:6d6
+[wait time="1.0"]
+[background fade="0.5"]
+join Sui (4) center
+[voice path="res://Voice/S273.ogg" volume="0.0" bus="Voice"]
+Sui: だ、抱き上げられた……本に書いてあったのと違う…… #id:6d7
+[voice path="res://Voice/S274.ogg" volume="0.0" bus="Voice"]
+Sui: こんな体勢でするの……？ #id:6d8
+[voice path="res://Voice/S275.ogg" volume="0.0" bus="Voice"]
+Sui: わ、わかった……いいよ、ルド #id:6d9
+leave Sui
+[signal arg="h_start"]
+[end_timeline]
+label h12b #id:6da
+[voice path="res://Voice/S276.ogg" volume="0.0" bus="Voice"]
+Sui: ……はぁっ……これが……「交わる」ということ、なんだね…… #id:6db
+[voice path="res://Voice/S277.ogg" volume="0.0" bus="Voice"]
+Sui: 体の奥が温かくて、頭がふわふわする…… #id:6dc
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h_exit"]
+if Game.in_gallary_mode == false:
+	[wait time="2.0"]
+	[signal arg="h12_exit"]
+	[background fade="0.5"]
+else:
+	[signal arg="gallary_back_to_noa"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+[end_timeline]
+label h13a #id:6dd
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h13_enter"]
+[wait time="2.0"]
+[background fade="0.5"]
+[signal arg="h_start"]
+[end_timeline]
+label h13b #id:6de
+join Evelyn (4) center
+[voice path="res://Voice/E149.ogg" volume="0.0" bus="Voice"]
+Evelyn: ……射精したのね？ #id:6df
+[voice path="res://Voice/E150.ogg" volume="0.0" bus="Voice"]
+Evelyn: それだけではまだ足りないわね。少し休んで、回復したら続けなさい #id:6e0
+leave Evelyn
+[signal arg="h_continue_13-1"]
+[end_timeline]
+label h131b #id:6e1
+join Evelyn (2) center
+[voice path="res://Voice/E151.ogg" volume="0.0" bus="Voice"]
+Evelyn: ……もう疲れた？ #id:6e2
+[voice path="res://Voice/E152.ogg" volume="0.0" bus="Voice"]
+Evelyn: 弱気なことを言わないで。貴方はまだやれるはずよ #id:6e3
+[voice path="res://Voice/E153.ogg" volume="0.0" bus="Voice"]
+Evelyn: 自分を信じなさい、もっとできる、と……！ #id:6e4
+leave Evelyn
+[signal arg="h_continue_13-2"]
+[end_timeline]
+label h132b #id:6e5
+join Evelyn (4) center
+[voice path="res://Voice/E154.ogg" volume="0.0" bus="Voice"]
+Evelyn: ……せっかくだし、ここまで来たらもっと追い詰めましょう #id:6e6
+[voice path="res://Voice/E155.ogg" volume="0.0" bus="Voice"]
+Evelyn: 大丈夫よ、まだまだ時を止められるから……！ #id:6e7
+[voice path="res://Voice/E156.ogg" volume="0.0" bus="Voice"]
+Evelyn: この女に、私たちの「本気」を見せてあげるのよ……！ #id:6e8
+leave Evelyn
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[sound path="res://sound/hvoice/snd_master_multiplecum.ogg" volume="0.0" bus="SFX"]
+[wait time="8.0"]
+[signal arg="h_continue_13-3"]
+[background fade="1.0"]
+もう……無理だ…… #id:6e9
+join Evelyn (4) center
+[voice path="res://Voice/E157.ogg" volume="0.0" bus="Voice"]
+Evelyn: ……今ので何回目だったかしら……？ #id:6ea
+[voice path="res://Voice/E158.ogg" volume="0.0" bus="Voice"]
+Evelyn: まぁ……十分よね…… #id:6eb
+[voice path="res://Voice/E159.ogg" volume="0.0" bus="Voice"]
+Evelyn: よく頑張ったわ！一気に快感を解放する瞬間が楽しみね……！ #id:6ec
+[voice path="res://Voice/E160.ogg" volume="0.0" bus="Voice"]
+Evelyn: それじゃあ、時を動かすわよ…… #id:6ed
+leave Evelyn
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+# ##时停恢复
+[signal arg="3-3-Lili_time_restart"]
+[wait time="1.0"]
+[sound path="res://sound/hvoice/h13finish_a.ogg" volume="0.0" bus="Voice"]
+[wait time="4.0"]
+[sound path="res://sound/SFX/down_to_floor.ogg" volume="0.0" bus="SFX"]
+[wait time="2.0"]
+[signal arg="h_continue_13-4"]
+[signal arg="h_exit"]
+[sound path="res://sound/hvoice/snd_master_leak.ogg" volume="0.0" bus="SFX"]
+[background fade="0.5"]
+[wait time="3.0"]
+join Evelyn (4) center
+[voice path="res://Voice/E161.ogg" volume="0.0" bus="Voice"]
+Evelyn: ……ふぅ。見事に決まったわね #id:6ee
+[voice path="res://Voice/E162.ogg" volume="0.0" bus="Voice"]
+Evelyn: これで少しは身の程を思い知ったでしょう #id:6ef
+[voice path="res://Voice/E163.ogg" volume="0.0" bus="Voice"]
+Evelyn: あぁ、スッキリした…… #id:6f0
+leave Evelyn
+if Game.in_gallary_mode == true:
+	[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+	# #隐藏趴在地上的liliane
+	# #删除站着的evelyn
+	[signal arg="hide_liliroom_evelyn"]
+	# #角色传回篝火
+	[signal arg="gallary_back_to_campfire"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+[end_timeline]
+label h14a #id:6f1
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h14_enter"]
+[wait time="2.0"]
+[signal arg="show_cg14a"]
+[background fade="0.5"]
+[voice path="res://Voice/E171.ogg" volume="0.0" bus="Voice"]
+Evelyn: 足で踏まれたいなんて…… #id:6f2
+[voice path="res://Voice/E172.ogg" volume="0.0" bus="Voice"]
+Evelyn: そういう嗜好があるって話は聞いたことあるけれど…… #id:6f3
+[voice path="res://Voice/E173.ogg" volume="0.0" bus="Voice"]
+Evelyn: ま、別に偏見はないわ。人それぞれだもの #id:6f4
+[voice path="res://Voice/E174.ogg" volume="0.0" bus="Voice"]
+Evelyn (2): ……はぁ？汚いものを見るような目で、見下してほしい？ #id:6f5
+[voice path="res://Voice/E175.ogg" volume="0.0" bus="Voice"]
+Evelyn: 全く……理解不能だわ…… #id:6f6
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="hide_cg"]
+[background fade="0.5"]
+[signal arg="h_start"]
+[end_timeline]
+label h14b #id:6f7
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="show_cg14b"]
+[background fade="0.5"]
+[wait time="1.0"]
+[voice path="res://Voice/E176.ogg" volume="0.0" bus="Voice"]
+Evelyn: たくさん出したわね…… #id:6f8
+[voice path="res://Voice/E177.ogg" volume="0.0" bus="Voice"]
+Evelyn: 儀式は完了よ #id:6f9
+[voice path="res://Voice/E178.ogg" volume="0.0" bus="Voice"]
+Evelyn: これでいいでしょ？ #id:6fa
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="hide_cg"]
+[signal arg="h_exit"]
+if Game.in_gallary_mode == false:
+	[wait time="2.0"]
+	# #加2滴血
+	[signal arg="h14_exit"]
+	[background fade="0.5"]
+else:
+	[signal arg="gallary_back_to_campfire"]
+	[wait time="2.0"]
+	[background fade="0.5"]
+[end_timeline]
+label h15a #id:6fb
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h15_enter"]
+[wait time="2.0"]
+[background fade="0.5"]
+[signal arg="h_start"]
+[end_timeline]
+label h15b #id:6fc
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h_exit"]
+[signal arg="h15_exit"]
+[wait time="2.0"]
+[background fade="0.5"]
+jump gallary/Evelyn2
+[end_timeline]
+label h16a #id:6fd
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h16_enter"]
+[wait time="2.0"]
+[voice path="res://Voice/N152.ogg" volume="3.0" bus="Voice"]
+Noa: はい、もう目を開けていいよ #id:6fe
+[signal arg="show_cg16a"]
+[wait time="1.0"]
+[background fade="0.5"]
+[voice path="res://Voice/N153.ogg" volume="3.0" bus="Voice"]
+Noa: どう？私がわざわざ用意したスイちゃんの服 #id:6ff
+[voice path="res://Voice/N154.ogg" volume="3.0" bus="Voice"]
+Noa: これ着てると、ちゃんと彼女っぽく見えるでしょ？ #id:700
+[voice path="res://Voice/N155.ogg" volume="3.0" bus="Voice"]
+Noa: 知ってるんだから。ルド君、スイちゃんのこと好きよね？ #id:701
+[voice path="res://Voice/N156.ogg" volume="3.0" bus="Voice"]
+Noa: だからね、今は、私をスイとして見てもいいよ #id:702
+ノア…… #id:703
+[voice path="res://Voice/N157.ogg" volume="3.0" bus="Voice"]
+Noa: ちがうよ？スイだよ #id:704
+[voice path="res://Voice/N158.ogg" volume="3.0" bus="Voice"]
+Noa: ルド……抱いて…… #id:705
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="hide_cg"]
+[background fade="0.5"]
+[signal arg="h_start"]
+[end_timeline]
+label h16b #id:706
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[wait time="1.0"]
+[signal arg="show_cg16b"]
+[background fade="0.5"]
+[voice path="res://Voice/N159.ogg" volume="3.0" bus="Voice"]
+Noa: 気持ちよかった？ #id:707
+[voice path="res://Voice/N160.ogg" volume="3.0" bus="Voice"]
+Noa (2): よかった～ #id:708
+[voice path="res://Voice/N161.ogg" volume="3.0" bus="Voice"]
+Noa (1): でも、まだここにいるってことは、ルド君の願い、まだ満たされてないんだね #id:709
+[voice path="res://Voice/N162.ogg" volume="3.0" bus="Voice"]
+Noa: はぁ……仕方ないね。ルド君が満足するまで付き合ってあげるから #id:70a
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="hide_cg"]
+[signal arg="h_exit"]
+[signal arg="gallary_back_to_noa"]
+[wait time="2.0"]
+[background fade="0.5"]
+[end_timeline]
+label h17a #id:70b
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h17_enter"]
+[wait time="2.0"]
+[signal arg="show_cg17a"]
+[background fade="0.5"]
+ちょっと待て！スイ！ #id:70c
+なにを……！？ #id:70d
+[voice path="res://Voice/S389.ogg" volume="0.0" bus="Voice"]
+Sui: 足とか、靴下とか…… #id:70e
+[voice path="res://Voice/S390.ogg" volume="0.0" bus="Voice"]
+Sui: そういうのが好きなんだよね？ #id:70f
+[voice path="res://Voice/S391.ogg" volume="0.0" bus="Voice"]
+Sui: 知ってるんだから #id:710
+[voice path="res://Voice/S392.ogg" volume="0.0" bus="Voice"]
+Sui: この……スケベ。……変態 #id:711
+[voice path="res://Voice/S393.ogg" volume="0.0" bus="Voice"]
+Sui: 私の靴の匂い、ちゃんと嗅ぎなよ #id:712
+[voice path="res://Voice/S394.ogg" volume="0.0" bus="Voice"]
+Sui: そのまま……足で、いじめてあげる #id:713
+[voice path="res://Voice/S395.ogg" volume="0.0" bus="Voice"]
+Sui: ……君には、これがご褒美なんでしょ？ #id:714
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="hide_cg"]
+[background fade="0.5"]
+[signal arg="h_start"]
+[end_timeline]
+label h17b #id:715
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[wait time="1.0"]
+[signal arg="show_cg17b"]
+[background fade="0.5"]
+[voice path="res://Voice/S396.ogg" volume="0.0" bus="Voice"]
+Sui: これが射精…… #id:716
+[voice path="res://Voice/S397.ogg" volume="0.0" bus="Voice"]
+Sui: こうして見るの、はじめてだね #id:717
+[voice path="res://Voice/S398.ogg" volume="0.0" bus="Voice"]
+Sui: びくびくして、かわいい…… #id:718
+[voice path="res://Voice/S399.ogg" volume="0.0" bus="Voice"]
+Sui (3): それで…… #id:719
+[voice path="res://Voice/S400.ogg" volume="0.0" bus="Voice"]
+Sui: ノアと比べて……どっちがよかったの？ #id:71a
+leave Sui
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="hide_cg"]
+[signal arg="h_exit"]
+[signal arg="gallary_back_to_noa"]
+[wait time="2.0"]
+[background fade="0.5"]
+[end_timeline]
+label h18a #id:745
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h18_enter"]
+[wait time="2.0"]
+[background fade="0.5"]
+[signal arg="h_start"]
+[end_timeline]
+label h18b #id:746
+[background arg="res://resources/UI/BlackCover.png" fade="0.0"]
+[signal arg="h_exit"]
+[signal arg="gallary_back_to_7th"]
+[wait time="2.0"]
+[background fade="0.5"]
+[end_timeline]

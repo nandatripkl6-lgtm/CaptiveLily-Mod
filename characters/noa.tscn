@@ -1,0 +1,125 @@
+[gd_scene load_steps=19 format=3 uid="uid://b6b2g7yxiotwv"]
+
+[ext_resource type="Script" uid="uid://dvmce36x4wex" path="res://scripts/character/noa.gd" id="1"]
+[ext_resource type="Shader" uid="uid://nxjv12sgo3sp" path="res://shaders/sprite_outline.gdshader" id="2"]
+[ext_resource type="Texture2D" uid="uid://dyqaenykr81me" path="res://characters/sister/sister.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bofeogtjcr5nn" path="res://characters/sister/sister ear_move.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://chng5gyvvu26v" path="res://resources/UI/exclamationmark.png" id="5"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fe2bc"]
+shader = ExtResource("2")
+shader_parameter/outline_width = 0.0
+shader_parameter/outline_color = Color(1, 1, 1, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3py5l"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 70, 98)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fe2bc"]
+atlas = ExtResource("3")
+region = Rect2(70, 0, 70, 98)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mxxtr"]
+atlas = ExtResource("3")
+region = Rect2(140, 0, 70, 98)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qphps"]
+atlas = ExtResource("3")
+region = Rect2(210, 0, 70, 98)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sdb32"]
+atlas = ExtResource("3")
+region = Rect2(280, 0, 70, 98)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k1xsv"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 70, 98)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xt3to"]
+atlas = ExtResource("4")
+region = Rect2(70, 0, 70, 98)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7q54b"]
+atlas = ExtResource("4")
+region = Rect2(140, 0, 70, 98)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_k1xsv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3py5l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fe2bc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mxxtr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qphps")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sdb32")
+}],
+"loop": false,
+"name": &"default",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k1xsv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xt3to")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7q54b")
+}],
+"loop": false,
+"name": &"ear",
+"speed": 6.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u0avs"]
+atlas = ExtResource("5")
+region = Rect2(0, 0, 12, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4we4d"]
+atlas = ExtResource("5")
+region = Rect2(12, 0, 12, 18)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_738wc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u0avs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4we4d")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[node name="Noa" type="Area2D" node_paths=PackedStringArray("sprite")]
+script = ExtResource("1")
+sprite = NodePath("AnimatedSprite2D")
+options = []
+metadata/_custom_type_script = "uid://btmqu34lfjigc"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+material = SubResource("ShaderMaterial_fe2bc")
+sprite_frames = SubResource("SpriteFrames_k1xsv")
+animation = &"ear"
+autoplay = "default"
+frame = 2
+frame_progress = 1.0
+
+[node name="ExclamationMark" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(-2, -44)
+sprite_frames = SubResource("SpriteFrames_738wc")
+autoplay = "default"
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]

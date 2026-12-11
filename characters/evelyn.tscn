@@ -1,0 +1,55 @@
+[gd_scene load_steps=10 format=3 uid="uid://bbnr7tp5upp5k"]
+
+[ext_resource type="Script" uid="uid://rbix5gqf1exs" path="res://scripts/character/evelyn.gd" id="1"]
+[ext_resource type="Shader" uid="uid://nxjv12sgo3sp" path="res://shaders/sprite_outline.gdshader" id="2"]
+[ext_resource type="Texture2D" uid="uid://nkbogi4mm3t6" path="res://characters/valkyrie1st/valkyrie1st.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://chng5gyvvu26v" path="res://resources/UI/exclamationmark.png" id="4"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ht40a"]
+shader = ExtResource("2")
+shader_parameter/outline_width = 0.0
+shader_parameter/outline_color = Color(1, 1, 1, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u0avs"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 12, 18)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4we4d"]
+atlas = ExtResource("4")
+region = Rect2(12, 0, 12, 18)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ht40a"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u0avs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4we4d")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_d7gu6"]
+
+[node name="Evelyn" type="Area2D" node_paths=PackedStringArray("sprite")]
+script = ExtResource("1")
+sprite = NodePath("Sprite2D")
+options = []
+metadata/_custom_type_script = "uid://btmqu34lfjigc"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+material = SubResource("ShaderMaterial_ht40a")
+texture = ExtResource("3")
+
+[node name="ExclamationMark" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(1, -48)
+sprite_frames = SubResource("SpriteFrames_ht40a")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(7, 39)
+shape = SubResource("CircleShape2D_d7gu6")

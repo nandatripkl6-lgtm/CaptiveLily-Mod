@@ -1,0 +1,218 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+&"_translation_id": "731",
+&"color": Color(1, 1, 1, 1),
+&"custom_info": {
+"sound_mood_default": "",
+"sound_moods": {},
+"style": ""
+},
+&"default_portrait": "1",
+&"description": "",
+&"display_name": "リリ",
+&"mirror": false,
+&"nicknames": [""],
+&"offset": Vector2(-350, 650),
+&"portraits": {
+"1": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_a/Lili_01.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"1b": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_b/Lili_01b.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"1c": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_c/Lili_01c.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"2": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_a/Lili_02.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"2b": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_b/Lili_02b.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"2c": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_c/Lili_02c.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"3": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_a/Lili_03.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"3b": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_b/Lili_03b.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"3c": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_c/Lili_03c.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"4": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_a/Lili_04.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"4b": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_b/Lili_04b.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"4c": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_c/Lili_04c.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"5": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_a/Lili_05.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"5b": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_b/Lili_05b.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"5c": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_c/Lili_05c.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"6": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_a/Lili_06.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"6b": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_b/Lili_06b.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"7": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_a/Lili_07.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"7b": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_b/Lili_07b.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"7c": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_c/Lili_07c.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"8": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_a/Lili_08.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+},
+"8b": {
+"export_overrides": {
+"image": "\"res://resources/illustration/Lili_b/Lili_08b.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": "res://addons/dialogic/Modules/HighlightPortrait/simple_highlight_portrait.tscn"
+}
+},
+&"scale": 2.0
+}

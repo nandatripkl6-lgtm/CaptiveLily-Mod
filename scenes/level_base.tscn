@@ -1,0 +1,113 @@
+[gd_scene load_steps=14 format=3 uid="uid://dxmmeo2cm4wyl"]
+
+[ext_resource type="Script" uid="uid://bls62qc34hixl" path="res://scripts/level.gd" id="1"]
+[ext_resource type="Script" uid="uid://d2i6nvwyt30p4" path="res://addons/phantom_camera/scripts/phantom_camera_host/phantom_camera_host.gd" id="2"]
+[ext_resource type="Script" uid="uid://c7u44ixm8t3jp" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_2d.gd" id="3"]
+[ext_resource type="Script" uid="uid://cbdmx1joi0pss" path="res://addons/phantom_camera/scripts/resources/tween_resource.gd" id="4"]
+[ext_resource type="Script" uid="uid://cqb680xb57xim" path="res://addons/phantom_camera/scripts/resources/phantom_camera_noise_2d.gd" id="5"]
+[ext_resource type="PackedScene" uid="uid://bfj83ea6jba8p" path="res://characters/player.tscn" id="6"]
+[ext_resource type="TileSet" uid="uid://yosmya6pinb6" path="res://resources/tilesets/level_1.tres" id="7"]
+[ext_resource type="Script" uid="uid://d00aa2k2a24yl" path="res://scripts/mouse_position.gd" id="8"]
+[ext_resource type="Script" uid="uid://dtffsvp5oqqed" path="res://scripts/upper_position.gd" id="9"]
+[ext_resource type="PackedScene" uid="uid://ba1kiqyd2wk28" path="res://UI/ui.tscn" id="10"]
+
+[sub_resource type="Resource" id="Resource_117i7"]
+script = ExtResource("4")
+duration = 1.0
+transition = 0
+ease = 2
+
+[sub_resource type="Resource" id="Resource_copb0"]
+script = ExtResource("5")
+amplitude = 0.0
+frequency = 10.0
+randomize_noise_seed = 1
+noise_seed = 0
+positional_noise = true
+rotational_noise = false
+positional_multiplier_x = 1.0
+positional_multiplier_y = 1.0
+rotational_multiplier = 1.0
+metadata/_custom_type_script = "uid://cqb680xb57xim"
+
+[sub_resource type="Resource" id="Resource_6k8qy"]
+script = ExtResource("4")
+duration = 1.0
+transition = 0
+ease = 2
+
+[node name="LevelBase" type="Node2D"]
+y_sort_enabled = true
+script = ExtResource("1")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+process_mode = 3
+physics_interpolation_mode = 1
+zoom = Vector2(1.25, 1.25)
+process_callback = 0
+
+[node name="PhantomCameraHost" type="Node" parent="Camera2D"]
+process_priority = 300
+process_physics_priority = 300
+script = ExtResource("2")
+metadata/_custom_type_script = "uid://d2i6nvwyt30p4"
+
+[node name="PhantomCamera2D" type="Node2D" parent="." node_paths=PackedStringArray("follow_targets")]
+process_mode = 3
+top_level = true
+script = ExtResource("3")
+priority = 1
+follow_mode = 3
+follow_targets = [NodePath("../Player"), NodePath("../MousePosition"), NodePath("../UpperPosition")]
+zoom = Vector2(1.25, 1.25)
+tween_resource = SubResource("Resource_117i7")
+follow_damping = true
+draw_limits = true
+noise = SubResource("Resource_copb0")
+metadata/_custom_type_script = "uid://c7u44ixm8t3jp"
+
+[node name="CinemaCamera" type="Node2D" parent="." node_paths=PackedStringArray("follow_target")]
+top_level = true
+script = ExtResource("3")
+follow_mode = 1
+follow_target = NodePath("../Player")
+zoom = Vector2(2.5, 2.5)
+tween_resource = SubResource("Resource_6k8qy")
+draw_limits = true
+metadata/_custom_type_script = "uid://c7u44ixm8t3jp"
+
+[node name="Player" parent="." instance=ExtResource("6")]
+
+[node name="TileMap" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="Ground" type="TileMapLayer" parent="TileMap"]
+z_index = -2
+scale = Vector2(1.5, 1.5)
+tile_set = ExtResource("7")
+
+[node name="Wall" type="TileMapLayer" parent="TileMap"]
+y_sort_enabled = true
+scale = Vector2(1.5, 1.5)
+tile_set = ExtResource("7")
+
+[node name="Decoration" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="Projectiles" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="Effects" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="MousePosition" type="Node2D" parent="."]
+script = ExtResource("8")
+
+[node name="UpperPosition" type="Node2D" parent="."]
+script = ExtResource("9")
+
+[node name="DirectionalLight2D" type="DirectionalLight2D" parent="."]
+color = Color(0.753984, 0.753984, 0.753984, 1)
+blend_mode = 1
+
+[node name="UI" parent="." instance=ExtResource("10")]

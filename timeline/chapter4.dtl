@@ -1,0 +1,365 @@
+label 4-9-start #id:53b
+[signal arg="light"]
+（……ここは……） #id:53c
+（そうだ……リリ！） #id:53d
+[signal arg="start_finish"]
+[end_timeline]
+label 4-9-Lili #id:53e
+[voice path="res://Voice/L463.ogg" volume="0.0" bus="Voice"]
+Lili1: ……ルド？本当に……？ #id:53f
+[voice path="res://Voice/L464.ogg" volume="0.0" bus="Voice"]
+Lili1: 夢じゃ……ないのね…… #id:540
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+…… #id:541
+[wait time="1.0"]
+[signal arg="break_chain"]
+[background fade="0.5"]
+- 無事か？ #id:542
+join Lili1 (1) center
+[voice path="res://Voice/L465.ogg" volume="0.0" bus="Voice"]
+Lili1: 平気よ。あの戦乙女は……ただ、私をここに連れ戻しただけ #id:543
+[voice path="res://Voice/L466.ogg" volume="0.0" bus="Voice"]
+Lili1: 殺す気はなかったみたい #id:544
+[voice path="res://Voice/L467.ogg" volume="0.0" bus="Voice"]
+Lili1 (7): ルドこそ……どうして……ここに？ #id:545
+- 話せば長くなる、後で説明する #id:546
+- 無事でよかったな #id:547
+[voice path="res://Voice/L468.ogg" volume="0.0" bus="Voice"]
+Lili1 (5): それはこっちの台詞よ…… #id:548
+[voice path="res://Voice/L469.ogg" volume="0.0" bus="Voice"]
+Lili1: 本当に……ルドが死んだと思ってたんだから……！ #id:549
+- ……とにかく、ここを出よう #id:54a
+[voice path="res://Voice/L470.ogg" volume="0.0" bus="Voice"]
+Lili1: うん…… #id:54b
+leave Lili1
+（リリアンヌの指輪で一気に上の層まで飛ぼう） #id:54c
+[signal arg="touch_heroin_finish"]
+[end_timeline]
+label 4-3-Sui #id:54d
+リリ、先に休んでいてくれ。スイと少し話がしたい #id:54e
+join Lili1 (1) center
+[voice path="res://Voice/L471.ogg" volume="0.0" bus="Voice"]
+Lili1: ……わかった #id:54f
+leave Lili1
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="heroin_gone"]
+[background fade="0.5"]
+join Sui (1) center
+[voice path="res://Voice/S327.ogg" volume="0.0" bus="Voice"]
+Sui: おや、戻ってきたね #id:550
+[voice path="res://Voice/S328.ogg" volume="0.0" bus="Voice"]
+Sui: ……どうやら、全部乗り越えてきたみたいだ #id:551
+[voice path="res://Voice/S329.ogg" volume="0.0" bus="Voice"]
+Sui: おかえり、ルド #id:552
+- スイ……待たせてすまない #id:553
+[voice path="res://Voice/S330.ogg" volume="0.0" bus="Voice"]
+Sui: 謝らないで #id:554
+[voice path="res://Voice/S331.ogg" volume="0.0" bus="Voice"]
+Sui: 言ったはず……エルフにとって、これぐらいの時間は大したことないって #id:555
+[voice path="res://Voice/S332.ogg" volume="0.0" bus="Voice"]
+Sui: それに……今、こうして会えたんだ #id:556
+[voice path="res://Voice/S333.ogg" volume="0.0" bus="Voice"]
+Sui: でも、正直に言うと、五十年前にルドと再会したときも、そして今も…… #id:557
+[voice path="res://Voice/S334.ogg" volume="0.0" bus="Voice"]
+Sui: 昔のことを話したい気持ちをこらえて、なにも知らない店主のふりをするのは本当に疲れるんだよ #id:558
+- そういえば、ノアはどうしてる？ #id:559
+[voice path="res://Voice/S335.ogg" volume="0.0" bus="Voice"]
+Sui: ノア……か #id:55a
+[voice path="res://Voice/S336.ogg" volume="0.0" bus="Voice"]
+Sui: 獣人族の寿命はそんなに長くないからね #id:55b
+[voice path="res://Voice/S337.ogg" volume="0.0" bus="Voice"]
+Sui: だから……彼女はもう…… #id:55c
+- なっ……！？そんな…… #id:55d
+(まだ伝えたいことが、たくさんあったのに……) #id:55e
+[sound path="res://sound/SFX/camera.ogg" volume="6.0" bus="SFX"]
+[wait time="2.0"]
+[voice path="res://Voice/S338.ogg" volume="0.0" bus="Voice"]
+Sui: ……よし、撮影終了っと #id:55f
+……え？ #id:560
+[voice path="res://Voice/S339.ogg" volume="0.0" bus="Voice"]
+Sui: ノアから頼まれてたの #id:561
+[voice path="res://Voice/S340.ogg" volume="0.0" bus="Voice"]
+Sui: もしルドが自分のことを聞いてきたら「死んだ」って言って、その顔を撮ってくれって #id:562
+……は？ #id:563
+[voice path="res://Voice/S341.ogg" volume="0.0" bus="Voice"]
+Sui: いい顔してたよ。記念に残しておく #id:564
+[voice path="res://Voice/S342.ogg" volume="0.0" bus="Voice"]
+Sui: ノアは今、出世してる #id:565
+[voice path="res://Voice/S343.ogg" volume="0.0" bus="Voice"]
+Sui: 五十年前はただのシスターだったのに、今じゃ聖教の聖女さ #id:566
+[voice path="res://Voice/S344.ogg" volume="0.0" bus="Voice"]
+Sui: さて、おしゃべりはこのくらいにしておこうか #id:567
+[voice path="res://Voice/S345.ogg" volume="0.0" bus="Voice"]
+Sui: 部屋で待ってる人がいるでしょ？ #id:568
+[voice path="res://Voice/S346.ogg" volume="0.0" bus="Voice"]
+Sui: 今、一番大事なのは彼女のことじゃない？ #id:569
+ああ、そうだな……もう立ち止まる気はない #id:56a
+このまま一気に駆け上がって、あの戦乙女に決着をつける #id:56b
+[voice path="res://Voice/S347.ogg" volume="0.0" bus="Voice"]
+Sui: いい心意気ね #id:56c
+[voice path="res://Voice/S348.ogg" volume="0.0" bus="Voice"]
+Sui: それじゃあ、ここで最後の補給をしていきな #id:56d
+[voice path="res://Voice/S349b.ogg" volume="0.0" bus="Voice"]
+Sui: 健闘を祈ってる……ルド #id:56e
+leave Sui
+[end_timeline]
+label 4-3-Lili #id:56f
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="start_campfire_talk"]
+[background fade="0.5"]
+join Lili1 center
+[voice path="res://Voice/L472.ogg" volume="0.0" bus="Voice"]
+Lili1: ……また牢から抜け出せたけど、この先どうすればいいのかしら #id:570
+[voice path="res://Voice/L473.ogg" volume="0.0" bus="Voice"]
+Lili1: あの戦乙女に、勝てる気がしないわ…… #id:571
+やっぱり、こっちのほうが俺の知ってるリリだ #id:572
+[voice path="res://Voice/L474.ogg" volume="0.0" bus="Voice"]
+Lili1: なにそれ？ずっと一緒にいたじゃない #id:573
+そうだな。でも、こうしてお前と話すのが #id:574
+すごく久しぶりな気がするんだ #id:575
+[voice path="res://Voice/L475.ogg" volume="0.0" bus="Voice"]
+Lili1: 変なこと言うのね。疲れてるんじゃない？ #id:576
+あぁ、少しな。でも、今は構わない #id:577
+今度こそ、必ずお前をこの地下牢から連れ出す #id:578
+[voice path="res://Voice/L476.ogg" volume="0.0" bus="Voice"]
+Lili1: ……うん。よくわからないけど……ありがとう #id:579
+[voice path="res://Voice/L477.ogg" volume="0.0" bus="Voice"]
+Lili1: ルドがそう言ってくれると、なんだか勇気が出るわ #id:57a
+[voice path="res://Voice/L478.ogg" volume="0.0" bus="Voice"]
+Lili1: 準備ができたら……行きましょう #id:57b
+leave Lili1
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="end_campfire_talk"]
+[background fade="0.5"]
+[end_timeline]
+label 4-boss-1 #id:57c
+join Lili1 (2) center
+[voice path="res://Voice/L479.ogg" volume="0.0" bus="Voice"]
+Lili1: 戦乙女の気配、この先よ……気をつけて、ルド！ #id:57d
+leave Lili1
+[end_timeline]
+label 4-boss-2 #id:57e
+[voice path="res://Voice/L480.ogg" volume="0.0" bus="Voice"]
+Lili1: か、勝った……の？ #id:57f
+[voice path="res://Voice/L481.ogg" volume="0.0" bus="Voice"]
+Lili1: やった……本当に、勝てたのね……！ #id:580
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="4.1"]
+[voice path="res://Voice/L482.ogg" volume="0.0" bus="Voice"]
+Lili1: これで……やっと……外に…… #id:581
+[voice path="res://sound/SFX/down_to_floor.ogg" volume="0.0" bus="SFX"]
+…… #id:582
+[signal arg="to_lili_room"]
+[background fade="0.0"]
+[end_timeline]
+label 4-0-Lili #id:583
+join Sui (1) center
+[voice path="res://Voice/S350.ogg" volume="0.0" bus="Voice"]
+Sui: ……うん、問題ない #id:584
+[voice path="res://Voice/S351.ogg" volume="0.0" bus="Voice"]
+Sui: 彼女の体に残っていた、最後のわずかな魔力も、今完全に枯渇したよ #id:585
+[voice path="res://Voice/S352.ogg" volume="0.0" bus="Voice"]
+Sui: その瞬間、百年続いた聖教の「魔力封印」の解除も確認できた #id:586
+[voice path="res://Voice/S353.ogg" volume="0.0" bus="Voice"]
+Sui: 彼女を縛るものは、もうない #id:587
+[voice path="res://Voice/S354.ogg" volume="0.0" bus="Voice"]
+Sui: ルド……計画は、成功したよ #id:588
+- ……じゃあ、もう外に出られるのか #id:589
+[voice path="res://Voice/S358.ogg" volume="0.0" bus="Voice"]
+Sui: そうね。でもその前に、彼女が目を覚ますための最低限の魔力を補充してあげないといけないわね #id:58a
+[voice path="res://Voice/S357.ogg" volume="0.0" bus="Voice"]
+Sui: やり方は、わかるでしょう？ #id:58b
+[voice path="res://Voice/S359.ogg" volume="0.0" bus="Voice"]
+Sui: この先はルドに任せる。私は外で待つから #id:58c
+leave Sui
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="sui_leave"]
+[sound path="res://sound/SFX/take_of_cloth.ogg" volume="0.0" bus="SFX"]
+[wait time="5.0"]
+…… #id:58d
+………… #id:58e
+……………… #id:58f
+[background fade="0.5"]
+join Lili1 (3b) center
+[voice path="res://Voice/L483.ogg" volume="0.0" bus="Voice"]
+Lili1: ……ん……ここ……は……？ #id:590
+[voice path="res://Voice/L484.ogg" volume="0.0" bus="Voice"]
+Lili1: あなた……だれ……？ #id:591
+- リリ……まさか、お前……また……？ #id:592
+[voice path="res://Voice/L485.ogg" volume="0.0" bus="Voice"]
+Lili1: リリ……？それが……わたしの名前なの？ #id:593
+[voice path="res://Voice/L486.ogg" volume="0.0" bus="Voice"]
+Lili1: わたしのこと……知ってるの？ #id:594
+（そんな……どうしてこうなったんだ……） #id:595
+[voice path="res://Voice/L487.ogg" volume="0.0" bus="Voice"]
+Lili1: ……どうしたの？ #id:596
+[voice path="res://Voice/L488.ogg" volume="0.0" bus="Voice"]
+Lili1: どうしてそんなに優しくて……悲しそうな顔をするの？ #id:597
+[voice path="res://Voice/L489.ogg" volume="0.0" bus="Voice"]
+Lili1: 私たち……どんな関係だったの？ #id:598
+- ……お前は、俺にとって……とても、大切な人だ #id:599
+[voice path="res://Voice/L490.ogg" volume="0.0" bus="Voice"]
+Lili1: 大切な……人？そっか…… #id:59a
+[voice path="res://Voice/L491.ogg" volume="0.0" bus="Voice"]
+Lili1 (4b): ……なるほどね。ルド……あなた、わたしのことをそんなふうに思ってたのね #id:59b
+[voice path="res://Voice/L492.ogg" volume="0.0" bus="Voice"]
+Lili1: ちょっと、感動しちゃったかも #id:59c
+- その口調は……記憶が戻ったのか？ #id:59d
+[voice path="res://Voice/L493.ogg" volume="0.0" bus="Voice"]
+Lili1: ええ……わたしはリリアンヌ #id:59e
+- 演技かよ……本気で心配してたのに #id:59f
+[voice path="res://Voice/L494.ogg" volume="0.0" bus="Voice"]
+Lili1: ごめんなさい、あなたの反応が見たくて……つい、ノってきちゃって #id:5a0
+- でも、どうして急に記憶が…… #id:5a1
+[voice path="res://Voice/L495.ogg" volume="0.0" bus="Voice"]
+Lili1: さぁ……？ルドの精液、どういうわけか、私にはよく染みるのよ #id:5a2
+[voice path="res://Voice/L496.ogg" volume="0.0" bus="Voice"]
+Lili1: あんなにも中に注がれたら、記憶が戻らない方がおかしいわ #id:5a3
+[voice path="res://Voice/L497.ogg" volume="0.0" bus="Voice"]
+Lili1: ……まったく、野獣みたいね。あなた #id:5a4
+[voice path="res://Voice/L498.ogg" volume="0.0" bus="Voice"]
+Lili1: おかげで一気に記憶が押し寄せてきて、頭が割れそうだったわ #id:5a5
+[voice path="res://Voice/L499.ogg" volume="0.0" bus="Voice"]
+Lili1: でもまぁ……時間停止で好き放題されたときに比べれば、まだマシだけどね #id:5a6
+[sound path="res://sound/SFX/door_knock.ogg" volume="0.0" bus="SFX"]
+[wait time="1.0"]
+leave Lili1
+[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+[wait time="1.0"]
+[signal arg="sui_join"]
+[background fade="0.5"]
+join Sui (1) center
+[voice path="res://Voice/S360.ogg" volume="0.0" bus="Voice"]
+Sui: ……もう大丈夫そう？ #id:5a7
+[voice path="res://Voice/S361.ogg" volume="0.0" bus="Voice"]
+Sui: お邪魔して悪いけど、伝えておきたいことがあるの #id:5a8
+[voice path="res://Voice/S362.ogg" volume="0.0" bus="Voice"]
+Sui: 召喚陣に与えられた使命が完了したから……もう時空通路が開いたよ #id:5a9
+[voice path="res://Voice/S363.ogg" volume="0.0" bus="Voice"]
+Sui: 今なら、ルド、あなたは元の世界に戻れる #id:5aa
+join Lili1 (1b) center
+[voice path="res://Voice/L500.ogg" volume="0.0" bus="Voice"]
+Lili1: ……もう帰ってしまうの？ #id:5ab
+[voice path="res://Voice/L501.ogg" volume="0.0" bus="Voice"]
+Lili1: ……まぁ、そうよね #id:5ac
+[voice path="res://Voice/L502.ogg" volume="0.0" bus="Voice"]
+Lili1: ルドはそのために、ここまで戦ってきたんだもの #id:5ad
+- 戻らないって選択肢はあるか？ #id:5ae
+[voice path="res://Voice/S364.ogg" volume="0.0" bus="Voice"]
+Sui: え？ありかと言われれば、ありだけど…… #id:5af
+[voice path="res://Voice/S365.ogg" volume="0.0" bus="Voice"]
+Sui: でも、この機会を逃したら、二度と戻れなくなる #id:5b0
+[voice path="res://Voice/S366.ogg" volume="0.0" bus="Voice"]
+Sui: それと、実は…… #id:5b1
+- どうした？ #id:5b2
+[voice path="res://Voice/S367.ogg" volume="0.0" bus="Voice"]
+Sui: ……実は、もしルドが帰るなら……私も一緒に連れてってもらえないかと思って #id:5b3
+[voice path="res://Voice/S368.ogg" volume="0.0" bus="Voice"]
+Sui: あなたの世界、すごく興味があるから…… #id:5b4
+[voice path="res://Voice/S369.ogg" volume="0.0" bus="Voice"]
+Sui: 調べてみたけど、時空通路は二人までなら通れるみたいなの #id:5b5
+[voice path="res://Voice/S370.ogg" volume="0.0" bus="Voice"]
+Sui: でも……ルドが残りたいなら、私のことは気にしなくていい #id:5b6
+[voice path="res://Voice/S371.ogg" volume="0.0" bus="Voice"]
+Sui: ただ、決断は早くね。通路は長くは持たないから #id:5b7
+- リリアンヌと共に、この世界に残る #id:5b8
+	俺は……ここに残る #id:5b9
+	[voice path="res://Voice/S375.ogg" volume="0.0" bus="Voice"]
+	Sui: ……そう #id:5ba
+	[voice path="res://Voice/S376.ogg" volume="0.0" bus="Voice"]
+	Sui: ちょっと残念だけど、ルドの選択を尊重するわ #id:5bb
+	[voice path="res://Voice/L512.ogg" volume="0.0" bus="Voice"]
+	Lili1: ……残る？本気で言ってるの？ #id:5bc
+	[voice path="res://Voice/L513.ogg" volume="0.0" bus="Voice"]
+	Lili1: どうして？ せっかく帰れるのに…… #id:5bd
+	[voice path="res://Voice/L514.ogg" volume="0.0" bus="Voice"]
+	Lili1: もう二度と戻れなくなるのよ #id:5be
+	- リリアンヌの傍にいたい #id:5bf
+	[voice path="res://Voice/L515.ogg" volume="0.0" bus="Voice"]
+	Lili1 (7): え……？ #id:5c0
+	[voice path="res://Voice/L516.ogg" volume="0.0" bus="Voice"]
+	Lili1 (8): それって……残るのは、わたしのため、ってこと？ #id:5c1
+	……俺は魔王軍に入る！ #id:5c2
+	魔族を立て直して、名を上げ……成り上がってみせる！ #id:5c3
+	[voice path="res://Voice/L517.ogg" volume="0.0" bus="Voice"]
+	Lili1 (1): ……なにそれ？ #id:5c4
+	[voice path="res://Voice/L518.ogg" volume="0.0" bus="Voice"]
+	Lili1: いきなり何の話よ #id:5c5
+	魔王と一緒に天下を取る #id:5c6
+	男として、これ以上の夢はない #id:5c7
+	[voice path="res://Voice/L519.ogg" volume="0.0" bus="Voice"]
+	Lili1: 天下を取るつもりは全くないけど…… #id:5c8
+	[voice path="res://Voice/L520.ogg" volume="0.0" bus="Voice"]
+	Lili1: でも……ルドがそうしたいなら、好きにすればいいわ #id:5c9
+	[voice path="res://Voice/L521.ogg" volume="0.0" bus="Voice"]
+	Lili1: スイちゃんは、これからどうするの？ #id:5ca
+	[voice path="res://Voice/S377.ogg" volume="0.0" bus="Voice"]
+	Sui: ……私はまた、旅の商人として世界を回るつもり #id:5cb
+	[voice path="res://Voice/S378.ogg" volume="0.0" bus="Voice"]
+	Sui: どこかで、また会えるといいな #id:5cc
+	[voice path="res://Voice/S379.ogg" volume="0.0" bus="Voice"]
+	Sui: ……さぁ、決めたのなら行って。いつまでも突っ立ってないで #id:5cd
+	[voice path="res://Voice/L522.ogg" volume="0.0" bus="Voice"]
+	Lili1 (4b): うん！行きましょう、ルド！ #id:5ce
+	[voice path="res://Voice/L523.ogg" volume="0.0" bus="Voice"]
+	Lili1: 牢の外へ #id:5cf
+	leave --All--
+	[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+	[wait time="3.0"]
+	END 1：魔王と共に #id:5d0
+	[signal arg="game_end"]
+	[background fade="0.0"]
+- スイを連れて、元の世界へ帰る #id:5d1
+	俺は……帰る #id:5d2
+	[voice path="res://Voice/S372.ogg" volume="0.0" bus="Voice"]
+	Sui: そう……じゃあ、行こっか #id:5d3
+	leave --All--
+	[background arg="res://resources/UI/BlackCover.png" fade="0.5"]
+	[signal arg="back_to_start_room"]
+	[background fade="0.0"]
+[end_timeline]
+label 4-0-Lili2 #id:5d4
+[signal arg="light3"]
+[wait time="3.0"]
+join Sui (1) center
+[voice path="res://Voice/S373.ogg" volume="0.0" bus="Voice"]
+Sui: ……なんだか、緊張する #id:5d5
+- スイ、本当に……来るつもりなんだな？ #id:5d6
+[voice path="res://Voice/S374.ogg" volume="0.0" bus="Voice"]
+Sui: 迷惑……？ #id:5d7
+- いや、そんなことはない #id:5d8
+join Lili1 (1) center
+[voice path="res://Voice/L503.ogg" volume="0.0" bus="Voice"]
+Lili1: 別の世界か……わたしも見てみたいわね #id:5d9
+- リリアンヌは……これから、どうするつもり？ #id:5da
+[voice path="res://Voice/L504.ogg" volume="0.0" bus="Voice"]
+Lili1: そうね、もう一度魔族をまとめて、魔族領を立て直すつもり #id:5db
+- ……でも、もう魔力はないんだろ？ #id:5dc
+- それでもやるのか？ #id:5dd
+[voice path="res://Voice/L505.ogg" volume="0.0" bus="Voice"]
+Lili1: えぇ、確かに力は失ったけど…… #id:5de
+[voice path="res://Voice/L506.ogg" volume="0.0" bus="Voice"]
+Lili1: わたしに忠誠を誓った者たちは、まだ残っているわ #id:5df
+[voice path="res://Voice/L507.ogg" volume="0.0" bus="Voice"]
+Lili1: だから、今でもわたしの言葉は通用するはずよ #id:5e0
+[voice path="res://Voice/L508.ogg" volume="0.0" bus="Voice"]
+Lili1 (4): なに？もしかして……わたしが心配で残る気になった？ #id:5e1
+[voice path="res://Voice/L509.ogg" volume="0.0" bus="Voice"]
+Lili1: ふふっ……冗談よ #id:5e2
+[voice path="res://Voice/L510.ogg" volume="0.0" bus="Voice"]
+Lili1: ……さあ、時空通路が閉じる前に行きなさい #id:5e3
+leave --All--
+[sound path="res://sound/SFX/pendant_shining.ogg" volume="0.0" bus="SFX"]
+[background arg="res://resources/UI/WhiteCover.png" fade="2.5"]
+[wait time="2.5"]
+[voice path="res://Voice/L511.ogg" volume="0.0" bus="Voice"]
+Lili1: ……今までありがとう、ルド #id:5e4
+[wait time="2.0"]
+END 2：帰還 #id:5e5
+[signal arg="game_end"]
+[background fade="0.0"]
+[end_timeline]

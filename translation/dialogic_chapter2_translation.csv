@@ -1,0 +1,624 @@
+key,en,ja,ko,zh_CN,zh_TW,id
+,,,,,,
+Text/1eb/text,Whenever I think about how close the Valkyrie is getting… my chest starts to feel uneasy.,戦乙女が近いと思うと……どうしても胸がざわつくわ,발키리가 가까워지고 있다고 생각하면…… 자꾸 마음이 불안해져.,一想到女武神已经越来越近了……心里就总觉得很不安,一想到女武神已經越來越近了……心裡就總覺得很不安,Setiap kali aku memikirkan betapa dekatnya Valkyrie itu dadaku mulai terasa sesak.
+Text/250/text,I'm sorry.,ごめんなさい,미안해.,对不起,對不起,Maafkan aku.
+Text/2bc/text,You look a little disappointed.,残念そうだね,아쉬워 보이네.,你看起来，好像有点失落呢,你看起來，好像有點失落呢,Kau terlihat agak kecewa.
+Text/263/text,"Once I'm ready, let's go.",準備ができたら、行きましょう,준비가 되면 출발하자.,等准备好了，我们就出发吧,等準備好了，我們就出發吧,"Begitu aku siap, ayo kita berangkat."
+Text/2f1/text,Now go already.,さぁ、もう行って,"자, 이제 가.",好了，快走吧,好了，快走吧,Sekarang cepatlah pergi.
+,,,,,,
+Text/224/text,…So you came.,……来たのね,……왔구나.,……你来了呢,……你來了呢,Jadi kau datang.
+Choice/27d/text,…I won't fall for your temptations anymore.,……もう、お前の誘惑には乗らない,……이제 더는 네 유혹에 넘어가지 않을 거야.,……我不会再上你的诱惑了,……我不會再上你的誘惑了,Aku tidak akan termakan rayuanmu lagi.
+Text/26d/text,I never intended to harm you.,私はお兄さんに危害を加えるつもりなんてないし,저는 오빠를 해칠 생각 같은 건 없었고요.,我又没打算伤害哥哥,我又沒打算傷害哥哥,Aku sama sekali tidak berniat menyakitimu.
+Text/126/text,"Ehh~? That's not true at all, how mean.",えぇっ？そんなことないよ～、ひどいなぁ,에에~? 그런 거 아니거든~ 너무해라.,诶～？才没有那回事啦，好过分哦,誒～？才沒有那回事啦，好過分喔,"Ehh~? Itu sama sekali tidak benar, jahat sekali."
+Text/253/text,…Thank you.,……ありがとう,……고마워.,……谢谢你,……謝謝你,Terima kasih.
+,,,,,,
+Choice/2f4/text,Lili… you were the Demon King?,リリ、お前……魔王だったのか？,"리리, 너…… 마왕이었던 거야?",莉莉，你……是魔王吗？,莉莉，你……是魔王嗎？,Lili kau adalah Raja Iblis?
+Text/245/text,"You properly obtained my power, right? Make good use of it.",ちゃんと私の力を得られたのよね？しっかり使いこなしてね,제대로 내 힘을 얻은 거지? 잘 활용해 줘.,你已经顺利获得我的力量了吧？记得好好运用哦,你已經順利獲得我的力量了吧？記得好好運用喔,"Kau sudah memperoleh kekuatanku dengan benar, kan? Gunakanlah sebaik mungkin."
+Text/26a/text,Noa… what exactly are you after?,ノア……お前はいったい、なにが目的なんだ,노아…… 너 대체 무슨 목적이야.,诺亚……你到底有什么目的,諾亞……你到底有什麼目的,Noa sebenarnya apa yang kau incar?
+Text/163/text,If you lost to her last time… then using the same weapon and fighting the same way will only lead to the same result.,前回、あなたが敗れたなら……同じ武器、同じ戦い方じゃ、また同じ結果だわ,"지난번에 네가 패배했다면…… 같은 무기, 같은 방식으로 싸워서는 또 같은 결과가 나올 뿐이야.",既然上一次是你输了……那继续用同样的武器、同样的战斗方式，也只会得到同样的结果,既然上一次是你輸了……那繼續用同樣的武器、同樣的戰鬥方式，也只會得到同樣的結果,Jika terakhir kali kau kalah melawannya maka memakai senjata yang sama dan bertarung dengan cara yang sama hanya akan berujung pada hasil yang sama.
+Text/2dc/text,So she's… the Valkyrie?,彼女が……戦乙女？,그녀가…… 발키리?,她就是……女武神？,她就是……女武神？,Jadi dia adalah Valkyrie?
+,,,,,,
+Text/134/text,…………,…………,…………,…………,…………,
+Choice/138/text,Magic? Could it be…,魔力？もしかして……,마력? 설마……,魔力？难道说……,魔力？難道說……,Sihir? Mungkinkah
+Text/2ca/text,"There's no harm in trying, after all…",やってみて損はないし……,해 봐서 손해 볼 건 없으니까……,反正试试也不会有什么损失……,反正試試也不會有什麼損失……,Lagipula tidak ada ruginya mencoba
+Text/313/text,…I couldn't keep my promise.,……約束、守れなかった,"……약속, 지키지 못했네.",……约定，我没能遵守,……約定，我沒能遵守,Aku tidak bisa menepati janjiku.
+Text/123/text,"If you get hurt, please come to me. I'll heal you properly.",もし怪我をしたら、私を頼ってください。ちゃんと癒してあげますから,혹시 다치게 되면 저를 찾아와 주세요. 제대로 치료해 드릴 테니까요.,不过如果受伤了的话，请来依靠我吧。我会好好治愈你的,不過如果受傷了的話，請來依靠我吧。我會好好治癒你的,"Jika kau terluka, datanglah padaku. Aku akan menyembuhkanmu dengan baik."
+,,,,,,
+Choice/16a/text,About unique abilities,固有能力について,고유 능력에 대해,关于固有能力,關於固有能力,Tentang kemampuan unik
+Choice/1d9/text,"You really know a lot, Valette.",詳しいんだな、ヴァレット,"정말 많이 알고 있네, 발레트.",你懂得还真多啊，瓦蕾特,你懂得還真多啊，瓦蕾特,"Kau benar-benar tahu banyak hal, Valette."
+Text/24f/text,"…I'm really selfish, aren't I?",……本当に自分勝手よね、わたし,"……정말 제멋대로지, 나.",……我真的，很任性呢,……我真的，很任性呢,"Aku benar-benar egois, ya?"
+Text/1b9/text,Why are you in a place like this?,どうして、あなたはこんな場所にいるの？,너는 왜 이런 곳에 있는 거야?,你为什么会在这种地方？,你為什麼會在這種地方？,Kenapa kau berada di tempat seperti ini?
+Text/1b4/text,…We meet again.,……また会ったわね,……또 만났네.,……又见面了呢,……又見面了呢,Kita bertemu lagi.
+Text/1fb/text,"And as that process advances, her memories gradually disappear as well… that is the effect of the magic seal.",それの進行と共に、記憶も少しずつ失われていく……それが魔力封印の効果よ,그 진행과 함께 기억도 조금씩 사라져 간다…… 그것이 마력 봉인의 효과야.,她的记忆也会随着时间一点点消失……这就是魔力封印的效果,她的記憶也會隨著時間一點點消失……這就是魔力封印的效果,"Dan seiring proses itu berjalan, ingatannya pun perlahan menghilang itulah efek dari segel sihir tersebut."
+,,,,,,
+Choice/297/text,Sui.,スイ,스이.,翠,翠,Sui.
+Choice/1a0/text,Actually… there is a way to replenish magic.,実は……魔力を補う方法があるんだ,사실은…… 마력을 보충하는 방법이 있어.,其实……有一种补充魔力的方法,其實……有一種補充魔力的方法,Sebenarnya ada cara untuk mengisi ulang sihir.
+Text/1a5/text,"…Hey, don't tell me you're trying to do that kind of thing with me?",……ねぇ、あなた、もしかして、私とそういうことがしたいの？,"……저기, 너 설마 나랑 그런 걸 하고 싶은 거야?",……喂，你该不会，是想和我做那种事吧？,……喂，你該不會，是想和我做那種事吧？,"Hei, jangan bilang kau berniat melakukan hal semacam itu denganku?"
+Choice/2b5/text,…We don't even know yet whether we can defeat the Valkyrie.,……まだ、戦乙女に勝てるかどうかもわからないだろ,……아직 발키리를 이길 수 있을지도 모르잖아.,……现在还不知道能不能战胜女武神吧,……現在還不知道能不能戰勝女武神吧,Kita bahkan belum tahu apakah kita sanggup mengalahkan Valkyrie itu.
+Text/1ea/text,…I see. That's good then.,……そう。なら、よかった,……그래. 그렇다면 다행이네.,……这样啊。那就好,……這樣啊。那就好,Begitu ya. Syukurlah kalau begitu.
+Text/1af/text,"…She's always hated losing ever since we were young, and she turns everything into a competition.",……あいつは、昔から負けず嫌いで、どんなことでも張り合ってくるし,"……걔는 예전부터 승부욕이 강해서, 무슨 일이든 경쟁하려 들거든.",……那家伙从以前开始就特别不服输，不管什么事都喜欢较劲,……那傢伙從以前開始就特別不服輸，不管什麼事都喜歡較勁,"Sejak kecil dia memang benci kalah, dan selalu menjadikan segalanya sebagai ajang persaingan."
+Text/133/text,…,……,……,……,……,
+Text/151/text,"…Haa. Honestly, I don't understand a word you're saying…",……はぁ。なにを言ってるのか、正直まったく理解できないわ……,……하아. 솔직히 무슨 말을 하는 건지 전혀 이해가 안 돼……,……哈啊。老实说，我完全听不懂你在说什么……,……哈啊。老實說，我完全聽不懂你在說什麼……,"Haa. Sungguh, aku tidak mengerti sepatah kata pun yang kau ucapkan"
+,,,,,,
+Text/2e5/text,Why didn't you finish me off?,どうして、とどめを刺さなかったの？,왜 마지막 일격을 가하지 않은 거야?,为什么，没有给我最后一击？,為什麼，沒有給我最後一擊？,Kenapa kau tidak menghabisiku sekalian?
+,,,,,,
+Text/286/text,"Honestly, you really scared me, you know? But… if you're satisfied now… then I guess it's fine…",もうっ、怖かったんですからね？でも……お兄さんが満足してくれたなら……いいですけど……,"정말, 무서웠단 말이에요? 하지만…… 오빠가 만족했다면…… 그걸로 됐어요……",真是的，我可是被吓到了哦？不过……如果哥哥满足了的话……那也行啦……,真是的，我可是被嚇到了喔？不過……如果哥哥滿足了的話……那也行啦……,"Sejujurnya, kau benar-benar membuatku takut, tahu? Tapi kalau kau sudah puas sekarang yah, kurasa tidak apa-apa"
+Text/ff/text,"I can't fight myself, but I'll do my best not to slow you down.",わたしは戦えないけど、足を引っ張らないように頑張るわ,"나는 싸울 수는 없지만, 방해가 되지 않도록 노력할게.",我没法战斗，不过我会努力不拖你后腿的,我沒辦法戰鬥，不過我會努力不拖你後腿,"Aku sendiri tidak bisa bertarung, tapi aku akan berusaha sebaik mungkin agar tidak merepotkanmu."
+Text/101/text,…A shop?,お店……？,……가게?,……商店？,……店鋪？,Toko?
+Choice/252/text,"Lili, you're an important companion too.",リリも大事な仲間だ,리리도 소중한 동료야.,莉莉也是重要的同伴,莉莉也是重要的同伴,"Lili, kau juga rekan yang penting bagiku."
+Text/1fa/text,"Yes. As long as she remains inside this prison, her magic will continue to be slowly drained away.",ああ。彼女は、この牢にいる限り、ゆっくりと魔力を吸われ続けている,"그래. 그녀는 이 감옥에 있는 한, 천천히 마력을 계속 빼앗기고 있어.",啊啊。只要她还身处这座牢狱之中，魔力就会持续不断地被缓慢吸走,啊啊。只要她還身處這座牢獄之中，魔力就會持續不斷地被緩慢吸走,"Benar. Selama ia tetap berada di dalam penjara ini, sihirnya akan terus terkuras secara perlahan."
+Text/2a7/text,(…Hm? What's that sound…?),（……ん？この音は……？）,(……응? 이 소리는……?),（……嗯？这个声音是……？）,（……嗯？這個聲音是……？）,(Hm? Suara apa itu?)
+Choice/25b/text,You're awake.,気がついたか,정신이 들었어?,你醒了吗,你醒了嗎,Kau sudah sadar.
+Text/eb/text,(…Where… am I…?),（……ここは……）,(……여기는……),（……这里是……）,（……這裡是……）,(Di mana aku?)
+Text/261/text,"Give me a little time. My memories are all tangled up, and I need to sort through them.",少しだけ、時間をちょうだい。記憶がぐちゃぐちゃで、頭を整理したいわ,잠깐만 시간을 줘. 기억이 엉망이라 머릿속을 정리하고 싶어.,给我一点时间。记忆乱成一团了，我想整理一下脑子,給我一點時間。記憶亂成一團了，我想整理一下腦子,"Beri aku sedikit waktu. Ingatanku masih kusut semua, dan aku perlu merapikannya."
+Text/2b2/text,…It's really incredible magic. Crossing between worlds like that.,……ほんと、すごい魔法よね。世界を越えるなんて,……정말 대단한 마법이네. 세계를 넘나들다니.,……真是了不起的魔法呢。居然能跨越世界,……真是了不起的魔法呢。居然能跨越世界,Sihir yang benar-benar luar biasa. Melintasi antar-dunia seperti itu.
+Text/298/text,"…Ahh, how boring… so in the end, you chose Sui-chan…",……あーあ、つまんない……結局、スイちゃんか……,"……아아, 재미없어…… 결국 스이쨩인가……",……啊——真没意思……结果还是小翠吗……,……啊——真沒意思……結果還是小翠嗎……,"Ahh, membosankan sekali jadi pada akhirnya, kau memilih Sui-chan"
+Text/2ec/text,"Oh, right. Here, take this. I doubt I'll ever have use for it again.",あ、そうだ。これ、あなたにあげる。もう使うこともないだろうしね,"아, 맞다. 이거 너 줄게. 이제 내가 쓸 일도 없을 테니까.",啊，对了。这个送给你吧。反正我以后也用不上了,啊，對了。這個送給你吧。反正我以後也用不上了,"Oh, benar. Ini, ambillah. Kurasa aku tidak akan pernah memakainya lagi."
+Text/159/text,…You're awake.,……気がついたのね,……눈을 떴구나.,……你醒了呢,……你醒了呢,Kau sudah sadar.
+Choice/176/text,"What kind of ability do you have, Sui?",スイはどんな能力なんだ？,스이의 능력은 어떤데?,翠的能力又是什么？,翠的能力又是什麼？,"Kemampuan seperti apa yang kau miliki, Sui?"
+Choice/221/text,That's true… but why…?,確かに……でも、どうして……,그건 그렇지만…… 그런데 왜……?,确实如此……可是，为什么……,確實如此……可是，為什麼……,Itu memang benar tapi kenapa?
+,,,,,,
+,,,,,,
+Text/292/text,Who would you choose…?,お兄さんは、どちらを選びますか……？,오빠는 누구를 선택할 건가요……?,哥哥，会选择谁呢……？,哥哥，會選擇誰呢……？,Siapa yang akan kau pilih?
+Text/f0/text,…Where is this?,……ここは？,……여기는?,……这里是？,……這裡是？,Di mana ini?
+Text/1a4/text,"There's no way something like that could replenish magic, so stop saying ridiculous things.",そんなことで、魔力が補えるわけないでしょう。ばかなこと言わないで,그런 걸로 마력을 보충할 수 있을 리 없잖아. 바보 같은 소리 하지 마.,怎么可能靠那种东西补充魔力，别说傻话了,怎麼可能靠那種東西補充魔力，別說傻話了,"Mana mungkin hal semacam itu bisa mengisi ulang sihir, jadi berhentilah bicara omong kosong."
+Text/239/text,"We're friends already, aren't we? …I want to help you make it out of here safely too.",もう友達よね？……私も、あなたが無事にここを出られるように、力を貸してあげたいの,이제 친구잖아? ……나도 네가 무사히 여기서 나갈 수 있도록 힘이 되어 주고 싶어.,我们已经算是朋友了吧？……我也想帮你平安离开这里,我們已經算是朋友了吧？……我也想幫你平安離開這裡,"Kita sudah berteman, bukan? Aku juga ingin membantumu keluar dari sini dengan selamat."
+Text/130/text,…Alright then… let's begin…,……では……始めますね……,……그럼…… 시작할게요……,……那么……要开始了……,……那麼……要開始了……,Baiklah kalau begitu mari kita mulai
+Text/153/text,"And ""Rudo""… somehow, that name feels familiar too…",それに、「ルド」……この名前も、なにか覚えが……,그리고 「루드」…… 이 이름도 왠지 기억에 남아 있는 것 같아……,而且，「路德」……这个名字，我似乎也有些印象……,而且，「路德」……這個名字，我似乎也有些印象……,"Dan ""Rudo"" entah kenapa, nama itu juga terasa akrab"
+Text/fc/text,…Wait.,……待って,……잠깐.,……等等,……等等,Tunggu.
+Text/180/text,"This is my first time trying it too, so I don't know if it'll work… but would you like to try?",私も初めてですし、成功するかわかりませんが……試してみますか？,저도 처음이라 성공할지는 모르겠지만…… 한번 시험해 볼까요?,虽然这也是我第一次尝试，不知道能不能成功……要试试看吗？,雖然這也是我第一次嘗試，不知道能不能成功……要試試看嗎？,"Ini juga pertama kalinya aku mencobanya, jadi aku tidak tahu apakah akan berhasil tapi maukah kau mencobanya?"
+Text/21f/text,She's simply carrying out her own duties.,あいつはあいつで、自分の仕事をしてるだけさ,그 녀석도 그 녀석 나름대로 자기 일을 하고 있을 뿐이야.,那家伙也只是做着自己的工作而已,那傢伙也只是做著自己的工作而已,Dia hanya menjalankan tugasnya sendiri.
+Text/193/text,I can perceive what flows inside people as colors…,私は、人の中に流れるものを、色として捉えることができるんだけど……,나는 사람 안에 흐르는 것을 색으로 볼 수 있거든……,我能够将人身体里流动的东西，看成不同的颜色……,我能夠將人身體裡流動的東西，看成不同的顏色……,Aku bisa melihat apa yang mengalir di dalam diri orang lain sebagai warna
+,,,,,,
+Choice/218/text,Working?,仕事？,일?,工作？,工作？,Bekerja?
+Text/264/text,"(Come to think of it… the power of the ""Body of Plunder"" didn't activate…?)",（そういえば……略奪の体の力が発動しなかった……？）,(그러고 보니…… 「약탈의 육신」의 힘이 발동하지 않았어……?),（说起来……「掠夺之体」的力量没有发动……？）,（說起來……「掠奪之體」的力量沒有發動……？）,"(Kalau dipikir-pikir kekuatan ""Tubuh Perampas"" tadi tidak aktif?)"
+Text/2bd/text,"Well, I suppose that's natural. After all, you did those kinds of things together.",それもそうだよね。あんなことしたんだもん,그럴 만도 하지. 그런 일까지 했으니까.,也是呢。毕竟都做过那种事了,也是呢。畢竟都做過那種事了,"Yah, kurasa itu wajar saja. Lagipula kalian sudah melakukan hal-hal semacam itu bersama."
+Text/19c/text,There's something strange about this underground prison.,この地下牢、何かがおかしいの,"이 지하 감옥, 뭔가 이상해.",这座地下牢，好像有些不对劲,這座地下牢，好像有些不對勁,Ada sesuatu yang aneh dengan penjara bawah tanah ini.
+,,,,,,
+Text/2ea/text,Me? Who knows… but losing and letting the Demon King escape is a grave crime… there's no way the Church would forgive me.,私？さぁ、ね……でも、敗れて魔王を見逃がした、なんて重罪……聖教が許すわけない,"나? 글쎄…… 하지만 패배하고도 마왕을 놓쳤다니, 이런 중죄를…… 성교가 용서할 리 없지.",我？谁知道呢……不过，战败后还放跑了魔王，这种重罪……圣教是不可能放过我的,我？誰知道呢……不過，戰敗後還放跑了魔王，這種重罪……聖教是不可能放過我的,Aku? Entahlah tapi kalah dan membiarkan Raja Iblis kabur adalah kejahatan berat Gereja tidak mungkin mengampuniku.
+Choice/1ee/text,Actually… there is a way for us to become stronger.,実は……強くなれる方法はある,사실은…… 강해질 수 있는 방법이 있어.,其实……有一个能变强的方法,其實……有一個能變強的方法,Sebenarnya ada cara agar kita menjadi lebih kuat.
+,,,,,,
+Choice/12e/text,"Could I ask you to do it, Noa?",ノアにお願いできるのか？,노아에게 부탁해도 될까?,可以拜托诺亚吗？,可以拜託諾亞嗎？,"Bolehkah aku meminta tolong padamu untuk melakukannya, Noa?"
+,,,,,,
+Text/1b2/text,"Well, as long as nothing happened…",何もないなら、いいけど……,아무 일도 없었다면 다행이지만……,如果什么都没发生的话，那倒还好……,如果什麼都沒發生的話，那倒還好……,"Yah, selama tidak terjadi apa-apa"
+Text/2c0/text,"Unavoidable, huh…? But you enjoyed it too, didn't you…?",仕方なく……ふーん。でも好きでやってるんでしょ……？,어쩔 수 없었다…… 흐응. 그래도 즐기고 있었잖아……?,没办法……哦——？但你其实也挺乐在其中的吧……？,沒辦法……哦——？但你其實也挺樂在其中的吧……？,"Tidak terhindarkan, ya? Tapi kau juga menikmatinya, bukan?"
+,,,,,,
+Text/2ed/text,It's the partner that fought beside me for many years.,長い間、一緒に戦ってきた私の相棒よ,오랫동안 나와 함께 싸워 온 내 파트너야.,这是长久以来，一直陪伴我战斗的伙伴哦,這是長久以來，一直陪伴我戰鬥的夥伴喔,Itu adalah rekan yang bertarung di sisiku selama bertahun-tahun.
+,,,,,,
+Text/144/text,That must have hurt… but you'll be alright now.,痛かったですよね……でも、もう大丈夫です,아팠죠…… 하지만 이제 괜찮아요.,很疼吧……不过，已经没事了,很痛吧……不過，已經沒事了,Itu pasti sakit sekali tapi sekarang kau akan baik-baik saja.
+Text/156/text,"Anyway, there's a bedroom upstairs.",さて、二階に寝室があるから,"자, 2층에 침실이 있어.",好了，二楼有卧室,好了，二樓有臥室,"Ngomong-ngomong, ada kamar tidur di lantai atas."
+Text/22f/text,I see…,そう……,그렇구나……,这样啊……,這樣啊……,Begitu ya
+Text/195/text,I've never seen a color like that before… you're a mysterious person.,そんな色、これまで見たことがない……不思議な人ね,그런 색은 지금까지 본 적이 없어…… 신기한 사람이네.,这样的颜色，我还是第一次见到……真是个不可思议的人呢,這樣的顏色，我還是第一次見到……真是個不可思議的人呢,Aku belum pernah melihat warna seperti itu sebelumnya kau orang yang misterius.
+Text/276/text,"…You know, I really enjoy taking things before someone else can have them.",……私ね、人が欲しがってるものを先に手に入れるの、好きなんですよ,"……저는요, 남이 원하는 걸 먼저 손에 넣는 걸 좋아하거든요.",……我啊，很喜欢抢先得到别人想要的东西哦,……我啊，很喜歡搶先得到別人想要的東西喔,"Asal tahu saja, aku sangat suka merebut sesuatu sebelum orang lain sempat memilikinya."
+Text/2a3/text,"…Oh, now that I think about it, I'm actually out of holy water.",……って、そういえば、聖水の在庫を切らしてたんでした,"……아, 그러고 보니 성수 재고가 떨어졌었네요.",……啊，这么说起来，圣水的库存刚好用完了,……啊，這麼說起來，聖水的庫存剛好用完了,"Oh, sekarang setelah kupikir-pikir, stok air suciku kebetulan sedang habis."
+Text/1f7/text,Lili? I know a little about her.,リリのこと？少しは知っているよ,리리 말이야? 어느 정도는 알고 있어.,莉莉的事？我多少知道一些,莉莉的事？我多少知道一些,Lili? Aku tahu sedikit tentang dia.
+Text/1d0/text,"The Valkyries are the kingdom's strongest warriors, chosen from among countless fighters across the world.",戦乙女とは、この世の数多の戦士の中から選ばれる王国最強の戦力,"발키리란, 세상의 수많은 전사들 중에서 선택된 왕국 최강의 전력이야.",所谓女武神，就是从世间无数战士中被选出的，王国最强战力,所謂女武神，就是從世間無數戰士中被選出的，王國最強戰力,"Para Valkyrie adalah petarung terkuat kerajaan, yang dipilih dari sekian banyak pejuang di seluruh dunia."
+,,,,,,
+Text/2ce/text,"…About me, huh.",……私のこと、か,……내 이야기 말이야?,……关于我的事吗,……關於我的事嗎,"Tentang diriku, ya."
+Text/2cc/text,What is it this time?,また何か？,또 무슨 일이야?,又有什么事？,又有什麼事？,Ada apa lagi kali ini?
+Text/12f/text,"Yes, leave it to me.",はい、任せてください,"네, 맡겨 주세요.",嗯，请交给我吧,嗯，請交給我吧,"Ya, serahkan saja padaku."
+Text/1e1/text,Noa prepared this for times when she can’t come herself.,ノアが、自分が来られないときのために、これを用意してくれた,노아가 자기가 오지 못할 때를 대비해서 이걸 준비해 뒀어.,诺亚担心自己有时候没法过来，所以提前准备了这个,諾亞擔心自己有時候沒辦法過來，所以事先準備了這個,Noa menyiapkan ini untuk saat-saat ketika ia tidak bisa datang sendiri.
+Text/113/text,"…It's been a while, Rudo.",……久しぶりだね、ルド,"……오랜만이네, 루드.",……好久不见了，路德,……好久不見了，路德,"Sudah lama tidak bertemu, Rudo."
+Text/132/text,"Bind the souls, and fill this life with vitality…",魂を結び、命を満たしたまえ……,"영혼을 이어, 생명을 채워 주소서……",令其灵魂得以契合，生命再度盈满……,連結靈魂，使生命充盈吧……,"Ikatlah jiwa-jiwa ini, dan penuhilah kehidupan ini dengan daya hidup"
+Text/17c/text,I found a solution to the problem from before.,この前の件、解決の方法が見つかったんです,"저번 일 말인데요, 해결 방법을 찾았어요.",之前那件事，我找到解决的方法了,之前那件事，我找到解決的方法了,Aku sudah menemukan solusi untuk masalah yang sebelumnya.
+Text/1be/text,"I don't know what ""corporate slave"" means, but it sounds miserable.",「シャチク」って言葉は知らないけど、なんだか辛そう,"「샤치쿠」라는 말은 모르겠지만, 왠지 엄청 힘들어 보여.",虽然我不知道「社畜」是什么意思，不过听起来很辛苦,雖然我不知道「社畜」是什麼意思，不過聽起來很辛苦,"Aku tidak tahu apa arti ""budak korporat"", tapi kedengarannya menyedihkan."
+Text/21c/text,"In other words… from a purely positional standpoint, she's actually on the side trying to stop you from escaping.",つまり……立場だけで言えば、君たちが外に出ようとするのを、阻む側の人間なんだよ,"즉…… 입장만 놓고 보면, 너희가 밖으로 나가려는 걸 막는 쪽의 인간이라는 거야.",也就是说……单从立场上来说，她其实是阻止你们逃出去的那一方,也就是說……單從立場上來說，她其實是阻止你們逃出去的那一方,"Dengan kata lain dari sudut pandang posisi semata, dia sebenarnya berada di pihak yang berusaha menghentikanmu kabur."
+Text/185/text,"…Why, you ask?",……どうして、ですか？,……왜냐고요?,……为什么吗？,……為什麼嗎？,"Kenapa, tanyamu?"
+Text/12a/text,They're incredibly rare… I can't believe one would turn up in a place like this…!,滅多に見ないのに……こんなところで見つかるなんて……！,좀처럼 보기 힘든 건데…… 이런 곳에서 발견하다니……!,明明很少能见到……居然会在这种地方发现……！,明明很少能見到……居然會在這種地方發現……！,Benda ini luar biasa langka tak kusangka bisa muncul di tempat seperti ini!
+Text/31c/text,What are you sayi—.,なにを言って……,무슨 말을……,你在说什……,你在說什……,Apa yang kau katak.
+,,,,,,
+Text/104/text,What kind of shop is this?,ここは、なんのお店なの？,여기는 무슨 가게야?,这里是什么店？,這裡是什麼店？,Toko macam apa ini?
+Text/15b/text,"Honestly… once you can move again, we're leaving.",まったく……体が動くようになったら、行くわよ,정말…… 몸이 움직일 수 있게 되면 출발하자.,真是的……等身体能动了，我们就走吧,真是的……等身體能動了，我們就走吧,"Sungguh begitu kau sudah bisa bergerak lagi, kita langsung berangkat."
+Text/1a3/text,…And here I was wondering what you were about to say. What kind of nonsense is that?,……何を言い出すのかと思えば、なにそれ？,"……무슨 말을 꺼내려나 했더니, 그게 뭐야?",……我还以为你要说什么呢,……我還以為你要說什麼呢,Padahal aku sudah penasaran apa yang hendak kau katakan. Omong kosong macam apa itu?
+Text/30d/text,You can leave this place now… and that's enough.,あなたは外に出られる……それでいいのよ,너는 이제 밖으로 나갈 수 있어…… 그걸로 된 거야.,你已经能够离开这里了……这样就够了,你已經能夠離開這裡了……這樣就夠了,Sekarang kau sudah bisa meninggalkan tempat ini dan itu sudah cukup.
+Text/162/text,"If what you're saying is true, then if we keep moving forward… sooner or later, we'll have to fight her again.",その話が本当なら、このまま進めば……いずれまた、彼女と戦うことになる,"네 말이 사실이라면, 이대로 나아가다 보면…… 언젠가 또 그녀와 싸우게 될 거야.",如果你说的都是真的，那继续前进的话……迟早还会再次和她交战,如果你說的都是真的，那繼續前進的話……遲早還會再次和她交戰,"Jika yang kau katakan itu benar, maka jika kita terus maju cepat atau lambat, kita harus bertarung melawannya lagi."
+Text/2e4/text,Why…,どうして……,왜……,为什么……,為什麼……,Kenapa
+Choice/2fd/text,Yeah. Even though there are still many things we don't understand…,そうだな、色々と疑問はあるが……,그래. 아직 여러 의문이 남아 있지만……,是啊，虽然还有很多疑问……,是啊，雖然還有很多疑問……,Ya. Meskipun masih banyak hal yang belum kita mengerti
+Choice/279/text,"So in other words, you're just using me?",つまり、俺を利用してるだけってことか,"즉, 나를 이용하고 있을 뿐이라는 거네.",也就是说，你只是把我当成利用对象吗,也就是說，你只是把我當成利用對象嗎,"Jadi dengan kata lain, kau cuma memanfaatkanku?"
+Text/111/text,Thank you.,ありがとう,고마워.,谢谢,謝謝,Terima kasih.
+Text/179/text,But it would be pointless. There's no ability you could obtain from me.,でも無駄だよ。私から得られる能力はない,하지만 소용없어. 나에게서 얻을 수 있는 능력은 없거든.,不过没用的。我身上并不存在能让你获得的能力,不過沒用的。我身上並不存在能讓你獲得的能力,Tapi itu akan sia-sia. Tidak ada kemampuan yang bisa kau peroleh dariku.
+Text/2eb/text,…Maybe it would've been better if you had killed me instead.,……あなたに殺されていた方がよかったかもね,……차라리 네게 죽는 편이 나았을지도 모르겠네.,……或许，被你杀掉反而还更好一些呢,……或許，被你殺掉反而還更好一些呢,Mungkin akan lebih baik jika tadi kau membunuhku saja.
+Text/10d/text,I do have clothes for adventurers.,冒険者用の服ならあるよ,모험가용 옷이라면 있어.,冒险者用的衣服倒是有,冒險者用的衣服倒是有,Aku memang punya pakaian untuk petualang.
+Choice/203/text,Because she's lacking magic?,彼女の魔力が足りないから？,그녀의 마력이 부족해서?,因为她缺少魔力？,因為她缺少魔力？,Karena dia kekurangan sihir?
+Text/12b/text,"A ""Heart Container"" contains sealed life force within it.",「心の器」には、生命力が封じられています,「하트 컨테이너」에는 생명력이 봉인되어 있어요.,「心形容器」中，封印着生命力,「心形容器」中，封印著生命力,"Sebuah ""Wadah Hati"" menyimpan daya hidup yang tersegel di dalamnya."
+Text/164/text,"In other words… as things stand now, we have almost no chance of winning.",つまり……今のままじゃ勝ち目はほとんどないってこと,즉…… 지금 상태로는 이길 가능성이 거의 없다는 뜻이지.,也就是说……照现在这样下去，几乎没有胜算,也就是說……照現在這樣下去，幾乎沒有勝算,"Dengan kata lain dalam kondisi seperti sekarang, peluang kita untuk menang hampir nol."
+Text/222/text,Who knows? Trying to figure out what she's really thinking is pointless.,さあ？あいつがなにを思ってそうしたのか、なんて考えるだけ無駄だ,글쎄? 걔가 무슨 생각으로 그런 행동을 했는지 따져 봐야 의미 없어.,谁知道呢？去思考那家伙到底在想什么，根本没有意义,誰知道呢？去思考那傢伙到底在想什麼，根本沒有意義,Entahlah? Mencoba menebak apa yang sebenarnya dia pikirkan hanya buang-buang waktu.
+Text/257/text,But because of the situation we're in now… I-I don't really have a choice…,でも、いまの状況だから……仕方なく、よ？,"하지만 지금 상황이 상황이니까…… 어쩔 수 없이, 알겠지?",但是，因为现在是这种情况……才、才没办法的哦？,但是，因為現在是這種情況……才、才沒辦法的喔？,Tapi karena situasi kita sekarang ini a-aku memang tidak punya pilihan lain
+Text/2c7/text,"At the time, I told you that ""you wouldn't gain any ability from me,"" but…",そのときは「私からは能力を得られない」と言ったけど……,그때는 「나에게서는 능력을 얻을 수 없다」고 말했지만……,虽然那时候我说过「没办法从我身上获得能力」……,雖然那時候我說過「沒辦法從我身上獲得能力」……,"Waktu itu, aku bilang padamu bahwa ""kau tidak akan mendapatkan kemampuan apa pun dariku,"" tapi"
+Text/14e/text,"And if you do that, you'll be able to return to your original world…",そうすれば、元の世界に帰れる……,그렇게 하면 원래 세계로 돌아갈 수 있고……,只要这么做，就能回到原来的世界……,只要這麼做，就能回到原來的世界……,"Dan jika kau melakukan itu, kau akan bisa kembali ke duniamu semula"
+Choice/212/text,It's nothing.,別に何でもない,별거 아니야.,也没什么,也沒什麼,Bukan apa-apa.
+Choice/22e/text,"Now, I want to help Lili escape from here.",今はリリをここから出してあげたい,지금은 리리를 여기서 데리고 나가고 싶어.,现在，我想带莉莉离开这里,現在，我想帶莉莉離開這裡,"Sekarang, aku ingin membantu Lili kabur dari sini."
+Text/238/text,I don't mind… would you like to try it with me?,いいわよ……私としてみる？,괜찮아…… 나랑 해 볼래?,可以哦……要和我试试看吗？,可以喔……要和我試試看嗎？,Aku tidak keberatan maukah kau mencobanya denganku?
+Text/273/text,What exactly do you think my reason is for doing all this?,私が何のためにそんなことしてると思ってるんですか？,오빠는 제가 왜 그런 짓을 하고 있다고 생각해요?,哥哥觉得，我到底是为了什么才这么做呢？,哥哥覺得，我到底是為了什麼才這麼做呢？,Menurutmu apa sebenarnya alasanku melakukan semua ini?
+,,,,,,
+Text/14d/text,"And then, guided by a ""voice,"" you decided to save me… is that it?",そして、「声」に導かれてわたしを助けようとした……ってこと？,그리고 「목소리」에 이끌려 나를 구하려 했다는 거고…… 맞아?,之后，你在「声音」的引导下，决定救我……是这个意思？,之後，你在「聲音」的引導下，決定救我……是這個意思？,"Lalu, setelah dituntun oleh sebuah ""suara"", kau memutuskan untuk menyelamatkanku begitu maksudmu?"
+Text/1e7/text,I feel like I haven't been much help at all…,あんまり役に立ててない気がして……,별로 도움이 못 되고 있는 것 같아서……,总觉得自己，好像根本没帮上什么忙……,總覺得自己，好像根本沒幫上什麼忙……,Rasanya aku sama sekali belum banyak membantu
+Text/1c6/text,"…No? Hm, that's a little disappointing.",……違うの？なんだ、ちょっと残念,"……아닌 거야? 뭐야, 조금 아쉽네.",……不是吗？什么嘛，稍微有点失望,……不是嗎？什麼嘛，稍微有點失望,"Tidak? Hm, agak mengecewakan juga."
+Text/300/text,"The only one who can leave this place… is you, Rudo.",ここから出るのは、ルド……あなた一人だけ,여기서 나갈 수 있는 건 루드…… 너 혼자뿐이야.,能够离开这里的，只有路德……你一个人,能夠離開這裡的，只有路德……你一個人,"Satu-satunya orang yang bisa meninggalkan tempat ini hanyalah kau, Rudo."
+,,,,,,
+Text/25a/text,…Mm… where is this…?,……ん……ここは……？,……응…… 여기는……?,……嗯……这里是……？,……嗯……這裡是……？,Mm di mana ini?
+Choice/ef/text,Lili… thank goodness you're safe.,リリ……無事でよかった,리리…… 무사해서 다행이야.,莉莉……你没事真是太好了,莉莉……你沒事真是太好了,Lili syukurlah kau baik-baik saja.
+Text/2e1/text,"Of course not, idiot.",違うわよ、ばか,"아니거든, 바보야.",当然不是啊，笨蛋,當然不是啊，笨蛋,"Tentu saja tidak, bodoh."
+Text/18a/text,"From now on, I'd like to get to know you even better.",これからは、もっと、お兄さんのことを知りたいですね,"앞으로는, 오빠에 대해 더 많이 알고 싶어요.",今后，我也想更加了解哥哥呢,今後，我也想更加了解哥哥呢,"Mulai sekarang, aku ingin mengenalmu lebih jauh lagi."
+Text/23a/text,…Or is it that you don't want me?,……それとも、わたしじゃ嫌？,"……아니면, 내가 싫은 거야?",……还是说，你讨厌我？,……還是說，你討厭我？,Atau jangan-jangan kau tidak menginginkanku?
+Text/102/text,…Welcome.,……いらっしゃい,……어서 와.,……欢迎光临,……歡迎光臨,Selamat datang.
+Text/19a/text,I'm surprised we managed to hold out.,よく持ちこたえたわね,잘 버텨냈네.,真亏你能挺过来呢,居然能撐下來呢,Aku terkejut kita sanggup bertahan.
+,,,,,,
+Text/1d7/text,"Unable to defy the will of the kingdom, existing only as a ""tool"" to carry out orders.",王国の意志に逆らえず、ただ命令を遂行するためだけの「道具」,"왕국의 의지에 거역하지 못하고, 오직 명령을 수행하기 위해 존재하는 「도구」",无法违抗王国的意志，只为了执行命令而存在的「道具」,無法違抗王國的意志，只為了執行命令而存在的「道具」,"Tak mampu menentang kehendak kerajaan, dan hanya ada sebagai ""alat"" untuk menjalankan perintah."
+Text/25f/text,"…Right now… we're trying to escape from the underground prison, aren't we…?",……わたしたち、今……地下牢から出ようとしてるところよね……,……우리 지금…… 지하 감옥에서 빠져나가려 하고 있는 거지……,……我们现在……是在试图离开地下牢，对吧……,……我們現在……是在試圖離開地下牢，對吧……,"Sekarang ini kita sedang berusaha kabur dari penjara bawah tanah, kan?"
+Choice/11f/text,Is it really that noticeable?,そんなに匂うのか？,그렇게까지 냄새가 나?,有那么明显吗？,有那麼明顯嗎？,Apa benar-benar sejelas itu terciumnya?
+Text/1c3/text,This feels strange.,変な気分ね,이상한 기분이야.,真是奇怪的感觉呢,真是奇怪的感覺呢,Ini terasa aneh.
+Text/2f8/text,…It's over. We won.,……終わった。勝ったのね,……끝났어. 우리가 이긴 거네.,……结束了。我们赢了呢,……結束了。我們贏了呢,Sudah berakhir. Kita menang.
+Text/1d2/text,"And they have long been revered as symbols of ""holiness"" and ""justice""",「神聖」と「正義」の象徴として崇められてきた,「신성」과 「정의」의 상징으로 숭배받아 왔어.,并作为「神圣」与「正义」的象征，被世人所崇拜,並作為「神聖」與「正義」的象徵，被世人所崇拜,"Dan sejak lama mereka dipuja sebagai lambang ""kesucian"" dan ""keadilan"""
+Text/22d/text,…At first? Then what about now?,……最初？じゃあ、今は？,……처음에는? 그럼 지금은?,……一开始？那现在呢？,……一開始？那現在呢？,Awalnya? Lalu bagaimana dengan sekarang?
+Text/15d/text,"Come to think of it… what kind of opponent was that ""Valkyrie"" you mentioned before?",そういえば……前に言っていた「戦乙女」って、どんな相手だったの？,그러고 보니…… 전에 말했던 「발키리」는 어떤 상대였어?,说起来……你之前提到的那个「女武神」，到底是什么样的对手？,說起來……你之前提到的那個「女武神」，到底是什麼樣的對手？,"Kalau dipikir-pikir lawan macam apa ""Valkyrie"" yang kau sebutkan sebelumnya itu?"
+Text/2b8/text,But… I don't dislike that side of you either.,そういうところ、嫌いじゃないけどね,"그래도 그런 점, 싫지는 않지만 말이야.",不过，你这种地方，我倒也不讨厌就是了,不過，你這種地方，我倒也不討厭就是了,Tapi aku juga tidak membenci sisimu yang seperti itu.
+,,,,,,
+Text/1b6/text,I'm Valette. And you are?,私はヴァレット。あなたは？,나는 발레트야. 너는?,我叫瓦蕾特。你呢？,我叫瓦蕾特。你呢？,Aku Valette. Kalau kau?
+,,,,,,
+Choice/29a/text,Noa…? What's gotten into you all of a sudden?,ノア……？いきなりどうした？,노아……? 갑자기 왜 이래?,诺亚……？你怎么突然这样？,諾亞……？你怎麼突然這樣？,Noa? Ada apa denganmu tiba-tiba?
+Text/2f5/text,Yes. When I absorbed your magic back on the Second Layer… I remembered.,ええ。第二層でルドの魔力を吸収したとき……思い出したの,그래. 제2층에서 루드의 마력을 흡수했을 때…… 기억이 돌아왔어.,嗯。在第二层吸收了路德的魔力之后……我想起来了,嗯。在第二層吸收了路德的魔力之後……我想起來了,Ya. Saat aku menyerap sihirmu di Lapisan Kedua dulu aku teringat kembali.
+,,,,,,
+Text/13d/text,"Until then, please take good care of the ""Heart Container,"" mister.",それまでは、「心の器」を大事に持っていてくださいね、お兄さん,"그때까지는 「하트 컨테이너」을 소중히 가지고 있어 주세요, 오빠.",在那之前，请一定要好好保管「心形容器」哦，哥哥,在那之前，請一定要好好保管「心形容器」喔，哥哥,"Sampai saat itu tiba, tolong jaga baik-baik ""Wadah Hati"" ini, Tuan."
+,,,,,,
+Text/217/text,"No, she's not. She's probably out working.",いないよ。たぶん仕事に行ってるんだろうね,없어. 아마 일하러 갔겠지.,不在哦。大概是去工作了吧,不在喔。大概是去工作了吧,"Tidak, dia tidak ada. Mungkin sedang keluar bekerja."
+Text/177/text,What? Planning to make a move on me?,なんだ？私に手を出すつもりかい？,뭐지? 나한테 손댈 생각이라도 있는 건가?,怎么？你打算对我出手吗？,怎麼？你打算對我出手嗎？,Apa? Berencana menggodaku?
+Choice/1f6/text,About Lili,リリのことについて,리리에 대한 이야기,关于莉莉的事,關於莉莉的事,Tentang Lili
+Text/280/text,!?,！？,！？,！？,！？,!?
+Text/2dd/text,"Though she doesn't quite look like the one you described before, Rudo…",ルドが言ってた姿とは、違うようだけど……,루드가 말했던 모습과는 다른 것 같지만……,虽然和路德之前说的样子，好像不太一样……,雖然和路德之前說的樣子，好像不太一樣……,"Meskipun penampilannya tidak sepenuhnya mirip dengan yang kau ceritakan sebelumnya, Rudo"
+Choice/2e9/text,…What about you?,……お前はどうするんだ？,……너는 어떻게 할 거야?,……那你怎么办？,……那你怎麼辦？,Bagaimana denganmu sendiri?
+Text/25c/text,What year is it now…? How long… was I asleep?,今は……何年？わたし……どれくらい眠ってたの？,지금은…… 몇 년이지? 나는…… 얼마나 잠들어 있었던 거야?,现在是……哪一年？我……睡了多久？,現在是……哪一年？我……睡了多久？,Tahun berapa sekarang? Sudah berapa lama aku tertidur?
+Text/2fc/text,It seems we can finally leave this place.,もう、外に出られるみたいね,이제 드디어 밖으로 나갈 수 있을 것 같네.,看来，终于可以离开这里了呢,看來，終於可以離開這裡了呢,Sepertinya akhirnya kita bisa meninggalkan tempat ini.
+Text/23d/text,But don't treat me like some tool that's only useful for gaining power…,でも、私のこと、力を得るためだけの道具として扱わないで……,하지만 나를 단지 힘을 얻기 위한 도구처럼 대하지는 말아 줘……,不过，不要把我当成只是为了获得力量的道具……,不過，不要把我當成只是為了獲得力量的道具……,Tapi jangan perlakukan aku seperti alat yang hanya berguna untuk mendapatkan kekuatan
+Text/19e/text,Huh? You don't feel it? …Could it be happening only to me?,え？感じてないの？……もしかしてわたしだけ？,어? 너는 못 느끼겠어? ……설마 나만 그런 건가?,诶？你没有感觉吗？……难道只有我会这样？,誒？你沒有感覺嗎？……難道只有我會這樣？,Hah? Kau tidak merasakannya? Mungkinkah ini hanya terjadi padaku?
+Choice/1e8/text,That's not true.,そんなことはない,그런 거 아니야.,没有那回事,沒有那回事,Itu tidak benar.
+Choice/301/text,Huh…? What do you mean?,は……？どういうことだ,뭐……? 그게 무슨 뜻이야?,哈……？什么意思？,哈……？什麼意思？,Hah? Apa maksudmu?
+Text/2d0/text,I'm just an elf who's lived too long and grown bored of life.,ただの、長く生きすぎた、退屈を持て余してるエルフ、というだけ,그저 너무 오래 살아서 지루함에 질린 엘프일 뿐이야.,不过是个活得太久、闲得无聊的精灵而已,不過是個活得太久、閒得無聊的精靈而已,Aku hanyalah elf yang hidup terlalu lama dan sudah bosan dengan kehidupan.
+Text/f6/text,Why… am I in a place like this…?,どうして、わたしはこんなところに……,왜…… 내가 이런 곳에 있는 거지……?,为什么……我会在这种地方……,為什麼……我會在這種地方……,Kenapa aku berada di tempat seperti ini?
+Text/244/text,"I'm still reluctant to stop too… but I'm exhausted for today, so let's continue another time.",私もまだ名残惜しいけど……今日はもう疲れちゃったから、また今度ね,"나도 아직 아쉽긴 하지만…… 오늘은 이제 지쳤으니까, 다음에 또 하자.",虽然我也还有些舍不得……不过今天已经累了，下次再继续吧,雖然我也還有些捨不得……不過今天已經累了，下次再繼續吧,"Sebenarnya aku juga masih enggan berhenti tapi hari ini aku sudah kelelahan, jadi mari kita lanjutkan lain kali."
+Text/167/text,"In the end, we just have to do it.",結局は、やるしかないのよね,"결국은, 해내는 수밖에 없네.",结果，还是只能硬着头皮上啊,結果，還是只能硬著頭皮上啊,"Pada akhirnya, kita memang harus melakukannya."
+Text/220/text,"If anything, she even helped treat your injuries… and performed that ritual for you, didn't she?",むしろ、君の治療を手伝ったり……儀式とやらまでしたんだろう？,오히려 네 치료를 도와주고…… 의식 같은 것까지 해 줬잖아?,倒不如说，她还帮你治疗了伤势……甚至还举行了什么仪式，不是吗？,倒不如說，她還幫你治療了傷勢……甚至還舉行了什麼儀式，不是嗎？,"Malah, dia bahkan ikut mengobati lukamu dan melakukan ritual itu untukmu, bukan?"
+Text/17f/text,"If that's true, then by using my own magic circuits, I should be able to channel the power of the ""Heart Container"" into your body.",それが本当なら、私の魔力回路を使って、お兄さんに「心の器」の力を流し込むことができるはずです,"그게 사실이라면, 제 마력 회로를 사용해서 오빠에게 「하트 컨테이너」의 힘을 흘려보낼 수 있을 거예요.",如果那是真的，我应该就能借用自己的魔力回路，把「心形容器」的力量输送进哥哥体内,如果那是真的，我應該就能借用自己的魔力回路，把「心形容器」的力量輸送進哥哥體內,"Jika itu benar, maka dengan menggunakan sirkuit sihirku sendiri, aku seharusnya bisa menyalurkan kekuatan ""Wadah Hati"" ke dalam tubuhmu."
+Text/306/text,"Originally, you weren't supposed to appear until… fifty years from now.",本当なら、あなたが現れるのは……五十年後のはずだった,원래라면 네가 나타나는 건…… 50년 후였어야 했어.,原本的话，你应该是在……五十年后才会出现的,原本的話，你應該是在……五十年後才會出現的,"Seharusnya, kau baru akan muncul lima puluh tahun dari sekarang."
+Text/30a/text,But there is one thing I know for certain…,ただ一つだけ確かなのは……,하지만 단 하나 확실한 건……,唯一能够确定的，只有一件事……,唯一能夠確定的，只有一件事……,Tapi ada satu hal yang kutahu dengan pasti
+,,,,,,
+Text/2d8/text,…You think this might be the last time we see each other?,……私と会うのは、これが最後かもしれない、って？,……나와 만나는 게 마지막일지도 모른다고?,……你说，这可能是最后一次见到我了？,……你說，這可能是最後一次見到我了？,Kau pikir ini mungkin terakhir kalinya kita saling bertemu?
+Text/206/text,"The one summoned to save her just happened to be ""you""… do you really think that's a coincidence?",彼女を救うために召喚されたのが、「君」だった……偶然だと思う？,그녀를 구하기 위해 소환된 존재가 하필 「너」였다는 것…… 우연이라고 생각해?,为了拯救她而被召唤来的，偏偏是「你」……你觉得这是偶然吗？,為了拯救她而被召喚來的，偏偏是「你」……你覺得這是偶然嗎？,"Orang yang dipanggil untuk menyelamatkannya kebetulan adalah ""dirimu"" apa kau benar-benar mengira itu kebetulan?"
+Text/2f0/text,I'm giving you this blade because I don't want you to forget me.,この刀をあげるのは、私のことを忘れないでほしいからよ,"이 검을 주는 건, 나를 잊지 말아 줬으면 해서야.",把这把刀送给你，是因为我希望你不要忘记我,把這把刀送給你，是因為我希望你不要忘記我,Kuberikan bilah pedang ini padamu karena aku tidak ingin kau melupakanku.
+Text/291/text,If you had to choose between me… and Sui-chan…,もし、スイちゃんと私……どちらかを選ばなきゃいけないとしたら……,만약 스이쨩과 저…… 둘 중 하나를 선택해야 한다면……,如果，小翠和我……必须选择其中一个的话……,如果，小翠和我……必須選擇其中一個的話……,Seandainya kau harus memilih antara aku dan Sui-chan
+Text/187/text,Besides… you're someone important to Sui-chan.,それに……お兄さんは、スイちゃんの大切なお友達ですもの,게다가…… 오빠는 스이쨩의 소중한 친구니까요.,而且……哥哥是小翠重要的朋友嘛,而且……哥哥是小翠重要的朋友嘛,Lagipula kau orang yang penting bagi Sui-chan.
+Text/140/text,"Please be careful out there too. I'll be praying for your safety, mister.",この先も気をつけてくださいね。お兄さんの無事を祈っています,앞으로도 조심해 주세요. 오빠의 무사를 기도하고 있을게요.,之后也请多加小心哦。我会祈祷哥哥平安无事的,之後也請多加小心喔。我會祈禱哥哥平安無事的,"Tolong berhati-hatilah di luar sana juga. Aku akan berdoa demi keselamatanmu, Tuan."
+Text/1ad/text,"I see. She didn't do anything weird to you, did she?",そう？変なことをされてはいないだろうね,그래? 이상한 짓 같은 건 당하지 않았겠지.,这样啊？她没对你做什么奇怪的事吧,這樣啊？她沒對你做什麼奇怪的事吧,"Begitu ya. Dia tidak melakukan hal aneh-aneh padamu, kan?"
+Text/10f/text,"(The girl purchased a ""Glock"" and an ""Adventurer Outfit."")",（少女は「グロック」と「冒険者の服」を購入した）,(소녀는 「글록」과 「모험가의 옷」을 구입했다.),（少女购买了「格洛克手枪」和「冒险者服装」）,（少女購買了「格洛克手槍」和「冒險者服裝」）,"(Gadis itu membeli ""Glock"" dan ""Pakaian Petualang"".)"
+Text/1e3/text,She called it holy water… but isn't this just a regular potion?,聖水とか言ってたけど……ただのポーションじゃないか？,성수라고 하던데…… 그냥 평범한 포션 아니야?,虽然她管这东西叫圣水……但这不就是普通的药水吗？,雖然她管這東西叫聖水……但這不就是普通的藥水嗎？,Dia menyebutnya air suci tapi bukankah ini cuma ramuan biasa?
+Text/318/text,No. I refuse to accept an ending like this…,いや、こんな結末……認めるもんか,"아니, 이런 결말…… 인정할 수 없어……",不，我绝不接受这种结局……,不，我絕不接受這種結局……,Tidak. Aku menolak menerima akhir seperti ini
+Text/2bb/text,It seems her work here is finished.,仕事が終わったみたいだからね,일이 끝난 모양이더군.,毕竟她的工作似乎已经结束了,畢竟她的工作似乎已經結束了,Sepertinya tugasnya di sini sudah selesai.
+,,,,,,
+Text/143/text,I'll heal you right away…!,すぐに回復させますね……！,바로 회복시켜 드릴게요……!,我马上帮你恢复……！,我馬上幫你恢復……！,Akan kuobati lukamu sekarang juga!
+,,,,,,
+Text/270/text,Haa… so you noticed after all.,はぁ……やっぱり、気づいちゃったんですね,하아…… 역시 눈치채 버렸네요.,哈啊……果然还是被发现了呢,哈啊……果然還是被發現了呢,Haa jadi pada akhirnya kau menyadarinya juga.
+,,,,,,
+Text/ec/text,(…What is this?),（……なんだ？）,(……뭐지?),（……怎么回事？）,（……怎麼回事？）,(Apa ini?)
+Choice/1fc/text,"So the ""Magic Depletion"" is caused by that too?",「魔力欠乏症」も、そのせいなのか？,「마력 결핍증」도 그것 때문인 건가?,「魔力缺乏症」也是因此造成的吗？,「魔力缺乏症」也是因此造成的嗎？,"Jadi ""Kehabisan Sihir"" itu juga disebabkan oleh hal tersebut?"
+,,,,,,
+Text/14f/text,"So the two of us set out to escape together… and along the way, we encountered a Valkyrie.",だから、二人で脱出を目指し……その途中で戦乙女と遭遇した,그래서 둘이서 탈출을 목표로 움직이다가…… 도중에 발키리를 만났다.,所以，你为了逃出去，决定和我一起行动……然后在途中遇到了女武神,所以，你為了逃出去，決定和我一起行動……然後在途中遇到了女武神,"Lalu kita berdua berangkat untuk kabur bersama dan di tengah jalan, kita berhadapan dengan seorang Valkyrie."
+Text/2a0/text,"Besides, that only turned you on more, didn't it?",あんただって、その方が興奮したでしょ？,너도 그런 쪽이 더 흥분됐잖아?,而且，你不也是因为这样才更兴奋的吗？,而且，你不也是因為這樣才更興奮的嗎？,"Lagipula, hal itu malah membuatmu makin bergairah, bukan?"
+Text/312/text,Yes. There's nothing more you can do for me anymore.,そうね。これ以上、あなたはわたしを、どうすることもできない,그래. 이제 더는 네가 나를 위해 해 줄 수 있는 건 없어.,是啊。再继续下去，你也已经没办法为我做什么了,是啊。再繼續下去，你也已經沒辦法為我做什麼了,Ya. Tidak ada lagi yang bisa kau lakukan untukku.
+Text/267/text,"Sui-chan isn't here today, so I'm watching the shop in her place.",今日はスイちゃんがいないから、代わりに私が店番してるんです,오늘은 스이쨩이 없어서 제가 대신 가게를 보고 있어요.,今天小翠不在，所以由我代替她看店哦,今天小翠不在，所以由我代替她看店喔,"Sui-chan sedang tidak ada hari ini, jadi aku yang menjaga toko menggantikannya."
+Choice/26f/text,Don't dodge the question.,誤魔化すな,말 돌리지 마.,别糊弄我,別糊弄我,Jangan menghindar dari pertanyaanku.
+Text/29e/text,…Huh? You're asking about how I was crying and screaming earlier?,……は？さっきはあんなに泣き叫んでたのに、って？,……뭐? 아까 그렇게 울고 소리쳤던 건 뭐냐고?,……哈？你说我刚才明明还哭着乱叫？,……哈？你說我剛才明明還哭著亂叫？,Hah? Kau menanyakan soal aku yang menangis dan menjerit-jerit tadi?
+Text/2d7/text,"You still have things you need to do, don't you?",君には、まだやるべきことがあるはずだ,너는 아직 해야 할 일이 남아 있잖아.,你应该还有必须去做的事才对,你應該還有必須去做的事才對,"Kau masih punya hal-hal yang harus kau lakukan, bukan?"
+Text/1c2/text,…I wonder how long it's been since I last sat down and talked with someone like this.,……こうして誰かと落ち着いて話すなんて、いつ以来かしら,……이렇게 누군가와 차분하게 이야기해 보는 게 얼마 만인지 모르겠네.,……像这样和别人安静地聊天，我都不知道是多少年以前的事了,……像這樣和別人安靜地聊天，我都不知道是多少年以前的事了,Entah sudah berapa lama sejak terakhir kali aku duduk dan mengobrol dengan seseorang seperti ini.
+Choice/22c/text,"At first, it was only because I wanted to return to my original world.",最初は、ただ元の世界に帰るためだった,처음에는 그냥 원래 세계로 돌아가기 위해서였어.,一开始，只是为了回到原来的世界,一開始，只是為了回到原來的世界,"Awalnya, itu memang hanya karena aku ingin kembali ke duniaku semula."
+Text/139/text,"…Huh?! You don't have magic circuits, mister…?",……えっ？！お兄さんには魔力回路がないんですか……？,……에엣?! 오빠에게는 마력 회로가 없는 건가요……?,……诶？！哥哥没有魔力回路吗……？,……誒？！哥哥沒有魔力回路嗎……？,Hah?! Tuan tidak memiliki sirkuit sihir?
+Text/1d3/text,It's said that the First Valkyrie governed the laws of time and possessed enough power to destroy an entire nation alone.,初代戦乙女は、時の法則を司り、たった一人で一国を滅ぼすほどの力を持っていた、と伝えられているわ,"초대 발키리는 시간의 법칙을 다루며, 혼자서 한 나라를 멸망시킬 정도의 힘을 지녔다고 전해져.",据说，初代女武神掌控着时间法则，拥有仅凭一人便能毁灭一个国家的力量,據說，初代女武神掌控著時間法則，擁有僅憑一人便能毀滅一個國家的力量,Konon Valkyrie Pertama menguasai hukum waktu dan memiliki kekuatan yang cukup untuk menghancurkan seluruh negeri sendirian.
+Text/1d5/text,Someone who looks as weak as you might get killed in an instant.,見るからに弱そうなあなたなんて、一瞬でやられちゃうかもね,너처럼 약해 보이는 사람은 순식간에 당해 버릴지도 몰라.,像你这种一看就很弱的人，说不定一瞬间就会被干掉呢,像你這種一看就很弱的人，說不定一瞬間就會被幹掉呢,Orang yang terlihat selemah dirimu bisa terbunuh dalam sekejap.
+Text/16e/text,……,……,……,……,……,
+Text/1b5/text,Would you keep me company for a while? Drinking alone… just doesn't taste the same.,少し付き合ってくれる？ひとりで飲んでても……味がしないの,잠깐만 같이 있어 줄래? 혼자 마시고 있으면…… 영 맛이 안 나거든.,能陪我一下吗？一个人喝酒的话……总觉得没什么味道,能陪我一下嗎？一個人喝酒的話……總覺得沒什麼味道,Maukah kau menemaniku sebentar? Minum sendirian rasanya kurang nikmat.
+Text/16d/text,What kind of ability is it?,どんな能力だ？,어떤 능력이지?,是什么样的能力？,是什麼樣的能力？,Kemampuan macam apa itu?
+,,,,,,
+Choice/293/text,Noa.,ノア,노아.,诺亚,諾亞,Noa.
+Choice/2d4/text,Then why are you here?,じゃ、なぜここに？,그럼 왜 여기 있는 거야?,那你为什么会在这里？,那你為什麼會在這裡？,Lalu kenapa kau ada di sini?
+Text/10b/text,It looks easy enough to use… I'll take it.,使い方は簡単そうだし……それにするわ,사용법도 간단해 보이고…… 이걸로 할게.,用法看起来也很简单……那就选这个吧,用法看起來也很簡單……那就選這個吧,Kelihatannya cukup mudah dipakai aku ambil yang ini.
+Text/274/text,…Don't tell me you thought I was in love with you?,……もしかして、お兄さんのことが好きだと思ってた？,……설마 제가 오빠를 좋아한다고 생각한 건가요?,……难道说，你以为我是喜欢上哥哥了吗？,……難道說，你以為我是喜歡上哥哥了嗎？,Jangan bilang kau mengira aku jatuh cinta padamu?
+Text/165/text,"Unless we find some way to further increase our strength, there's no point in challenging her again.",どうにかして力を底上げしない限り、再戦したところで意味がないわ,"어떻게든 힘을 더 끌어올리지 않는 한, 다시 싸운다고 해도 의미가 없어.",除非想办法进一步提升力量，否则就算再次挑战也没有意义,除非想辦法進一步提升力量，否則就算再次挑戰也沒有意義,"Kecuali kita menemukan cara untuk meningkatkan kekuatan kita lebih jauh lagi, percuma saja menantangnya kembali."
+Text/1ba/text,…You came from another world?,……別の世界から来た？,……다른 세계에서 왔다고?,……从别的世界来的？,……從別的世界來的？,Kau datang dari dunia lain?
+Text/299/text,Whatever. I'm leaving.,もういい。私帰る,됐어. 나 갈래.,够了，我回去了,夠了，我回去了,Terserahlah. Aku pergi dulu.
+Text/2c1/text,You don't really need to make excuses.,別に言い訳しなくても,굳이 변명하지 않아도 돼.,其实也不用特地找借口啦,其實也不用特地找藉口啦,Kau tidak perlu mencari-cari alasan.
+Text/11b/text,Noa…,ノア……,노아……,诺亚……,諾亞……,Noa
+Text/13c/text,I'll return to the Church and search through the archives. Maybe I'll find some clue.,一度、聖教に戻って文献を調べてみます。何か手がかりが見つかるかもしれません,한 번 성교로 돌아가 문헌을 조사해 볼게요. 뭔가 단서를 찾을 수 있을지도 몰라요.,我先回一趟圣教调查文献吧。说不定能找到什么线索,我先回一趟聖教調查文獻吧。說不定能找到什麼線索,Aku akan kembali ke Gereja dan mencari di arsip. Mungkin aku bisa menemukan petunjuk.
+Text/24e/text,"And meanwhile, I haven't done anything for you… if anything, I've only doubted you and gotten in your way.",それなのに、わたしはなにもしてないどころか……疑って、邪魔ばかりしてた,"그런데 나는 아무것도 하지 않았을 뿐만 아니라…… 의심하고, 방해만 하고 있었어.",可我却什么都没做……不只是怀疑你，还总是在拖后腿,可我卻什麼都沒做……不只是懷疑你，還總是在拖後腿,"Sementara itu, aku belum melakukan apa pun untukmu malah aku hanya mencurigaimu dan menghalangimu saja."
+Choice/251/text,That's not true.,そんなことない,그런 거 아니야.,没那回事,沒那回事,Itu tidak benar.
+Text/137/text,The magic isn't flowing in at all.,魔力が、まったく流れ込んでいません,마력이 전혀 흘러들어가지 않아요.,魔力，完全没有流动进去,魔力，完全沒有流動進去,Sihirnya sama sekali tidak mengalir masuk.
+Text/31d/text,…!? That light… could it be…?,……っ！？その光……まさか……,……!? 그 빛은…… 설마……?,……！？那道光……难道说……？,……！？那道光……難道說……？,!? Cahaya itu mungkinkah?
+Text/2c4/text,"The exit is close now. Beyond the next door, the Valkyrie may already be waiting.",出口は近い。次の扉の先に、戦乙女が待っているかもしれない,출구는 가까워. 다음 문 너머에 발키리가 기다리고 있을지도 몰라.,出口已经很近了。下一扇门的后面，说不定女武神就在等着你们,出口已經很近了。下一扇門的後面，說不定女武神就在等著你們,"Pintu keluar sudah dekat sekarang. Di balik pintu berikutnya, Valkyrie itu mungkin sudah menunggu."
+Text/317/text,"Now go already, Rudo.",もう行って。ルド,"이제 가 줘, 루드.",已经够了，快走吧。路德,已經夠了，快走吧。路德,"Sekarang cepatlah pergi, Rudo."
+Text/160/text,"What do I mean by ""problem""?",なにがって？,뭐가 곤란하냐고?,什么麻烦？,什麼麻煩？,"Apa maksudku dengan ""masalah""?"
+Text/205/text,"More accurately, your magic has always been highly compatible with her.",もともと君の魔力は、彼女にとって相性がいい、ということさ,원래부터 너의 마력은 그녀와 상성이 아주 좋다는 뜻이지.,准确来说，是你的魔力，原本就和她非常契合,準確來說，是你的魔力，原本就和她非常契合,"Lebih tepatnya, sihirmu sejak awal memang memiliki kecocokan yang sangat tinggi dengannya."
+,,,,,,
+Text/16c/text,Oh… that's wonderful news.,ほう……それは喜ばしいことだね,호오…… 그건 반가운 일이네.,哦……那还真是可喜可贺,喔……那還真是可喜可賀,Oh itu kabar yang sangat bagus.
+Text/1da/text,"…Yes, I suppose I do.",……ええ、そうね,"……그래, 그렇네.",……嗯，是啊,……嗯，是啊,"Ya, kurasa memang begitu."
+Text/16b/text,Your unique ability manifested?,固有能力が発現した？,고유 능력이 발현됐다고?,固有能力觉醒了吗？,固有能力覺醒了嗎？,Kemampuan unikmu bangkit?
+Text/2ae/text,"And yet, after coming this far… strangely enough, I feel calm.",ここまで来たのに……不思議と、落ち着いてる,여기까지 왔는데도…… 이상하게 마음이 차분해.,明明已经走到这里了……可不知为何，心里反而很平静,明明已經走到這裡了……可不知為何，心裡反而很平靜,"Namun, setelah melangkah sejauh ini anehnya, aku merasa tenang."
+Text/1f2/text,You're just using that as an excuse so you can do…,どうせそれを口実にして、わたしとその……,어차피 그걸 핑계로 나랑 그……,反正你只是想拿这个当借口，然后和我那个……,反正你只是想拿這個當藉口，然後和我那個……,Kau cuma memakai itu sebagai alasan supaya bisa melakukan
+Text/27e/text,Hmm… really?,ふーん……そうですか？,흐음…… 그래요?,哦——？是吗？,哦——？是嗎？,Hmm benarkah?
+Text/1cf/text,…You really don't know about the Valkyries? You truly are from another world.,……戦乙女を知らないなんて、あなた、本当に別の世界の人間なのね,"……발키리를 모른다니, 너 정말 다른 세계 사람이구나.",……居然不知道女武神，你还真是异世界来的人呢,……居然不知道女武神，你還真是異世界來的人呢,Kau benar-benar tidak tahu tentang para Valkyrie? Kau sungguh berasal dari dunia lain.
+,,,,,,
+Choice/18f/text,What are you doing in a place like this?,こんなところで、なにをしている？,이런 곳에서 뭘 하고 있는 거야?,在这种地方做什么？,在這種地方做什麼？,Apa yang kau lakukan di tempat seperti ini?
+Text/122/text,"I may not be able to help you in battle, but…",私は、戦いではお力になれませんが……,저는 전투에서는 도움이 되지 못하지만……,虽然我没办法在战斗中帮上忙……,雖然我沒辦法在戰鬥中幫上忙……,"Aku mungkin tidak bisa membantumu dalam pertarungan, tapi"
+,,,,,,
+Choice/260/text,Did you remember something?,なにか思い出したのか？,뭔가 기억난 거야?,你想起什么了吗？,你想起什麼了嗎？,Apakah kau teringat sesuatu?
+Text/11e/text,"…You smell of blood and iron, mister. You've been fighting monsters in the underground prison, haven't you…?",……お兄さんからは、血と鉄の匂いがしますね。地下牢で魔物と戦っているんですよね……,……오빠한테서 피와 철 냄새가 나네요. 지하 감옥에서 마물들과 싸우고 있는 거죠……?,……哥哥身上，有血与铁的味道呢。你是在地下牢里和魔物战斗吧……,……哥哥身上，有血與鐵的味道呢。你是在地下牢裡和魔物戰鬥吧……,"Anda berbau darah dan besi, Tuan. Anda baru saja bertarung melawan monster di penjara bawah tanah, bukan?"
+Text/17b/text,Mister! I have good news!,お兄さん！いい知らせがあります！,오빠! 좋은 소식이 있어요!,哥哥！有好消息哦！,哥哥！有好消息喔！,Tuan! Aku punya kabar baik!
+Text/26c/text,"You're kind of scary right now, mister. Interrogating me all of a sudden like this.",ちょっと怖いですよ、お兄さん。急に問い詰めるなんて,오빠 조금 무섭네요. 갑자기 그렇게 몰아붙이다니.,哥哥你有点可怕哦。突然这样逼问人家,哥哥你有點可怕喔。突然這樣逼問人家,Tuan agak menakutkan sekarang. Menginterogasiku tiba-tiba seperti ini.
+Choice/215/text,Noa isn't here?,ノアは来てないか？,노아는 안 왔어?,诺亚没来吗？,諾亞沒來嗎？,Noa tidak ada di sini?
+Text/1b8/text,Come to think of it… there was something I didn't get to ask you last time.,そういえば……前回、聞けなかったんだけど,그러고 보니…… 지난번에는 묻지 못했는데.,说起来……上次没来得及问,說起來……上次沒來得及問,Kalau dipikir-pikir ada sesuatu yang belum sempat kutanyakan padamu terakhir kali.
+Text/2f3/text,Sorry to interrupt your sentimental moment… but I have no intention of leaving this place.,感傷に浸っているところ悪いけど……わたし、ここから出るつもりはないの,분위기 잡고 있는 와중에 미안하지만…… 나는 여기서 나갈 생각이 없어.,虽然打断你们感伤的气氛不太好……不过，我并不打算离开这里,雖然打斷你們感傷的氣氛不太好……不過，我並不打算離開這裡,Maaf mengganggu momen haru kalian tapi aku sama sekali tidak berniat meninggalkan tempat ini.
+Text/73a/text,"Even though I told you to be gentle, you still showed no mercy…",優しくしてって言ったのに、ようしゃないんだから……,"부드럽게 해 달라고 했는데도, 정말 봐주는 게 없네……",明明都说了让你温柔一点，结果还是一点都不手下留情……,明明都說了讓你溫柔一點，結果還是一點都不手下留情……,"Padahal sudah kubilang untuk bersikap lembut, kau tetap tidak memberi ampun sama sekali"
+Text/1f1/text,"This again? Honestly, you never learn, do you, Rudo?",またそれ？まったく、ほんとに懲りないのね、ルドは,"또 그 얘기야? 정말이지, 루드는 전혀 질리지도 않네.",又来这个？真是的，路德你还真是不长记性呢,又來這個？真是的，路德你還真是不長記性呢,"Ini lagi? Sungguh, kau tidak pernah kapok ya, Rudo?"
+Text/254/text,"But… if you do it with me… you'll become even stronger, right?",でも、その……わたしとしたら……もっと強くなれるのよね？,하지만 그…… 나랑 하면…… 더 강해질 수 있는 거지?,可是，那个……如果和我做的话……还能变得更强，对吧？,可是，那個……如果和我做的話……還能變得更強，對吧？,"Tapi jika kau melakukannya denganku kau akan menjadi semakin kuat, kan?"
+,,,,,,
+Text/1e0/text,Looks like you had quite a rough time.,ずいぶんと苦戦したようだね,꽤 고전한 모양이네.,看来你吃了不少苦头呢,看來你吃了不少苦頭呢,Sepertinya kau baru saja mengalami pertarungan yang cukup berat.
+,,,,,,
+Text/161/text,"Honestly, you should be able to figure that out yourself.",ほんと、少しは察しなさいよ,"정말, 눈치 좀 챙겨.",真是的，你多少也该察觉一点吧,真是的，你多少也該察覺一點吧,"Sungguh, kau seharusnya bisa menyadarinya sendiri."
+,,,,,,
+Text/142/text,"Mister, are you hurt?",お兄さん、怪我したんですか？,"오빠, 다친 건가요?",哥哥，你受伤了吗？,哥哥，你受傷了嗎？,"Tuan, apakah Anda terluka?"
+Text/230/text,"That's such a straightforward, dazzlingly kind answer…",まっすぐで、眩しいくらいに優しい話ね……,"정말 곧고, 눈부실 정도로 상냥한 대답이네……",真是个坦率到耀眼的温柔回答呢……,真是個坦率到耀眼的溫柔回答呢……,Jawaban yang begitu lugas dan sangat tulus
+Text/116/text,"Let me introduce her. This is Noa, a friend of mine.",紹介しよう、彼女はノア。私の友人だ,"소개할게. 이쪽은 노아, 내 친구야.",我来介绍一下，她叫诺亚，是我的朋友,我來介紹一下，她叫諾亞，是我的朋友,"Biar kuperkenalkan. Ini Noa, temanku."
+Text/201/text,Though you don't seem to realize it yourself.,君は気づいていないようだけど,정작 너 자신은 눈치채지 못한 것 같지만.,虽然你自己似乎还没察觉到,雖然你自己似乎還沒察覺到,Meskipun sepertinya kau sendiri tidak menyadarinya.
+Text/194/text,And your color is… distant and hazy… a color that doesn't belong here.,あなたの色は……どこか遠く、ぼんやりとして……ここに馴染まない色をしているわ,그런데 너의 색은…… 어딘가 멀고 흐릿해서…… 이곳에 어울리지 않는 색을 하고 있어.,而你的颜色……遥远而模糊……是种无法融入这里的颜色,而你的顏色……遙遠而模糊……是種無法融入這裡的顏色,Dan warnamu adalah jauh dan samar warna yang bukan berasal dari tempat ini.
+Text/1c0/text,Honestly… I've thought about throwing this job away and opening a small shop somewhere instead…,本当は……こんな仕事、投げ出して。小さな店でも持てたらって……考えたことはあるわ,"사실은…… 이런 일 다 내던져 버리고, 작은 가게라도 열 수 있으면 좋겠다고…… 생각해 본 적은 있어.",其实……我也曾想过，干脆把这种工作全都丢掉，开一家小店之类的……,其實……我也曾想過，乾脆把這種工作全都丟掉，開一家小店之類的……,Sejujurnya aku pernah terpikir untuk membuang pekerjaan ini dan membuka toko kecil di suatu tempat
+Choice/1c9/text,Do you know anything about this underground prison?,この地下牢のこと、なにか知らないか？,이 지하 감옥에 대해 뭔가 알고 있어?,关于这座地下牢，你知道些什么吗？,關於這座地下牢，你知道些什麼嗎？,Apakah kau tahu sesuatu tentang penjara bawah tanah ini?
+Text/2e2/text,Enough talk… now prepare yourself.,話は終わり……さぁ、覚悟なさい,"이야기는 끝이야…… 자, 각오해라.",话说完了……那么，做好觉悟吧,話說完了……那麼，做好覺悟吧,Cukup bicaranya sekarang bersiaplah.
+Text/1bf/text,I'm not much different. I've long since grown tired of my current job.,わたしも似たようなものよ。今の仕事、とっくに嫌になってる,나도 비슷해. 지금 하는 일은 진작에 질려 버렸거든.,我也差不多吧。现在这份工作，我早就已经厌烦了,我也差不多吧。現在這份工作，我早就已經厭煩了,Aku juga tidak jauh berbeda. Aku sudah lama muak dengan pekerjaanku saat ini.
+,,,,,,
+Text/21b/text,Her job is to regularly inspect and maintain the seals of this underground prison.,定期的にこの地下牢の封印を点検、維持するのがあいつの仕事だ,정기적으로 이 지하 감옥의 봉인을 점검하고 유지하는 게 그 녀석의 일이거든.,定期检查并维持这座地下牢封印，就是她的工作,定期檢查並維持這座地下牢封印，就是她的工作,Tugasnya adalah memeriksa dan merawat segel penjara bawah tanah ini secara berkala.
+,,,,,,
+Choice/285/text,…Sorry. I got a little too worked up.,……悪い、ちょっと頭に血が上りすぎた,……미안해요. 저도 조금 흥분해 버렸네요.,……抱歉，我刚才有点上头了,……抱歉，我剛才有點上頭了,Maaf. Aku tadi agak terbawa emosi.
+,,,,,,
+Text/24b/text,"Everything you told me before was true, wasn't it?",前に言ってたことも、全部本当だよね,전에 말했던 것도 전부 사실이었던 거지.,之前你说的那些，也全都是真的吧,之前你說的那些，也全都是真的吧,"Semua yang kau katakan padaku sebelumnya memang benar, ya?"
+Text/1f3/text,"Do that with me, aren't you?",したいだけでしょ？,그런 걸 하고 싶은 거잖아?,做那种事吧？,做那種事吧？,"Melakukan hal itu denganku, kan?"
+Text/18c/text,…Who are you?,……誰？,……누구?,……谁？,……誰？,Siapa kau?
+Text/131/text,"O God, grant this one a pure breath…",神よ、この者に清き息吹を……,"신이시여, 이 자에게 맑은 숨결을……",神啊，请赐予此人澄澈的息吹……,神啊，請賜予此人純淨的氣息……,"Ya Tuhan, karuniakanlah napas yang murni kepada insan ini"
+Text/1ed/text,"But inside this closed prison, there's only so much we can do…",でも、この閉じた牢の中では、できることなんて限られているし……,하지만 이 닫힌 감옥 안에서는 할 수 있는 일도 한정되어 있고……,可是，在这封闭的牢狱里，我们能做的事本来就很有限……,可是，在這封閉的牢獄裡，我們能做的事本來就很有限……,"Tapi di dalam penjara tertutup ini, hal yang bisa kita lakukan sangat terbatas"
+Text/178/text,"Heh… if sleeping with me would make you stronger, I wouldn't really mind.",ふっ……もし私と交わることで君の力になるのなら、別に構わないけど,"후훗…… 나와 관계하는 것으로 네 힘이 강해진다면, 딱히 상관은 없지만.",呵……如果和我交合能让你变强的话，我倒是不介意,呵……如果和我交合能讓你變強的話，我倒是不介意,"Heh kalau tidur denganku bisa membuatmu lebih kuat, aku sih tidak terlalu keberatan."
+Choice/236/text,That's…,それは……,그건……,那是……,那是……,Itu
+Text/262/text,"Don't worry, I can still move.",心配しないで、体は動くから,"걱정하지 마, 몸은 움직일 수 있어.",别担心，我还能行动,別擔心，我還能行動,"Jangan khawatir, aku masih bisa bergerak."
+,,,,,,
+,,,,,,
+Choice/308/text,"The plan…? Lili, do you know something?",計画……？リリ、お前、何か知ってるのか？,"계획……? 리리, 너 뭔가 알고 있는 거야?",计划……？莉莉，你知道些什么吗？,計畫……？莉莉，你知道些什麼嗎？,"Rencananya? Lili, apa kau tahu sesuatu?"
+Text/11c/text,Don't say unnecessary things.,余計なことは言わないで,쓸데없는 말은 하지 마.,别说多余的话,別說多餘的話,Jangan mengatakan hal yang tidak perlu.
+Text/188/text,That's why… I couldn't help but become curious about you. What kind of person you really are.,だから……つい、気になっちゃったんです。どんな人なのか,그래서…… 저도 모르게 신경이 쓰였어요. 어떤 사람인지 궁금해서.,所以……我才会忍不住在意。想知道哥哥到底是什么样的人,所以……我才會忍不住在意。想知道哥哥到底是什麼樣的人,Itulah sebabnya aku jadi penasaran denganmu. Sebenarnya kau ini orang seperti apa.
+Text/1fd/text,"Oh? So you already know about that… I see, just as I thought.",ほう、それは知っているのか……なるほど、やはりね,"호오, 그것까지 알고 있었나…… 그렇군, 역시나.",哦，你连这个都知道吗……原来如此，果然啊,喔，你連這個都知道嗎……原來如此，果然啊,"Oh? Jadi kau sudah tahu soal itu begitu ya, persis seperti dugaanku."
+,,,,,,
+Text/125/text,Don't let appearances fool you. She's rotten to the core. Don't believe even half of what she says.,見た目に騙されるなよ。こいつは根っからの悪い女だ。言うことの半分も信じるな,겉모습에 속지 마. 얘는 본성부터 글러먹은 여자야. 하는 말 반도 믿지 마.,可别被她的外表骗了。这家伙骨子里就是个坏女人，她的话连一半都别信,可別被她的外表騙了。這傢伙骨子裡就是個壞女人，她的話連一半都別信,Jangan tertipu oleh penampilannya. Hatinya busuk sampai ke akar. Jangan percaya setengah pun dari ucapannya.
+Text/2a6/text,"(It should be fine if I take a quick peek, right…?)",（ちょっと覗いてみても大丈夫だよな……）,(살짝 들여다보는 정도는 괜찮겠지……?),（稍微偷看一下，应该没关系吧……）,（稍微偷看一下，應該沒關係吧……）,"(Seharusnya tidak masalah kalau aku mengintip sebentar saja, kan?)"
+Text/149/text,You know my name… but I have absolutely no memory of you.,わたしの名前を知っているけど……わたしはあなたのことはまったく覚えがないわ,내 이름은 알고 있는데…… 나는 너를 전혀 기억하지 못하겠어.,你知道我的名字……可我对你却完全没有印象,你知道我的名字……可我對你卻完全沒有印象,Kau tahu namaku tapi aku sama sekali tidak punya ingatan tentangmu.
+Text/1cd/text,"This is a place watched over by the Valkyries, after all.",ここは戦乙女が見張っている場所だからね,여긴 발키리들이 감시하는 장소니까.,因为这里是由女武神负责看守的地方,因為這裡是由女武神負責看守的地方,Lagipula ini adalah tempat yang diawasi oleh para Valkyrie.
+Text/219/text,Oh? Didn't I tell you?,あら？言ってなかったかい,어라? 말 안 했던가.,哦呀？我没说过吗,哦呀？我沒說過嗎,Oh? Memangnya belum kuberitahu?
+Text/232/text,"You act all noble, but what you really want is probably that girl's body, isn't it?",そんな立派な顔して、実はあの子の身体が目当てだったりして,"그렇게 점잖은 얼굴을 하고 있지만, 사실은 그 아이의 몸이 목적이었던 거 아냐?",摆出那么正经的表情，其实真正想要的，是那孩子的身体吧,擺出那麼正經的表情，其實真正想要的，是那孩子的身體吧,"Kau bertingkah seolah mulia, tapi yang sebenarnya kau inginkan pasti tubuh gadis itu, bukan?"
+Text/256/text,"Normally, I'd never do something like this, okay?",普段のわたしなら、絶対にこんなことしないからね,평소의 나라면 절대 이런 짓 안 하거든.,平时的我，绝对不会做这种事的哦,平時的我，絕對不會做這種事的喔,"Biasanya, aku tidak akan pernah melakukan hal semacam ini, tahu?"
+Text/19b/text,Still… have you noticed something?,それにしても……あなた、気づいてる？,"그보다도…… 너, 눈치챘어?",不过话说回来……你注意到了吗？,不過話說回來……你注意到了嗎？,Namun apakah kau menyadari sesuatu?
+,,,,,,
+Text/249/text,"That was the power of the ""Body of Plunder""…?",それが「略奪の体」の力……？,그게 「약탈의 육신」의 힘……?,那就是「掠夺之体」的力量……？,那就是「掠奪之體」的力量……？,"Itu tadi kekuatan dari ""Tubuh Perampas""?"
+Text/13f/text,You look well. I'm relieved.,元気そうですね、安心しました,건강해 보여서 안심했어요.,看起来很有精神呢，我就放心了,看起來很有精神呢，我就放心了,Anda terlihat sehat. Saya lega.
+,,,,,,
+Text/109/text,"It's a weapon called a ""gun."" It can attack simply by loading bullets and pulling the trigger, without relying on magic.",「銃」と呼ばれる武器だよ。魔力を介さず、弾を込めて引き金を引くだけで攻撃できる,"「총」이라고 불리는 무기야. 마력을 거치지 않고, 탄환을 넣고 방아쇠를 당기기만 하면 공격할 수 있어.",这是名为「枪」的武器。不需要借助魔力，只要装填子弹并扣下扳机就能攻击,這是名為「槍」的武器。不需要藉助魔力，只要裝填子彈並扣下扳機就能攻擊,"Ini senjata bernama ""pistol"". Senjata ini bisa menyerang hanya dengan mengisi peluru dan menarik pelatuk, tanpa bergantung pada sihir."
+Text/191/text,"So sometimes, I come here to enjoy the silence.",だから、たまにここに来て、静寂を楽しんでいるのよ,"그래서 가끔 여기에 와서, 이 고요함을 즐기고 있어.",所以，我偶尔会来这里，享受片刻宁静,所以，我偶爾會來這裡，享受片刻寧靜,"Jadi terkadang, aku datang ke sini untuk menikmati keheningan."
+Text/120/text,"Hehe, beastfolk have very sharp noses, you know.",ふふっ、獣人の鼻は鋭いんですよ,"후훗, 수인들의 코는 엄청 예민하거든요.",呵呵，兽人的鼻子可是很灵的哦,呵呵，獸人的鼻子可是很靈的喔,"Hehe, ras manusia buas punya penciuman yang sangat tajam, tahu."
+Text/28a/text,"…Um… despite how she acts, Sui-chan really does like you, you know?",……あの……スイちゃんってああ見えて、本当にお兄さんのことが好きなんですよ？,"……저기…… 스이쨩은 그렇게 보여도, 정말 오빠를 좋아하고 있거든요?",……那个……别看小翠那样，她其实真的很喜欢哥哥哦？,……那個……別看小翠那樣，她其實真的很喜歡哥哥喔？,"Um meskipun sikapnya seperti itu, Sui-chan sebenarnya benar-benar menyukaimu, lho?"
+Text/246/text,…I truly hope you'll make it safely out of here.,……あなたが、無事に外に出られることを願ってるわ,……네가 무사히 밖으로 나갈 수 있기를 바라고 있어.,……我真心希望，你能够平安离开这里,……我真心希望，你能夠平安離開這裡,Aku sungguh berharap kau bisa keluar dari sini dengan selamat.
+Text/2d3/text,…But in this underground prison… perhaps I've stayed a little too long.,……でもこの地下牢には……少し長く居すぎたかな,……하지만 이 지하 감옥에는…… 조금 너무 오래 머물렀던 걸지도 모르겠네.,……不过在这座地下牢里……也许待得稍微太久了一点吧,……不過在這座地下牢裡……也許待得稍微太久了一點吧,Tapi di penjara bawah tanah ini mungkin aku sudah tinggal terlalu lama.
+Text/22a/text,Helping someone you don't even know… you're either incredibly kind… or just an idiot.,知らない相手を助けるなんて、あなた、ずいぶんお人好しなのね……それとも馬鹿なのかしら,"모르는 사람을 도와주다니, 너 정말 지나치게 착한 건지…… 아니면 그냥 바보인 건지 모르겠네.",居然会去帮助一个陌生人，你还真是个老好人呢……还是说，其实只是笨蛋？,居然會去幫助一個陌生人，你還真是個老好人呢……還是說，其實只是笨蛋？,Menolong seseorang yang bahkan tidak kau kenal kau ini antara luar biasa baik hati atau memang bodoh.
+Text/29d/text,A pure and innocent sister helping people in need? …Give me a break.,無垢で可憐な、困っている人を助けるシスター？……バッカみたい,"순수하고 가련한, 곤란한 사람을 도와주는 수녀? ……웃기지 마.",纯洁又可怜、专门帮助别人的修女？……蠢死了,純潔又可憐、專門幫助別人的修女？……蠢死了,Biarawati suci dan polos yang menolong orang kesusahan? Jangan membuatku tertawa.
+Text/174/text,"If used well, it might greatly increase your combat potential.",上手く使いこなせば、戦力を大きく伸ばせるかもしれないな,잘만 활용하면 전력을 크게 끌어올릴 수도 있겠군.,如果能好好运用的话，说不定能大幅提升战力,如果能好好運用的話，說不定能大幅提升戰力,"Jika dimanfaatkan dengan baik, itu bisa meningkatkan potensi bertarungmu secara drastis."
+Text/2ff/text,"…Not ""together""",……一緒に、じゃないわ,……「함께」가 아니야.,……不是「一起」哦,……不是「一起」喔,"Bukan ""bersama"""
+Text/157/text,"Let's rest, prepare ourselves, and then head out.",休息を取って準備したら、出発しましょう,휴식을 취하고 준비가 되면 출발하자.,休息一下，做好准备之后再出发吧,休息一下，做好準備之後再出發吧,"Mari beristirahat, bersiap-siap, lalu berangkat."
+Choice/2fe/text,Let's leave this place together first.,まずは一緒に外に出よう,우선은 함께 밖으로 나가자.,但先一起离开这里吧,但先一起離開這裡吧,Ayo kita tinggalkan tempat ini bersama-sama dulu.
+Text/316/text,"From here on, walk your own path.",これからは、あなたの道を歩いて,이제부터는 너 자신의 길을 걸어가.,从今以后，去走属于你自己的路吧,從今以後，去走屬於你自己的路吧,"Mulai dari sini, tempuhlah jalanmu sendiri."
+Text/f5/text,"…You saved me, thank you.",……助かったわ、ありがとう,"……살았어, 고마워.",……得救了，谢谢你,……得救了，謝謝你,"Kau menyelamatkanku, terima kasih."
+Text/119/text,Sometimes I stop by like this to chat with Sui-chan while I'm out working.,仕事のついでに、こうしてスイちゃんとお話をしに来ることがあるんです,일하러 나온 김에 이렇게 스이쨩이랑 이야기하러 올 때가 있답니다.,我偶尔会趁着工作的空档，像这样过来和小翠聊聊天,我偶爾會趁著工作的空檔，像這樣過來和小翠聊聊天,Terkadang aku mampir seperti ini untuk mengobrol dengan Sui-chan di sela-sela pekerjaanku.
+Text/237/text,"It's not really something you need to hide, is it?",別に、隠すようなことでもないでしょ？,굳이 숨길 필요도 없잖아?,这种事，也没必要隐瞒吧？,這種事，也沒必要隱瞞吧？,"Itu bukan sesuatu yang perlu kau sembunyikan, bukan?"
+Text/1c8/text,"For some reason, being beside you like this makes me feel at ease.",こうしてあなたのそばにいると、不思議と心が落ち着く,"이렇게 네 곁에 있으면, 이상하게 마음이 편안해져.",像这样待在你身边，不知为何会让人平静下来,像這樣待在你身邊，不知為何會讓人平靜下來,"Entah kenapa, berada di sisimu seperti ini membuatku merasa tenang."
+Text/148/text,Just who are you?,いったい何者なの？,도대체 정체가 뭐야?,你到底是什么人？,你到底是什麼人？,Sebenarnya siapa kau?
+Text/289/text,I was too mean to Sui-chan… I need to apologize to her…,スイちゃんに意地悪しすぎちゃいました……謝らなきゃ……,스이쨩한테 너무 심하게 굴었어요…… 사과해야겠어요……,我之前对小翠太坏了……必须得向她道歉才行……,我之前對小翠太壞了……必須得向她道歉才行……,Aku tadi terlalu jahat pada Sui-chan aku harus meminta maaf padanya
+Text/2ef/text,It may have been the most peaceful time in my entire life.,もしかしたら、私の人生で一番穏やかな時間だったかもしれない,어쩌면 내 인생에서 가장 평온한 시간이었을지도 몰라.,说不定，那是我人生中最平静的一段时光了,說不定，那是我人生中最平靜的一段時光了,Itu mungkin masa paling damai sepanjang hidupku.
+Text/166/text,"…That said, it's not like we have any other path forward.",……とはいえ、他に道があるわけでもないし,……그렇다고 다른 길이 있는 것도 아니고.,……不过，也没有别的路可走就是了,……不過，也沒有別的路可走就是了,"Meski begitu, bukannya kita punya jalan lain ke depan."
+Text/1ec/text,I can't help worrying… can we really win if we keep going like this…?,このまま進んで、本当に勝てるのかなって……不安になってしまう,이대로 나아가서 정말 이길 수 있을까…… 자꾸 걱정하게 돼.,我会忍不住担心……照这样下去，我们真的能赢吗……,我會忍不住擔心……照這樣下去，我們真的能贏嗎……,Aku tidak bisa berhenti khawatir apa kita benar-benar bisa menang jika terus seperti ini?
+Text/1ff/text,"However, once her magic is eventually exhausted, that day will come. That is her fate.",しかし、いずれ魔力が尽きれば、そうなる日が来る。それが彼女の運命,"하지만 언젠가 마력이 완전히 바닥나면, 결국 그날은 오게 된다. 그것이 그녀의 운명이지.",但是，一旦魔力终有一天彻底耗尽，那一天还是会到来。这就是她的命运,但是，一旦魔力終有一天徹底耗盡，那一天還是會到來。這就是她的命運,"Namun, begitu sihirnya pada akhirnya habis terkuras, hari itu akan tiba. Itulah takdirnya."
+Text/30e/text,…I'm sorry I couldn't send you back to your original world.,……元の世界に帰してあげられなくて、ごめんね,……원래 세계로 돌려보내 주지 못해서 미안해.,……没能让你回到原来的世界，对不起呢,……沒能讓你回到原來的世界，對不起呢,Maaf aku tidak bisa mengirimmu kembali ke duniamu semula.
+Text/1f0/text,"…Haa? ""Body of Plunder""?",……はぁ？「略奪の体」？,……하아? 「약탈의 육신」?,……哈啊？「掠夺之体」？,……哈啊？「掠奪之體」？,"Haa? ""Tubuh Perampas""?"
+Text/26b/text,"Even if physical contact is necessary, there was no need to go that far, was there?",体の接触が必要とはいえ、あそこまでやらなくてもいいはずだろ,"몸의 접촉이 필요하다고 해도, 굳이 그렇게까지 할 필요는 없었잖아.",就算需要身体接触，也没必要做到那种程度吧,就算需要身體接觸，也沒必要做到那種程度吧,"Meskipun kontak fisik memang diperlukan, tidak perlu sampai sejauh itu juga, kan?"
+Text/2a9/text,(…I'd better head back quickly.),（……早く戻ろう）,(……빨리 돌아가자.),（……赶紧回去吧）,（……趕緊回去吧）,(Sebaiknya aku cepat kembali.)
+,,,,,,
+,,,,,,
+,,,,,,
+Text/2b3/text,But… if what that voice said is true…,でも……もし、その声の言ったことが本当なら……,하지만…… 만약 그 목소리의 말이 사실이라면……,可是……如果那个声音说的都是真的……,可是……如果那個聲音說的都是真的……,Tapi jika apa yang dikatakan suara itu benar
+Text/103/text,How strange… to find a place like this inside an underground prison.,不思議ね……地下牢の中に、こんな場所があるなんて,신기하네…… 지하 감옥 안에 이런 장소가 있다니.,真不可思议……地下牢里居然会有这种地方,真不可思議……地下牢裡居然會有這種地方,Aneh sekali bisa menemukan tempat seperti ini di dalam penjara bawah tanah.
+Text/1d8/text,She watches over the prison while being imprisoned herself… that's the kind of existence she is.,牢獄を監視すると同時に、自分も牢に囚われてる……そんなものよ,"감옥을 감시하는 동시에, 자기 자신도 감옥에 갇혀 있는…… 그런 존재인 거지.",一边监视着牢狱，同时自己也被囚禁于牢中……就是这么回事,一邊監視著牢獄，同時自己也被囚禁於牢中……就是這麼回事,Dia mengawasi penjara ini sembari ikut terkurung di dalamnya begitulah keberadaannya.
+Text/28c/text,And that expression… made me jealous…,それが……私には羨ましかったのです……,그 모습이…… 저는 부러웠어요……,而那种样子……让我很羡慕……,而那種樣子……讓我很羨慕……,Dan ekspresi itu membuatku cemburu
+Text/150/text,"After that, you were gravely wounded, surrounded by white light, and when you came to, you were back where it all began?",その後、あなたが重傷を負って、白い光に包まれ、気づいたら最初の場所に戻ってきた？,"그 후 너는 중상을 입고 하얀 빛에 휩싸였고, 정신을 차려 보니 처음 장소로 돌아와 있었다고?",之后，你身受重伤，被白光包围，回过神来时就回到了最开始的地方？,之後，你身受重傷，被白光包圍，回過神來時就回到了最開始的地方？,"Setelah itu, kau terluka parah, diselimuti cahaya putih, dan saat tersadar, kau sudah kembali ke tempat semuanya bermula?"
+Text/2ad/text,"…At last, the next battle will be the final one.",……いよいよ、次が最後の戦いね,……드디어 다음이 마지막 전투네.,……终于，下一场就是最后的战斗了呢,……終於，下一場就是最後的戰鬥了呢,"Akhirnya, pertarungan berikutnya akan menjadi yang terakhir."
+Text/23c/text,Then shall we?,じゃあ、しましょ？,그럼 하자?,那就做吧？,那就做吧？,"Kalau begitu, mari kita mulai?"
+Text/31b/text,I'll definitely find a way for us to leave this place together.,お前と一緒に、ここを出る方法を必ず見つける,너와 함께 이곳을 나갈 방법을 반드시 찾아낼 거야.,我一定会找到，和你一起离开这里的方法,我一定會找到，和你一起離開這裡的方法,Aku pasti akan menemukan cara agar kita bisa meninggalkan tempat ini bersama.
+Text/295/text,"Thank you, mister!",ありがとうございます、お兄さん！,"고마워요, 오빠!",谢谢你，哥哥！,謝謝你，哥哥！,"Terima kasih, Tuan!"
+Text/2ab/text,(It's still warm…),（まだ温かい……）,(아직 따뜻해……),（还是温热的……）,（還是溫熱的……）,(Ini masih hangat)
+Text/2df/text,So the Demon King has escaped prison. Quite a bold move.,魔王が脱獄だなんて、思い切ったことをしたものね,"마왕이 탈옥하다니, 꽤 대담한 짓을 했네.",魔王居然越狱了，还真是大胆呢,魔王居然越獄了，還真是大膽呢,Jadi Raja Iblis telah kabur dari penjara. Langkah yang cukup berani.
+Text/10e/text,Then could I ask for those as well?,なら、それも一緒にお願いできる？,그럼 그것도 같이 부탁해.,那那个也一起拜托了,那那個也一起拜託了,Kalau begitu bolehkah aku meminta itu juga?
+,,,,,,
+Text/fd/text,I can sense monsters up ahead.,この先から、魔物の気配がする,앞쪽에서 마물의 기척이 느껴져.,前面，能感觉到魔物的气息,從前方，能感覺到魔物的氣息,Aku bisa merasakan kehadiran monster di depan.
+Text/1db/text,"If you intend to reach the surface, you'll eventually come face to face with her.",あなたが地上を目指すなら、いずれ彼女と相まみえることになる,"네가 지상을 목표로 한다면, 언젠가 그녀와 마주하게 될 거야.",如果你打算前往地上，迟早会与她正面相遇,如果你打算前往地上，遲早會與她正面相遇,"Jika kau berniat mencapai permukaan, cepat atau lambat kau akan berhadapan langsung dengannya."
+,,,,,,
+Text/155/text,"So until we escape, I'll travel with you for the time being.",脱出するために、しばらくは同行させてもらうわ,탈출할 때까지는 당분간 같이 행동하게 해 줄게.,为了逃出去，暂时就让我和你同行吧,為了逃出去，暫時就讓我和你同行吧,"Jadi sampai kita berhasil kabur, untuk sementara aku akan ikut bersamamu."
+Choice/1f9/text,A magic seal…?,魔力封印……？,마력 봉인……?,魔力封印……？,魔力封印……？,Segel sihir?
+Text/1ab/text,"After you went back to your room the other day, Noa kept making this strange grin the whole time.",この前、君が部屋に戻ったあと、ノアはずっと妙な顔してたよ、にやにやして,네가 방으로 돌아간 뒤에 노아가 계속 이상한 표정으로 실실 웃고 있었거든.,你回房间之后，诺亚一直都是一副很奇怪的表情，在那里傻笑呢,你回房間之後，諾亞一直都是一副很奇怪的表情，在那裡傻笑呢,"Setelah kau kembali ke kamarmu waktu itu, Noa terus memasang seringai aneh sepanjang waktu."
+Text/294/text,…I'm so happy!,……うれしいです！,……기뻐요!,……我好开心！,……我好開心！,Aku senang sekali!
+Text/28f/text,(…Is that true?),（……そう、なのか）,(……그런 건가),（……是这样吗）,（……是這樣嗎）,(Benarkah itu?)
+Text/2e7/text,…I just let my guard down for a moment. Maybe I grew attached to you.,……一瞬、気が緩んだだけよ。情でも湧いたのかもね,……잠깐 방심했을 뿐이야. 정이라도 생긴 걸지도 모르지.,……只是有那么一瞬间松懈了而已。也许，是产生感情了吧,……只是有那麼一瞬間鬆懈了而已。也許，是產生感情了吧,Aku cuma lengah sesaat saja. Mungkin aku mulai terikat perasaan padamu.
+,,,,,,
+Text/135/text,………………,………………,………………,………………,………………,
+,,,,,,
+Text/fe/text,Can you fight?,あなた、戦えるの？,너…… 싸울 수 있어?,你能战斗吗？,你……能戰鬥嗎？,Kau bisa bertarung?
+Text/30b/text,"Until the seal is broken, I must not leave this place.",封印が解けるその時まで、ここから出てはだめだということ,"봉인이 풀리는 그때까지, 나는 이곳을 떠나면 안 된다는 거야.",在封印解除之前，我绝对不能离开这里,在封印解除之前，我絕對不能離開這裡,"Sebelum segelnya hancur, aku tidak boleh meninggalkan tempat ini."
+Text/121/text,The monsters in this underground prison are far more dangerous than they look. Please don't push yourself too hard.,この地下牢の魔物たちは、見た目よりずっと危険です。あまり無理はしないでくださいね,이 지하 감옥의 마물들은 겉보기보다 훨씬 위험해요. 너무 무리는 하지 말아 주세요.,这座地下牢里的魔物，比外表看起来危险得多。请不要太勉强自己哦,這座地下牢裡的魔物，比外表看起來危險得多。請不要太勉強自己喔,Monster di penjara bawah tanah ini jauh lebih berbahaya daripada kelihatannya. Tolong jangan memaksakan diri.
+Text/127/text,Sui-chan's the one who's always making such a serious face… You should smile once in a while too.,スイちゃんこそ、いつも難しい顔ばっかりして……たまには笑ってみなさいよ,스이쨩이야말로 맨날 그렇게 심각한 얼굴만 하고…… 가끔은 좀 웃어 보라구.,小翠才是，整天都板着一张脸……偶尔也笑一笑嘛,小翠才是，整天都板著一張臉……偶爾也笑一笑嘛,Sui-chan itu selalu saja memasang wajah serius begitu sesekali tersenyumlah juga.
+Text/2b1/text,"That's what the ""voice"" you told me about said, right…?",前に話してくれた「声」が、そう言ってたんでしょ……？,전에 말해 줬던 그 「목소리」가 그렇게 말한 거잖아……?,你之前说过的那个「声音」，是这么告诉你的，对吧……？,你之前說過的那個「聲音」，是這麼告訴你的，對吧……？,"Itu yang dikatakan ""suara"" yang kau ceritakan padaku, kan?"
+Text/2d9/text,Don't worry. I'm sure we'll meet again.,安心して。また会えるよ、きっと,걱정하지 마. 분명 다시 만나게 될 거야.,放心吧。我们一定还会再见面的,放心吧。我們一定還會再見面的,Jangan khawatir. Aku yakin kita akan bertemu lagi.
+Text/106/text,"Weapons, huh… what would you recommend?",武器、ね……おすすめは？,무기라…… 추천할 만한 건 있어?,武器吗……有什么推荐的吗？,武器嗎……有什麼推薦的嗎？,Senjata ya apa yang kau rekomendasikan?
+,,,,,,
+Choice/1ac/text,The Church's ritual…,聖教の儀式を……,성교의 의식을……,圣教的仪式……,聖教的儀式……,Ritual Gereja
+Text/27a/text,That's a cruel way to put it. Aren't you doing the same thing?,ひどい言い方ね。お兄さんも同じじゃないですか？,너무 심하게 말하시네요. 오빠도 똑같잖아요?,说得真难听呢。哥哥不也是一样吗？,說得真難聽呢。哥哥不也是一樣嗎？,Kejam sekali cara bicaramu. Bukankah kau juga melakukan hal yang sama?
+Text/12d/text,"I'm sure it will help you, mister.",きっと、お兄さんの助けになりますよ,분명 오빠에게 도움이 될 거예요.,一定能帮上哥哥的忙哦,一定能幫上哥哥的忙喔,"Saya yakin ini akan membantu Anda, Tuan."
+Text/266/text,"Ah, mister. Welcome.",あっ、お兄さん。いらっしゃいませ,"앗, 오빠. 어서 오세요.",啊，哥哥。欢迎光临,啊，哥哥。歡迎光臨,"Ah, Tuan. Selamat datang."
+Text/1bb/text,…Huh. That's quite an unrealistic story.,……へぇ。随分と現実味のない話ね,……헤에. 꽤 현실감 없는 이야기네.,……诶。还真是个缺乏现实感的故事呢,……誒。還真是個缺乏現實感的故事呢,Hah. Cerita yang sangat tidak masuk akal.
+Text/314/text,No. You fought for me with everything you had.,ううん。あなたは、ちゃんと戦ってくれた,아니야. 너는 충분히 나를 위해 싸워 줬어.,不。你已经为了我，好好战斗过了,不。你已經為了我，好好戰鬥過了,Tidak. Kau sudah bertarung demi aku dengan segenap kemampuanmu.
+Text/209/text,That pendant will surely show you the answer. The rest depends on the choices you make.,そのペンダントが、きっと答えを示す。あとは、君の選択次第だ,그 펜던트가 분명 답을 보여 줄 거야. 그 이후는 네 선택에 달려 있어.,那个吊坠，一定会为你指出答案。至于之后该怎么做，就看你的选择了,那個吊墜，一定會為你指出答案。至於之後該怎麼做，就看你的選擇了,Liontin itu pasti akan menunjukkan jawabannya padamu. Sisanya bergantung pada pilihan yang kau ambil.
+Text/2c3/text,"If anything, it's a good thing, isn't it? Thanks to her, you've grown stronger again.",むしろ、よかったじゃないか。おかげで君はまた、強くなれたのだから,오히려 잘된 거 아니야? 덕분에 너는 또 강해졌잖아.,倒不如说，这样不是很好吗。托她的福，你又变强了,倒不如說，這樣不是很好嗎。托她的福，你又變強了,"Malah, itu hal yang bagus, bukan? Berkat dia, kau menjadi semakin kuat lagi."
+,,,,,,
+Text/190/text,"…This place is untouched by the noise of the outside world, free from all burdens… it's quiet, and I like it here.",……ここは、外の喧騒も届かず、しがらみもない……静かでお気に入りの場所なの,"……여기는 바깥의 소란도 닿지 않고, 얽매이는 것도 없는…… 조용하고 마음에 드는 장소야.",……这里听不见外界的喧嚣，也没有任何束缚……是个安静而且让我喜欢的地方,……這裡聽不見外界的喧囂，也沒有任何束縛……是個安靜而且讓我喜歡的地方,"Tempat ini tak tersentuh kebisingan dunia luar, bebas dari segala beban tenang, dan aku menyukainya."
+Text/225/text,Hey… there's something I've been wondering about for a while now.,ねぇ……前から気になってたんだけど,있지…… 전부터 계속 궁금했던 게 있어.,呐……其实我从之前开始就一直很好奇,吶……其實我從之前開始就一直很好奇,Hei ada sesuatu yang sudah cukup lama membuatku penasaran.
+Text/243/text,Why not try challenging the Valkyrie like this? You might actually win.,その調子で戦乙女に挑んでみたら？案外、勝てるかもしれないわよ,이 기세로 발키리에게 도전해 보는 건 어때? 의외로 이길 수 있을지도 몰라.,照这个势头去挑战女武神怎么样？说不定，真的能赢哦,照這個勢頭去挑戰女武神怎麼樣？說不定，真的能贏喔,Kenapa tidak coba tantang Valkyrie dengan kekuatan seperti ini? Kau mungkin benar-benar bisa menang.
+Text/2b4/text,"Then that means we'll be saying goodbye soon, won't we?",わたしたちは、もうすぐお別れってことになるのかしら,우리는 이제 곧 헤어지게 되는 걸까.,那是不是意味着，我们也差不多该分别了呢,那是不是意味著，我們也差不多該分別了呢,"Kalau begitu artinya kita akan segera berpisah, ya?"
+Text/319/text,There's no way… I could ever leave Lili behind here alone!,やはり……リリを置いていくなんて……できるはずがない！,역시…… 리리를 여기 두고 간다는 건…… 내가 할 수 있을 리 없잖아!,果然……把莉莉一个人留在这里这种事……我怎么可能做得到！,果然……把莉莉一個人留在這裡這種事……我怎麼可能做得到！,Mana mungkin aku meninggalkan Lili sendirian di sini!
+Text/1a9/text,Noa isn't here today…,ノアなら、今日は来てないよ……,노아라면 오늘은 안 왔어……,诺亚的话，今天没来哦……,諾亞的話，今天沒來喔……,Noa tidak ada hari ini
+Text/235/text,"And the reason you keep coming to talk to me like this every time… in the end, it's because you want my body too, isn't it?",こうして毎回、私に話しかけてくるのも……結局は私の身体を求めてるからなんでしょ？,그리고 네가 이렇게 매번 나한테 말을 걸어오는 것도…… 결국은 내 몸을 원하기 때문인 거지?,而且，你每次都会像这样主动来找我说话……说到底，也是因为想要我的身体吧？,而且，你每次都會像這樣主動來找我說話……說到底，也是因為想要我的身體吧？,"Dan alasanmu terus datang mengajakku bicara seperti ini setiap waktu pada akhirnya, karena kau juga menginginkan tubuhku, bukan?"
+Text/129/text,"Ah! That thing you're holding, mister… it's a ""Heart Container""!",あっ！お兄さんの持っているそれ……「心の器」ですね！,앗! 오빠가 가지고 있는 그거…… 「하트 컨테이너」이네요!,啊！哥哥手上的那个……是「心形容器」呢！,啊！哥哥手上的那個……是「心形容器」呢！,"Ah! Benda yang Anda pegang itu, Tuan itu adalah ""Wadah Hati""!"
+Text/226/text,"Lili, was it? The red-haired girl who's always with you.",リリ、っていったかしら？あなたと一緒にいる、赤い髪の子,리리였나? 너와 함께 있는 그 붉은 머리 여자애 말이야.,是叫莉莉……来着吧？那个和你在一起的红发女孩,是叫莉莉……來著吧？那個和你在一起的紅髮女孩,"Lili, ya namanya? Gadis berambut merah yang selalu bersamamu itu."
+,,,,,,
+Text/282/text,It's alright… accepting the desires of men like you is part of a sister's duty too.,いいですよ……お兄さんみたいな人の欲を受け止めるのも、シスターの務めですから,괜찮아요…… 오빠 같은 사람의 욕망을 받아주는 것도 수녀의 역할이니까요.,没关系哦……接受像哥哥这种人的欲望，也是修女职责的一部分呢,沒關係喔……接受像哥哥這種人的欲望，也是修女職責的一部分呢,Tidak apa-apa menerima hasrat pria sepertimu juga merupakan bagian dari tugas seorang biarawati.
+Text/309/text,No. I don't understand it myself either…,知らない。わたしにもわからない……,몰라. 나도 잘 모르겠어……,不知道。我自己也不明白……,不知道。我自己也不明白……,Tidak. Aku sendiri juga tidak memahaminya
+Text/2db/text,…This presence.,……この気配,……이 기척.,……这股气息,……這股氣息,Aura kehadiran ini.
+,,,,,,
+Text/1a6/text,Don't get the wrong idea. We're only cooperating because our interests happen to align.,勘違いしないでよね。私たちは、ただ利害一致しただけの協力関係よ,착각하지 마. 우리는 이해관계가 맞아서 협력하고 있을 뿐이야.,别误会了。我们只是因为利害一致，才暂时合作而已,別誤會了。我們只是因為利害一致，才暫時合作而已,Jangan salah paham. Kita bekerja sama semata-mata karena kepentingan kita kebetulan sejalan.
+,,,,,,
+,,,,,,
+Choice/184/text,Thank you… but why would you go this far for me…?,ありがとう……でも、どうしてここまで……,고마워요…… 그런데 왜 여기까지 해 주는 거냐고요……?,谢谢你……可是，为什么你愿意做到这种地步……,謝謝你……可是，為什麼你願意做到這種地步……,Terima kasih tapi kenapa kau mau sejauh ini demi aku?
+,,,,,,
+,,,,,,
+Choice/f8/text,"For now, let's get somewhere safe first.",ひとまず、落ち着けるところまで行こう,우선은 진정할 수 있는 곳으로 가자.,总之，先去一个能安心下来的地方吧,總之，先去一個能安心下來的地方吧,"Untuk sekarang, mari kita cari tempat yang aman dulu."
+Text/271/text,"You're sharper than I expected, mister.",お兄さん、意外と鋭いんだね,"오빠, 생각보다 날카롭네요.",哥哥意外地敏锐呢,哥哥意外地敏銳呢,"Anda lebih tajam dari yang saya kira, Tuan."
+Text/2aa/text,"…Alright, it's ready. Here you go.",……はい、できましたよ。これをどうぞ,"……네, 다 됐어요. 여기 드릴게요.",……好了，完成了哦。请用这个吧,……好了，完成了喔。請用這個吧,"Baiklah, sudah siap. Ini dia."
+Text/211/text,"It's just… whenever you come back sometimes, I can faintly smell disturbed magic coming from your body, Rudo…",ただ……たまに戻ってくるとき、ルドの体から微かに乱れた魔力の匂いがして……,그냥…… 가끔 돌아올 때마다 루드 몸에서 희미하게 흐트러진 마력 냄새가 나서……,只是……你偶尔回来时，路德身上总会带着一股微微紊乱的魔力气息……,只是……你偶爾回來時，路德身上總會帶著一股微微紊亂的魔力氣息……,"Hanya saja setiap kali kau kembali terkadang, aku samar-samar mencium bau sihir yang bergejolak dari tubuhmu, Rudo"
+,,,,,,
+Text/181/text,"Alright, understood. Then let's head to the room.",はい、わかりました。じゃ、部屋に行きましょう,"네, 알겠어요. 그럼 방으로 가요.",嗯，我明白了。那就去房间吧,嗯，我明白了。那就去房間吧,"Baiklah, dimengerti. Kalau begitu ayo kita ke kamar."
+,,,,,,
+,,,,,,
+Text/2c5/text,"Right now, increasing your strength is the top priority… isn't it?",今は力を高めることが最優先……そうだろう？,지금 가장 중요한 건 힘을 키우는 것…… 그렇지?,现在最优先的事情，就是继续增强力量……对吧？,現在最優先的事情，就是繼續增強力量……對吧？,"Saat ini, meningkatkan kekuatanmu adalah prioritas utama bukan?"
+Text/12c/text,"By performing a ritual passed down through the Church, it's possible to transfer it into your body.",聖教に伝わる儀式を行えば、それをお兄さんの体に移すことができるんです,"성교에 전해 내려오는 의식을 행하면, 그 힘을 오빠 몸으로 옮길 수 있답니다.",只要进行圣教流传下来的仪式，就能将它转移到哥哥体内,只要進行聖教流傳下來的儀式，就能將它轉移到哥哥體內,"Dengan melakukan ritual yang diwariskan turun-temurun di Gereja, kekuatan itu bisa dipindahkan ke dalam tubuhmu."
+Text/186/text,"Hehe, I'm a sister of the Church, you know? Helping people in need is only natural.",ふふっ、私は聖教のシスターですよ？困っている人を助けるのは当然です,"후훗, 저는 성교의 수녀잖아요? 곤란한 사람을 돕는 건 당연한 일이에요.",呵呵，我可是圣教的修女哦？帮助有困难的人，本来就是理所当然的事,呵呵，我可是聖教的修女喔？幫助有困難的人，本來就是理所當然的事,"Hehe, aku ini biarawati Gereja, tahu? Menolong orang yang kesulitan sudah sewajarnya."
+Text/19d/text,I can't explain it very clearly… but it feels like the magic inside my body is gradually being drained away.,あまりはっきりしないのだけど……少しずつ、体の中の魔力が抜けていっている気がする,잘 설명할 수는 없지만…… 몸 안의 마력이 조금씩 빠져나가고 있는 느낌이 들어.,虽然说不太清楚……但我总觉得，体内的魔力正在一点点流失,雖然說不太清楚……但我總覺得，體內的魔力正在一點點流失,Aku tidak bisa menjelaskannya dengan jelas tapi rasanya sihir di dalam tubuhku perlahan-lahan terus terkuras.
+Text/1b7/text,"…I see. Rudo, huh. I'll remember that.",……そう。ルド、ね。覚えておくわ,……그렇구나. 루드라고 하는구나. 기억해 둘게.,……这样啊，路德吗。我记住了,……這樣啊，路德嗎。我記住了,"Begitu ya. Rudo, ya. Akan kuingat."
+Text/290/text,"…Hey, mister. Can I ask you one thing?",……ねぇ、お兄さん。一つ聞いてもいいですか？,"……있죠, 오빠. 하나만 물어봐도 될까요?",……呐，哥哥。我能问你一个问题吗？,……吶，哥哥。我能問你一個問題嗎？,"Hei, Tuan. Bolehkah aku bertanya satu hal?"
+Text/ed/text,(It feels like… a power has taken root deep within my body.),（体の奥に……力が宿ったような……）,(몸 깊숙한 곳에…… 힘이 깃든 듯한 느낌이 들어),（身体深处……有种力量寄宿其中的感觉）,（身體深處……有種力量寄宿其中的感覺）,(Rasanya seperti suatu kekuatan telah berakar jauh di dalam tubuhku.)
+Text/248/text,That ability you used in the battle earlier…,さっきの戦いに使ったその能力……,아까 전투에서 사용한 그 능력……,刚才战斗时使用的那个能力……,剛才戰鬥時使用的那個能力……,Kemampuan yang kau gunakan dalam pertarungan tadi
+Text/23e/text,I want you to see me properly as a woman…,ちゃんと、私を女として見てほしい……,"제대로, 여자로서 대해 줬으면 해……",我希望你能好好把我当成一个女人来看待……,我希望你能好好把我當成一個女人來看待……,Aku ingin kau melihatku dengan sungguh-sungguh sebagai seorang wanita
+Text/20d/text,"Let's go to your room, mister.",お兄さんの部屋に行きましょう,오빠 방으로 가요.,去哥哥的房间吧,去哥哥的房間吧,"Ayo ke kamar Anda, Tuan."
+Text/2c2/text,I have absolutely no interest in watching you touch women and make them moan.,君が女に触れて喘がせてる姿なんて、全然興味ないから,"네가 여자들을 만지고 신음하게 만드는 모습 따위, 전혀 관심 없으니까.",你和女人亲热、让她们娇喘的样子，我根本没兴趣看,你和女人親熱、讓她們嬌喘的樣子，我根本沒興趣看,Aku sama sekali tidak tertarik melihatmu menyentuh para wanita dan membuat mereka mendesah.
+Text/fa/text,"…Alright, I'll go with you.",……わかった、一緒に行くわ,"……알겠어, 같이 갈게.",……好，我跟你一起走,……好，我跟你一起走,"Baiklah, aku akan ikut denganmu."
+Text/216/text,Hmph. You seem awfully concerned about her.,ふん。ずいぶん彼女のことを気にかけているようだな,흥. 꽤 신경 쓰고 있는 모양이네.,哼。你似乎很在意她啊,哼。你似乎很在意她啊,Hmph. Kau kelihatan khawatir sekali padanya.
+Text/234/text,My eyes are special… I can see through many things. Including your ability.,私の目は特殊なの……様々なものを見通せる。あなたのその能力も含めて、ね,내 눈은 특별해…… 여러 가지를 꿰뚫어 볼 수 있어. 네 그 능력도 포함해서 말이야.,我的眼睛很特殊……能够看穿很多东西。包括你的那个能力，也是一样,我的眼睛很特殊……能夠看穿很多東西。包括你的那個能力，也是一样,Mataku ini istimewa aku bisa melihat menembus banyak hal. Termasuk kemampuanmu.
+Text/117/text,"Noa, the Traveler I mentioned before is this guy right here.",ノア、前に話した渡り人ってのは、こいつのことだよ,"노아, 전에 이야기했던 건너온 자가 바로 이 녀석이야.",诺亚，我之前提到过的那个外来者，就是这家伙,諾亞，我之前提到過的那個渡行者，就是這傢伙,"Noa, Pengembara yang kuceritakan sebelumnya adalah pria ini."
+Text/28d/text,Before I realized it… I had started genuinely caring about you too…,気づいたら、私……本気でお兄さんのこと、気にするようになってて……,정신 차리고 보니까…… 저도 진심으로 오빠를 신경 쓰게 되어 있었고……,等我回过神的时候……我也已经开始认真在意哥哥了……,等我回過神的時候……我也已經開始認真在意哥哥了……,Tanpa kusadari aku pun mulai benar-benar menyayangimu
+Text/27c/text,That's why you can't refuse me…,だから、お兄さんは私を拒めない……,그러니까 오빠는 저를 거부할 수 없는 거예요……,所以，哥哥是没办法拒绝我的……,所以，哥哥是沒辦法拒絕我的……,Itulah sebabnya kau tidak bisa menolakku
+Text/25e/text,"…This body…? Oh… right, I remember now.",……この体は？……そっか……そうだわ,"……이 몸은?…… 아, 그렇구나……",……这个身体是？……对了……原来如此,……這個身體是？……對了……原來如此,"Tubuh ini? Oh benar, aku ingat sekarang."
+Choice/15a/text,Looks like Lili saved me again…,また、リリに助けられたな……,또 리리에게 도움받았네……,又被莉莉救了啊……,又被莉莉救了啊……,Sepertinya Lili menyelamatkanku lagi
+Text/107/text,"How about this ""Glock""?",そうだね……この「グロック」なんてどう？,이 「글록」은 어때?,这个「格洛克」怎么样？,這個「格洛克」怎麼樣？,"Bagaimana dengan ""Glock"" ini?"
+Text/2d2/text,"I'd open a shop somewhere, and once I got tired of the place, I'd move on to the next… over and over again.",どこかで店を開いて、飽きたら次の土地へ……その繰り返し,"어딘가에 가게를 열고, 질리면 다음 땅으로 떠나고…… 그걸 반복했지.",在某个地方开店，待腻了就换去下一个地方……不断重复着这样的生活,在某個地方開店，待膩了就換去下一個地方……不斷重複著這樣的生活,"Aku membuka toko di suatu tempat, dan begitu bosan dengan tempat itu, aku pindah ke tempat berikutnya terus-menerus seperti itu."
+Text/f1/text,Who… are you?,あなたは……誰？,너는…… 누구야?,你是……谁？,你是……誰？,Siapa kau?
+Text/29c/text,Everything about the way I acted until now was fake. It was all an act.,今までの私の態度は、全部嘘。演技だったってこと,지금까지의 내 태도는 전부 거짓이었어. 연기였다고.,我之前那些态度，全都是假的。只是演技而已,我之前那些態度，全都是假的。只是演技而已,Semua sikapku sampai sekarang hanyalah kepalsuan. Semuanya cuma sandiwara.
+Text/154/text,"In any case, our interests align for now.",ともあれ、いまは利害が一致しているから,어쨌든 지금은 이해관계가 일치하니까.,总之，既然现在我们的目的相同,總之，既然現在我們的目的相同,"Bagaimanapun juga, kepentingan kita sejalan untuk saat ini."
+Text/14b/text,…Huh?,……はぁ？,……하아?,……哈啊？,……哈啊？,Hah?
+Text/152/text,"Still… it's true that no one other than me could have told you the name ""Lili.""",ただ……「リリ」という名前を教えたのが、わたし以外にあり得ないのも事実ね,하지만…… 「리리」라는 이름을 알려줄 수 있는 사람이 나 말고는 없다는 것도 사실이네.,不过……「莉莉」这个名字，不可能是除了我之外的人告诉你的，这也是事实,不過……「莉莉」這個名字，不可能是除了我之外的人告訴你的，這也是事實,"Tetap saja memang benar tidak ada orang lain selain aku yang bisa memberitahumu nama ""Lili""."
+Text/114/text,Huh? Who's that? A friend of Sui-chan's?,え？だれ？スイちゃんの知り合い？,어? 누구야? 스이쨩 아는 사람이야?,诶？是谁呀？是小翠认识的人吗？,誒？是誰呀？是小翠認識的人嗎？,Hah? Siapa itu? Temannya Sui-chan?
+Text/136/text,Huh…? That's strange. There's no reaction…,あれっ……？おかしいですね。反応がありません……,어라……? 이상하네요. 반응이 없어요……,咦……？奇怪了。没有反应……,咦……？奇怪了。沒有反應……,Hah? Aneh sekali. Tidak ada reaksi sama sekali
+Text/1b0/text,"And the more I like something, the more she wants to get her hands on it.",私が気に入ったものほど手に入れようとする,게다가 내가 마음에 들어 하는 것일수록 더 손에 넣으려고 하고.,而且，越是我喜欢的东西，她就越想弄到手,而且，越是我喜歡的東西，她就越想弄到手,"Dan semakin aku menyukai sesuatu, semakin besar pula keinginannya untuk merebutnya."
+Text/f2/text,How do you know my name?,どうしてわたしの名前を知っているの？,왜 내 이름을 알고 있는 거야?,为什么你会知道我的名字？,為什麼你會知道我的名字？,Bagaimana kau bisa tahu namaku?
+Text/1d6/text,"…But you know… in truth, she too is a being bound by the curse of the Church.",……でもね……本当は、彼女も聖教の呪いに縛られた存在,……하지만 말이야…… 사실 그녀 역시 성교의 저주에 속박된 존재야.,……不过呢……其实，她也是被圣教的诅咒束缚着的存在,……不過呢……其實，她也是被聖教的詛咒束縛著的存在,"Tapi asal kau tahu sejatinya, dia juga makhluk yang terikat oleh kutukan Gereja."
+,,,,,,
+Text/2fb/text,But more importantly than that right now…,でも、今はそんなことより……,하지만 지금은 그런 것보다……,不过，现在比起那些事……,不過，現在比起那些事……,Tapi yang lebih penting dari itu sekarang
+Text/1c4/text,…That pendant on your chest is beautiful.,……その胸のペンダント、きれいね,"……그 가슴의 펜던트, 예쁘네.",……你胸前的吊坠，很漂亮呢,……你胸前的吊墜，很漂亮呢,Liontin di dadamu itu indah sekali.
+Text/21e/text,"But it's not like she ever got in your way, right?",別に、君の邪魔をしたわけじゃないだろう？,하지만 딱히 너희를 방해한 적은 없잖아?,她也没妨碍过你们吧？,她也沒妨礙過你們吧？,"Tapi dia tidak pernah menghalangimu, kan?"
+Text/269/text,That's fine. Let's go.,いいですよ。行きましょう,좋아요. 가죠.,可以哦。走吧,可以喔。走吧,Tidak masalah. Ayo berangkat.
+Text/296/text,"I love you too, mister!",私もお兄さん、大好きです！,저도 오빠 정말 좋아해요!,我也最喜欢哥哥了！,我也最喜歡哥哥了！,"Aku juga mencintaimu, Tuan!"
+Text/13b/text,Life force is transmitted through the flow of magic into the body… this is a problem.,生命力は、魔力の流れを通じて体に伝わるものですから……困りました,생명력은 마력의 흐름을 통해 몸으로 전달되는 것이니까요…… 곤란하네요.,生命力，是通过魔力的流动传递到身体里的……这下麻烦了,生命力，是透過魔力的流動傳遞到身體裡的……這下麻煩了,Daya hidup disalurkan melalui aliran sihir ke dalam tubuh ini masalah.
+Text/192/text,More importantly… you're a rather unusual person.,それより……あなた、少し変わった人ね,그보다…… 너는 조금 특이한 사람이네.,比起那个……你是个有些特别的人呢,比起那個……你是個有些特別的人呢,Yang lebih penting kau orang yang cukup tidak biasa.
+Text/21a/text,She's an inspector dispatched by the Church.,彼女は聖教から派遣された監理官だよ,걔는 성교에서 파견된 감리관이야.,她是圣教派遣来的监理官哦,她是聖教派遣來的監理官喔,Dia adalah inspektur yang diutus oleh Gereja.
+Text/27b/text,"You're using me because you want power too, aren't you?",私を利用して、力を得ようとしてるでしょう？,오빠도 저를 이용해서 힘을 얻으려고 하는 거잖아요?,哥哥不也是在利用我，想得到力量吗？,哥哥不也是在利用我，想得到力量嗎？,"Kau memanfaatkanku karena kau juga menginginkan kekuatan, bukan?"
+Text/1c5/text,Is that from your world too?,それも、あなたの世界のもの？,그것도 네 세계의 물건이야?,那个也是你原来世界的东西吗？,那個也是你原來世界的東西嗎？,Apakah benda itu juga berasal dari duniamu?
+Text/28e/text,So my feelings… aren't fake either.,だから、私の気持ちも、偽りじゃありませんよ,그러니까 제 마음도…… 거짓은 아니에요.,所以，我的心情……也并不是假的哦,所以，我的心情……也並不是假的喔,Jadi perasaanku juga bukan kepalsuan.
+Text/2c6/text,"Rudo, you once said you wanted my power too, didn't you?",ルドは、前に私の力も欲しいと言っていたよね？,"루드, 전에 내 힘도 원한다고 했었지?",路德，你之前不是说过，也想得到我的力量吗？,路德，你之前不是說過，也想得到我的力量嗎？,"Rudo, kau dulu pernah bilang menginginkan kekuatanku juga, bukan?"
+Text/204/text,"No, it's not something that simple.",いや、そういう単純な話じゃない,"아니, 그렇게 단순한 이야기는 아니야.",不，事情没那么简单,不，事情沒那麼簡單,"Tidak, bukan sesederhana itu."
+Text/2b6/text,You could at least act a little sad about it.,少しくらい寂しいって思ってくれてもいいのに,조금쯤은 아쉽다고 생각해 줘도 되잖아.,你稍微表现得舍不得一点也可以吧,你稍微表現得捨不得一點也可以吧,Setidaknya berpura-puralah sedikit sedih tentang hal itu.
+,,,,,,
+,,,,,,
+Text/183/text,"…With this, the life force inside the ""Heart Container"" should have properly flowed into your body.",……これで「心の器」の生命力は、お兄さんにちゃんと流れ込んだはずです,……이걸로 「하트 컨테이너」의 생명력은 오빠에게 제대로 흘러들어갔을 거예요.,……这样一来，「心形容器」中的生命力，应该已经顺利流入哥哥体内了,……這樣一來，「心形容器」中的生命力，應該已經順利流入哥哥體內了,"Dengan ini, daya hidup di dalam ""Wadah Hati"" seharusnya sudah mengalir masuk ke tubuhmu dengan baik."
+Text/1d4/text,"Of course, the current Valkyrie… is incredibly strong as well.",もちろん、今世の戦乙女も……すごく強いわよ？,물론 지금 세대의 발키리도…… 엄청 강해.,当然，这一代的女武神……也同样非常强哦？,當然，這一代的女武神……也同樣非常強喔？,"Tentu saja, Valkyrie yang sekarang juga luar biasa kuat."
+Text/2a2/text,"Ah, mister. Are you here to recover?",あっ、お兄さん。回復ですか？,"앗, 오빠. 회복하러 오신 건가요?",啊，哥哥。是来恢复体力的吗？,啊，哥哥。是來恢復體力的嗎？,"Ah, Tuan. Apakah Anda ke sini untuk memulihkan diri?"
+Text/284/text,"Ugh… you were way too rough, mister… it hurt…",うぅ……お兄さん、激しすぎ……痛かったです……,우으…… 오빠 너무 격했어요…… 아팠다구요……,呜……哥哥太激烈了……好痛……,嗚……哥哥太激烈了……好痛……,"Ugh Anda kasar sekali tadi, Tuan sakit tahu"
+,,,,,,
+Text/227/text,Why are you staying with her?,どうして一緒にいるの？,왜 그녀와 함께 있는 거야?,你为什么会和她在一起？,你為什麼會和她在一起？,Kenapa kau terus bersamanya?
+Text/15f/text,I see. She sounds troublesome. That's a problem…,なるほど、厄介そうね。困ったわね……,"그렇구나, 꽤 까다로워 보이네. 곤란하네……",原来如此，听起来很棘手呢。麻烦了啊……,原來如此，聽起來很棘手呢。麻煩了啊……,Begitu ya. Kedengarannya dia merepotkan. Itu masalah
+Text/f4/text,……,……,……,……,……,
+Text/171/text,That's quite an unusual power.,ずいぶんと特殊な力だね,상당히 특이한 힘이네.,还真是相当特殊的力量呢,還真是相當特殊的力量呢,Kekuatan yang sungguh tidak biasa.
+Text/10c/text,"Also, do you happen to sell clothes?",それと、服は扱っているかしら,"그리고, 옷도 취급하고 있을까?",还有，这里有卖衣服吗？,還有，這裡有賣衣服嗎？,"Ngomong-ngomong, apakah kau juga menjual pakaian?"
+Choice/1ce/text,What exactly are the Valkyries?,戦乙女ってどんな存在？,발키리라는 건 어떤 존재지?,女武神到底是什么样的存在？,女武神到底是什麼樣的存在？,Sebenarnya apa itu Valkyrie?
+Text/210/text,It's not like I'm trying to pry or anything.,別に、詮索するつもりはないけど,딱히 캐묻고 싶은 건 아니지만.,我倒也不是想追问你,我倒也不是想追問你,Bukannya aku berniat ikut campur atau semacamnya.
+Text/1ae/text,That's why I told you to be careful around her.,本当に、彼女には気をつけることだね,그러니까 내가 조심하라고 했잖아.,所以我才说，最好还是小心她一点,所以我才說，最好還是小心她一點,Makanya sudah kubilang agar kau berhati-hati di dekatnya.
+,,,,,,
+Text/255/text,"…So in the end, we really have to do it, don't we?",……やっぱり、しないとダメなんだよね？,……결국은 해야만 하는 거네?,……果然，还是必须做才行吧？,……果然，還是必須做才行吧？,"Jadi pada akhirnya, kita memang harus melakukannya, ya?"
+Text/2e8/text,Anyway… this is my loss. You defeated the Valkyrie… you should leave this place now.,とにかく……私の負けよ。あなたたちは戦乙女に勝った……ここから出ていくといいわ,어쨌든…… 내 패배야. 너희는 발키리를 이겼어…… 이제 여기서 나가.,总之……是我输了。你们已经战胜了女武神……离开这里吧,總之……是我輸了。你們已經戰勝了女武神……離開這裡吧,Bagaimanapun ini kekalahanku. Kau sudah mengalahkan Valkyrie sekarang sebaiknya kau tinggalkan tempat ini.
+Choice/2f6/text,"What do you mean, you have no intention of leaving this place?",ここから出るつもりはないってどういうことだ？,여기서 나갈 생각이 없다는 건 무슨 뜻이야?,你说不打算离开这里，到底是什么意思？,你說不打算離開這裡，到底是什麼意思？,Apa maksudmu tidak berniat meninggalkan tempat ini?
+,,,,,,
+Text/20b/text,"You brought another ""Heart Container"" again.",また「心の器」を持ってきたんですね,또 「하트 컨테이너」를 가져오셨네요.,又带「心形容器」来了呢,又帶「心形容器」來了呢,"Kau membawa ""Wadah Hati"" lagi."
+,,,,,,
+Text/19f/text,"Well, it's not serious enough to cause problems right away… so it's probably nothing major.",まぁ、でも今すぐどうこうなるほどじゃないし……大したことではないわ,"뭐, 당장 어떻게 될 정도는 아니니까…… 그렇게 큰 문제는 아닐 거야.",不过，现在还没严重到会立刻出问题……应该不是什么大事,不過，現在還沒嚴重到會立刻出問題……應該不是什麼大事,"Yah, ini belum cukup parah untuk langsung menimbulkan masalah jadi mungkin bukan hal besar."
+,,,,,,
+Text/228/text,I see… so basically… you're following the guidance of some mysterious voice.,なるほどね……つまり……あなたは謎の声の指示を受けて,그렇구나…… 그러니까…… 너는 수수께끼 같은 목소리의 지시를 받고.,原来如此……也就是说……你接受了神秘声音的指引,原來如此……也就是說……你接受了神秘聲音的指引,Begitu ya jadi intinya kau mengikuti tuntunan dari semacam suara misterius.
+Text/20f/text,Where have you been?,どこに行ってたの？,어디 갔다 온 거야?,你跑去哪里了？,你跑去哪裡了？,Dari mana saja kau?
+Text/27f/text,"Then what if… just for today, I said I'd let you finish inside me?",じゃあ、もし……今日だけは特別に、私の中で出してもいいですよ、って言ったら？,그럼 만약…… 오늘만 특별히 제 안에 싸도 된다고 하면요?,那如果……我说今天可以特别允许哥哥射在里面呢？,那如果……我說今天可以特別允許哥哥射在裡面呢？,"Kalau begitu bagaimana jika khusus hari ini saja, kubiarkan kau keluar di dalamku?"
+Text/30f/text,But at the very least… I want you to leave this prison and live out there in the outside world.,でも、せめて……あなたにはこの牢獄を出て、外の世界で生きてほしい,하지만 적어도…… 너만큼은 이 감옥을 나가서 바깥세상에서 살아가 줬으면 해.,可是至少……我希望你能够离开这座牢狱，在外面的世界活下去,可是至少……我希望你能夠離開這座牢獄，在外面的世界活下去,Tapi setidaknya aku ingin kau meninggalkan penjara ini dan hidup bebas di dunia luar sana.
+Text/172/text,"As far as I know, I've never seen an ability like that, nor has it ever been recorded in any document. Aside from you, of course.",私が知る限り、そんな能力は見たこともないし、どの文献にも記されていない。君以外にはね,"적어도 내가 아는 한, 그런 능력은 본 적도 없고 어떤 문헌에도 기록되어 있지 않아. 너를 제외하면 말이지.",至少据我所知，从未见过这样的能力，任何文献里也没有记载过。除了你之外,至少據我所知，從未見過這樣的能力，任何文獻裡也沒有記載過。除了你之外,"Setahuku, aku belum pernah melihat kemampuan seperti itu, dan tidak pernah tercatat di dokumen mana pun. Selain dirimu, tentu saja."
+Text/1e2/text,"She said, ""Please use this in emergencies""",「緊急時に使ってください」とのことだ,「긴급할 때 사용해 주세요」라고 하더군.,她说「紧急时请使用」,她說「緊急時請使用」,"Dia berpesan, ""Tolong gunakan ini dalam keadaan darurat"""
+Text/17d/text,"In an old document from the Church, I found a ritual described as ""temporarily sharing magic circuits""",聖教の古い文献に「魔力回路を一時的に共有する」という儀式の記載がありました,성교의 오래된 문헌에서 「마력 회로를 일시적으로 공유한다」는 의식에 대한 기록을 발견했어요.,我在圣教的古老文献里，发现了「暂时共享魔力回路」的仪式记载,我在聖教的古老文獻裡，發現了「暫時共享魔力回路」的儀式記載,"Dalam dokumen kuno milik Gereja, aku menemukan ritual yang disebut ""berbagi sirkuit sihir untuk sementara"""
+Text/1f8/text,"You want to ask about her magic seal, don't you?",聞きたいのは、彼女の魔力封印のことかい？,묻고 싶은 건 그녀의 마력 봉인에 대한 거겠지?,你想问的，是她的魔力封印吗？,你想問的，是她的魔力封印嗎？,"Kau ingin bertanya tentang segel sihirnya, bukan?"
+Text/1d1/text,"They slay demons, lead wars to victory, and uphold the kingdom's supremacy…",彼女たちは、魔族を討ち、戦を勝利に導き、王国の覇権を支え……,"그녀들은 마족을 토벌하고, 전쟁을 승리로 이끌며, 왕국의 패권을 떠받쳐 왔고……",她们讨伐魔族，引导战争走向胜利，支撑着王国的霸权……,她們討伐魔族，引導戰爭走向勝利，支撐著王國的霸權……,"Mereka menumpas iblis, memimpin perang menuju kemenangan, dan menegakkan supremasi kerajaan"
+Text/1e5/text,We've already made it to the Fourth Layer… we're halfway through this underground prison now.,もう第4層まで来たんだね……この地下牢も、もう半分,벌써 제4층까지 왔네…… 이 지하 감옥도 이제 절반 정도야.,已经到第4层了呢……这座地下牢，也已经走过一半了,已經到第4層了呢……這座地下牢，也已經走過一半了,Kita sudah mencapai Lapisan Keempat sekarang kita sudah menempuh setengah jalan di penjara bawah tanah ini.
+Text/233/text,"After all, you've already done things with other girls too, haven't you? Like that sister.",だって、他の子ともしてるんでしょう？あのシスターとか,다른 여자애들과도 했잖아? 그 수녀라든가.,毕竟，你不是也和别的女孩子做过了吗？像那个修女之类的,畢竟，你不是也和別的女孩子做過了嗎？像那個修女之類的,"Lagipula, kau juga sudah melakukan hal itu dengan gadis lain, bukan? Seperti biarawati itu."
+Text/275/text,"If that's what you thought, then you're completely mistaken.",そうだとしたら、全然違いますね,그렇다면 완전히 틀렸네요.,如果是那样的话，那可就完全错了呢,如果是那樣的話，那可就完全錯了呢,"Jika itu yang kau pikirkan, maka kau keliru besar."
+Text/2ee/text,We only spent a short time together… but I enjoyed it.,あなたとはほんの少しの間、過ごしただけだったけど……楽しかったの,너와는 아주 잠깐 함께했을 뿐이지만…… 즐거웠어.,虽然和你相处的时间，只有短短一点点……但我很开心,雖然和你相處的時間，只有短短一點點……但我很開心,Kita hanya menghabiskan waktu singkat bersama tapi aku menikmatinya.
+,,,,,,
+Text/16f/text,…I see.,……そっか,……그렇구나.,……这样啊,……這樣啊,Begitu ya.
+Text/2a4/text,"Please wait a moment, I'll go restock some in the back.",ちょっと待っててくださいね、裏で補充してきます,잠깐만 기다려 주세요. 뒤에서 보충해 올게요.,请稍等一下哦，我去后面补充一点回来,請稍等一下喔，我去後面補充一點回來,"Mohon tunggu sebentar, saya akan mengambil stok baru di belakang."
+Text/288/text,I've reflected on it.,私、反省しました,저 반성했어요.,我已经反省了,我已經反省了,Aku sudah merenungkannya.
+Text/25d/text,My head hurts… it feels like it's going to split apart…,頭が……痛くて割れちゃいそう……,머리가…… 아파서 깨질 것 같아……,头好痛……像是快要裂开了一样……,頭好痛……像是快要裂開了一樣……,Kepalaku sakit rasanya seperti mau terbelah
+Text/2d6/text,"…Anyway, enough about me.",……さて、私の話はこの辺にしよう,"……자, 내 이야기는 이쯤에서 끝내자.",……好了，我的事就说到这里吧,……好了，我的事就說到這裡吧,"Pokoknya, cukup bicara tentang diriku."
+Text/2b7/text,"…Honestly, you're such an insensitive man.",……ほんと、デリカシーのない男,……정말 눈치 없는 남자네.,……真是个没有情调的男人,……真是個沒有情調的男人,"Sungguh, kau pria yang tidak peka sekali."
+Text/105/text,"A weapon shop. I deal in all kinds of weapons, so feel free to look around if you need anything.",武器屋だよ。様々な武器を扱っているから、必要なら見ていくといい,"무기점이야. 여러 가지 무기를 취급하고 있으니, 필요하면 둘러봐도 좋아.",是武器店。我这里经营各种各样的武器，有需要的话可以看看,是武器店。我這裡經營各式各樣的武器，有需要的話可以看看,"Toko senjata. Aku menjual berbagai jenis senjata, jadi silakan lihat-lihat jika kau membutuhkan sesuatu."
+Text/1b1/text,"She probably has all sorts of misunderstandings about the relationship between you and me, too.",たぶん、君と私との関係も、いろいろ誤解しているんだと思う,아마 너와 나의 관계도 이것저것 오해하고 있는 것 같아.,大概，她也误会了你和我之间的关系吧,大概，她也誤會了你和我之間的關係吧,Dia pasti punya berbagai macam salah paham tentang hubungan antara kau dan aku juga.
+Choice/f7/text,I'll explain the details later…,詳しいことはあとで話すから……,자세한 이야기는 나중에 할게……,详细的事情之后再说……,詳細的事情之後再說……,Detailnya akan kujelaskan nanti
+Text/1bc/text,Would you tell me more about it?,もっと聞かせてくれる？,좀 더 들려줄래?,能再多告诉我一些吗？,能再多告訴我一些嗎？,Maukah kau menceritakannya lebih banyak padaku?
+,,,,,,
+Text/2af/text,"…Rudo, bringing me out of here is your ""mission,"" isn't it?",……ルドは、わたしを外に連れ出すのが「使命」なのよね？,"……루드, 네가 나를 밖으로 데리고 나가는 게 「사명」인 거지?",……路德，你带我离开这里，是你的「使命」吧？,……路德，你帶我離開這裡，是你的「使命」吧？,"Rudo, membawaku keluar dari sini adalah ""misi""-mu, bukan?"
+,,,,,,
+,,,,,,
+Choice/23b/text,That's not it…,そんなことは……,그런 건 아니야……,没有那回事……,沒有那回事……,Bukan begitu
+,,,,,,
+Text/2c8/text,"That was only a hypothesis… whether it's true or not, we won't know unless we try.",あれは、あくまで推測……本当にそうなのかは、してみないとわからない,그건 어디까지나 추측일 뿐이야…… 정말 그런지는 직접 해 보기 전까진 몰라.,但那终究只是推测……到底是不是那样，不试试看也不知道,但那終究只是推測……到底是不是那樣，不試試看也不知道,"Itu baru sekadar hipotesis benar atau tidaknya, kita tidak akan tahu kalau tidak dicoba."
+Text/2a5/text,"(Come to think of it, how exactly is holy water made?)",（そういえば、聖水ってどうやって作ってるんだろう）,(그러고 보니 성수는 어떻게 만드는 걸까?),（说起来，圣水到底是怎么制作的？）,（說起來，聖水到底是怎麼製作的？）,"(Kalau dipikir-pikir, bagaimana sebenarnya air suci dibuat?)"
+Text/170/text,"By having sex with the opposite sex, you can copy their abilities… is that it?",異性と交わることで、相手の能力を複製する……か,"이성과 관계를 맺음으로써, 상대의 능력을 복제한다…… 인가.",通过与异性交合，复制对方的能力……吗,透過與異性交合，複製對方的能力……嗎,"Dengan berhubungan intim dengan lawan jenis, kau bisa menyalin kemampuan mereka begitu maksudnya?"
+Choice/30c/text,Then what was the point of that battle just now?,じゃあ、今の戦いはなんだったんだ,그럼 방금 전의 싸움은 뭐였던 거야.,那刚才的战斗，算什么？,那剛才的戰鬥，算什麼？,Lalu apa gunanya pertarungan barusan?
+Text/1e6/text,"…Hey, Rudo. Am I really… not holding you back?",……ねぇ、ルド。わたし、本当に……足を引っ張ってない？,"……있지, 루드. 나 정말…… 발목 잡고 있는 건 아니지?",……呐，路德。我真的……没有拖你的后腿吗？,……吶，路德。我真的……沒有拖你的後腿嗎？,"Hei, Rudo. Apa aku benar-benar tidak menghambatmu?"
+Text/31a/text,I… will never give up.,俺は……絶対に諦めない,나는…… 절대 포기하지 않아.,我……绝对不会放弃,我……絕對不會放棄,Aku tidak akan pernah menyerah.
+Text/115/text,"This is your first time meeting, isn't it?",君たちは初対面だったね,너희는 초면이었지.,你们还是第一次见面吧,你們還是第一次見面吧,"Ini pertama kalinya kalian bertemu, bukan?"
+Text/29b/text,…You still don't get it?,……まだわかんないの？,……아직도 모르겠어?,……你还没明白吗？,……你還沒明白嗎？,Kau masih belum mengerti juga?
+,,,,,,
+Text/14c/text,"So you're saying that you suddenly appeared in this underground prison from another world, and found me after I'd lost my memory?",つまり、あなたは、別の世界から突然この地下牢に現れて、記憶を失ったわたしを見つけた、と,"그러니까, 너는 다른 세계에서 갑자기 이 지하 감옥에 나타났고, 기억을 잃은 나를 발견했다는 거지?",也就是说，你是从另一个世界突然出现在这座地下牢里，然后发现了失去记忆的我，是吗,也就是說，你是從另一個世界突然出現在這座地下牢裡，然後發現了失去記憶的我，是嗎,"Jadi maksudmu kau tiba-tiba muncul di penjara bawah tanah ini dari dunia lain, lalu menemukanku setelah aku kehilangan ingatan?"
+Text/175/text,"Unfortunately though… in this underground prison, there aren't many options when it comes to partners… namely, women.",ただ、残念なことに……この地下牢では、相手の……異性の選択肢はあまり多くないぞ,하지만 아쉽게도…… 이 지하 감옥에서는 상대…… 즉 이성의 선택지가 그리 많지 않아.,不过，很遗憾……在这座地下牢里，对象……也就是异性的选择并不多哦,不過，很遺憾……在這座地下牢裡，對象……也就是異性的選擇並不多喔,"Sayangnya di penjara bawah tanah ini, tidak banyak pilihan jika menyangkut pasangan maksudku, wanita."
+,,,,,,
+Text/1c1/text,"But it's only a dream. No matter how I think about it, it could never happen.",でも、ただの夢よ。どう考えても無理だもの,하지만 그냥 꿈일 뿐이야. 아무리 생각해도 불가능하니까.,不过，也只是做梦罢了。怎么想都不可能实现,不過，也只是做夢罷了。怎麼想都不可能實現,"Tapi itu hanyalah mimpi. Sebanyak apa pun kupikirkan, hal itu tidak akan pernah terwujud."
+,,,,,,
+Text/277/text,"Sui-chan always acts like she doesn't care about anything, right?",スイちゃんって、いつも何も気にしてないような顔してるでしょう？,스이쨩은 언제나 아무것도 신경 안 쓰는 얼굴 하고 있잖아요?,小翠她，总是一副什么都不在意的表情，对吧？,小翠她，總是一副什麼都不在意的表情，對吧？,"Sui-chan memang selalu bersikap seolah tidak peduli pada apa pun, kan?"
+Text/f3/text,"…For now, could you remove these chains for me?",……とりあえず、この鎖を外してもらえる？,……일단 이 사슬부터 풀어줄래?,……总之，可以先帮我解开这条锁链吗？,……總之，可以先幫我解開這條鎖鏈嗎？,"Untuk sekarang, bisakah kau melepaskan rantai-rantai ini dariku?"
+Text/1de/text,I hope we can meet here again sometime.,また、この場所で……会えたらいいわね,또 이곳에서…… 만날 수 있으면 좋겠어.,希望还能在这里……再次见面,希望還能在這裡……再次見面,Semoga kita bisa bertemu lagi di sini suatu saat nanti.
+Text/1a7/text,There's no way I'd entrust my body to someone in a relationship like that.,そんな関係で身体を預けるなんて、あり得ないから,그런 관계에서 몸을 맡긴다는 건 말도 안 돼.,在这种关系下，把身体交给别人什么的，根本不可能,在這種關係下，把身體交給別人什麼的，根本不可能,Mana mungkin aku menyerahkan tubuhku pada seseorang dalam hubungan seperti itu.
+Text/2fa/text,Yes. When I absorbed your magic back on the Second Layer… I remembered.,ええ。第二層でルドの魔力を吸収したとき……思い出したの,그래. 제2층에서 루드의 마력을 흡수했을 때…… 기억이 돌아왔어.,嗯。在第二层吸收了路德的魔力之后……我想起来了,嗯。在第二層吸收了路德的魔力之後……我想起來了,Ya. Saat aku menyerap sihirmu di Lapisan Kedua dulu aku teringat kembali.
+Text/23f/text,"Be gentle with me, okay?",優しく、ね,"상냥하게, 알겠지?",温柔一点哦,溫柔一點喔,"Bersikaplah lembut padaku, ya?"
+Text/108/text,…What is this?,……これは？,……이건?,……这是？,……這是？,Benda apa ini?
+,,,,,,
+Text/1ca/text,About this underground prison… I suppose I know a little.,この地下牢について、ね……少しは知ってるつもりよ,이 지하 감옥 말이야…… 어느 정도는 알고 있다고 생각해.,关于这座地下牢吗……我姑且算是知道一点吧,關於這座地下牢嗎……我姑且算是知道一點吧,Tentang penjara bawah tanah ini kurasa aku tahu sedikit.
+Text/1a1/text,A way? What kind of way?,方法？どんな？,방법? 어떤 방법인데?,方法？什么方法？,方法？什麼方法？,Sebuah cara? Cara macam apa?
+Text/303/text,I cannot leave this prison.,わたしは、この牢獄から出られない,나는 이 감옥에서 나갈 수 없어.,我没办法离开这座牢狱,我沒辦法離開這座牢獄,Aku tidak bisa meninggalkan penjara ini.
+Text/10a/text,Huh… I've never seen a weapon like this before.,へぇ……見たことのない武器ね,헤에…… 처음 보는 무기네.,诶……真是没见过的武器呢,誒……真是沒見過的武器呢,Hah aku belum pernah melihat senjata seperti ini sebelumnya.
+Choice/2bf/text,That was… unavoidable…,それは……仕方なく……,그건…… 어쩔 수 없었어……,那是……没办法的事……,那也是……沒辦法的事……,Itu tidak bisa dihindari
+Text/24c/text,All this time… you've been desperately trying to become stronger…,ずっと……強くなるために、どうにかしようとしてたんだ……,계속…… 강해지기 위해 필사적으로 노력하고 있었구나……,你一直……都在为了变强而拼命努力……,你一直……都在為了變強而拼命努力……,Selama ini kau sudah berusaha mati-matian untuk menjadi lebih kuat
+Text/1cb/text,…You're looking for an exit?,……出口を探してる？,……출구를 찾고 있는 거야?,……你在寻找出口？,……你在尋找出口？,Kau sedang mencari jalan keluar?
+Text/2d5/text,A promise I made with someone.,ある人との約束だよ,어떤 사람과의 약속 때문이야.,是和某个人的约定哦,是和某個人的約定喔,Janji yang kubuat dengan seseorang.
+Text/304/text,As long as the magic seal continues… I will remain bound to this place.,魔力封印が続く限り……わたしは、この牢獄に縛られたまま,마력 봉인이 계속되는 한…… 나는 계속 이 감옥에 묶여 있게 돼.,只要魔力封印还在继续……我就会一直被束缚在这里,只要魔力封印還在持續……我就會一直被束縛在這裡,Selama segel sihir ini masih berlangsung aku akan tetap terikat di tempat ini.
+Choice/1e9/text,You've helped me plenty.,いつも助けられている,넌 언제나 날 도와주고 있어.,你一直都在帮我,你一直都在幫我,Kau sudah sangat banyak membantuku.
+Text/29f/text,"The crying, the moaning… all of it was acting.",泣き声も喘ぎ声も含めて、全部演技よ,우는 소리도 신음 소리도 전부 연기야.,不管是哭声还是喘息声，全都是演技啦,不管是哭聲還是喘息聲，全都是演技啦,"Tangisan itu, desahan itu semuanya hanyalah akting."
+Text/118/text,"Nice to meet you. My name is Noa, and I'm a sister of the Church.",はじめまして。ノアです。聖教でシスターをしています,처음 뵙겠습니다. 노아라고 해요. 성교에서 수녀 일을 하고 있어요.,初次见面。我叫诺亚，在圣教担任修女,初次見面。我叫諾亞，在聖教擔任修女,"Senang berkenalan dengan Anda. Nama saya Noa, seorang biarawati dari Gereja."
+Text/28b/text,"Sometimes she talks to me about you… and whenever she does, she always looks a little happy.",たまにお兄さんの話を私にしてきて……そのときはいつも、ちょっと幸せそうな顔をしてるんです,가끔 오빠 이야기를 저한테 하는데…… 그럴 때마다 조금 행복해 보이는 얼굴을 해요.,她偶尔会跟我聊起哥哥……每次说那些话的时候，脸上都会露出有点幸福的表情,她偶爾會跟我聊起哥哥……每次說那些話的時候，臉上都會露出有點幸福的表情,"Terkadang dia membicarakanmu denganku dan setiap kali menceritakannya, dia selalu terlihat agak senang."
+,,,,,,
+Text/2c9/text,So… do you still want to test it?,やっぱり……試してみる？,그래서…… 역시 시험해 보고 싶어?,所以……还是想试试看吗？,所以……還是想試試看嗎？,Jadi kau masih ingin mengujinya?
+Text/20c/text,"…That's fine. If it's for you, I'll help as many times as needed.",……いいですよ。私でよければ、いくらでもお手伝いします,……괜찮아요. 저로 괜찮다면 얼마든지 도와드릴게요.,……可以哦。如果是我的话，不管多少次都会帮你的,……可以喔。如果是我的話，不管多少次都會幫你的,"Tidak apa-apa. Jika demi dirimu, aku akan membantu sebanyak apa pun yang dibutuhkan."
+Text/1c7/text,Still… I can somehow feel a warm power coming from it…,でも……なんだか温かな力を感じるわ……,그래도…… 어쩐지 따뜻한 힘이 느껴져……,不过……总觉得能从那里感受到一种温暖的力量……,不過……總覺得能從那裡感受到一種溫暖的力量……,Tetap saja entah kenapa aku bisa merasakan kekuatan hangat memancar darinya
+Text/200/text,And the only one who can interfere with that fate… is you.,そして、その運命に干渉できるのは……君だけだ,그리고 그 운명에 간섭할 수 있는 건…… 너뿐이야.,而能够干涉那个命运的人……只有你,而能夠干涉那個命運的人……只有你,Dan satu-satunya orang yang bisa mengubah takdir itu hanyalah dirimu.
+Choice/2f9/text,Lili… you… were the Demon King?,リリ……お前……魔王だったのか？,리리…… 너…… 마왕이었던 거야?,莉莉……你……是魔王吗？,莉莉……你……是魔王嗎？,Lili kau ternyata Raja Iblis?
+,,,,,,
+,,,,,,
+Choice/2e6/text,"You're one to talk, Valette… you held back on purpose too, didn't you?",ヴァレットこそ……わざと手を抜いただろ,발레트야말로…… 일부러 힘을 뺐잖아.,瓦蕾特你自己才是……故意放水了吧,瓦蕾特你自己才是……故意放水了吧,"Kau sendiri juga sama saja, Valette kau sengaja menahan diri tadi, bukan?"
+Choice/259/text,Are you alright?,大丈夫か？,괜찮아?,没事吧？,沒事吧？,Kau baik-baik saja?
+,,,,,,
+,,,,,,
+Text/110/text,If you're looking for a place to rest… you may use the room at the end of the corridor.,休める場所を探しているなら……廊下の奥の部屋を使うがいい,쉴 곳을 찾고 있다면…… 복도 안쪽 방을 사용하면 돼.,如果你们在找能休息的地方……可以使用走廊深处的房间,如果你們在找能休息的地方……可以使用走廊深處的房間,Jika kau mencari tempat beristirahat kau boleh menggunakan kamar di ujung koridor.
+Text/147/text,…You seem to know something.,……あなた、何か知っているようね,"……너, 뭔가 알고 있는 것 같네.",……你似乎知道些什么呢,……你似乎知道些什麼呢,Sepertinya kau tahu sesuatu.
+Text/17e/text,"Apparently, all you have to do is absorb a portion of the other person's magic first, then make physical contact afterward.",相手の魔力の一部を吸収して、そのあと体を接触させればいいらしいです,"상대의 마력 일부를 흡수한 뒤, 몸을 접촉시키면 된다고 해요.",似乎只要先吸收对方的一部分魔力，然后再让身体接触就可以了,似乎只要先吸收對方的一部分魔力，然後再讓身體接觸就可以了,"Kabarnya, kau cukup menyerap sebagian sihir orang lain terlebih dahulu, lalu melakukan kontak fisik setelahnya."
+Text/1ef/text,Huh? Really?,え？ほんと？,에? 정말?,诶？真的？,誒？真的？,Hah? Benarkah?
+Text/268/text,"Will we be performing the ""ritual"" again today?",今日も「儀式」……しますか？,오늘도 「의식」을 하실 건가요?,今天也要进行「仪式」吗？,今天也要進行「儀式」嗎？,"Apakah kita akan melakukan ""ritual"" itu lagi hari ini?"
+Text/310/text,"It's far better than staying trapped inside this damp underground prison, isn't it?",こんなじめじめした地下牢の中にいるよりは、ずっとましでしょ？,이런 축축한 지하 감옥에 있는 것보다는 훨씬 낫잖아?,总比继续待在这种潮湿阴暗的地下牢里，要好得多吧？,總比繼續待在這種潮濕陰暗的地下牢裡，要好得多吧？,"Itu jauh lebih baik daripada terus terkurung di dalam penjara bawah tanah yang lembap ini, bukan?"
+Text/173/text,"I suppose… we could call it the ""Body of Plunder""",そうだね……「略奪の体」とでも呼ぼうか,그래…… 「약탈의 육신」이라고 부를까.,这样啊……就叫做「掠夺之体」如何？,這樣啊……就叫做「掠奪之體」如何？,"Kurasa kita bisa menyebutnya ""Tubuh Perampas"""
+Text/1dc/text,Though I don't think you can win.,勝てるとは思えないけどね,이길 수 있을 것 같지는 않지만 말이지.,虽然我不觉得你能赢就是了,雖然我不覺得你能贏就是了,Meski aku tidak yakin kau bisa menang.
+Text/229/text,"Even though you only just met and know nothing about each other, you've already entrusted your backs to one another.",出会ったばかりで、お互いのことをなにも知らないまま、背中を預けあってるわけね,"만난 지 얼마 되지도 않았고, 서로에 대해 아무것도 모르는 채 등을 맡기고 있다는 거네.",明明才刚认识，彼此什么都不了解，却已经把后背交给了对方呢,明明才剛認識，彼此什麼都不了解，卻已經把後背交給了對方呢,"Padahal kalian baru saja bertemu dan tidak tahu apa-apa tentang satu sama lain, tapi kalian sudah saling memercayakan punggung masing-masing."
+Choice/18e/text,Who are you supposed to be?,お前こそ、何者だ,너야말로 누구지.,你才是，什么人,你才是，什麼人,Sebenarnya kau ini siapa?
+,,,,,,
+,,,,,,
+Text/2b0/text,"If you fulfill that mission, you'll be able to return to your original world…",使命を果たせば、元の世界に帰れる……,그 사명을 이루면 원래 세계로 돌아갈 수 있고……,只要完成使命，就能回到原来的世界……,只要完成使命，就能回到原來的世界……,"Jika kau menuntaskan misi itu, kau akan bisa kembali ke duniamu semula"
+Text/199/text,That battle earlier… was really dangerous.,さっきの戦い……本当に危なかったわ,아까 전투…… 정말 위험했어.,刚才那场战斗……真的很危险,剛才那場戰鬥……真的很危險,Pertarungan tadi benar-benar berbahaya.
+,,,,,,
+Text/272/text,Then let me ask you something in return…,じゃあ逆に聞きますけど……,그럼 반대로 물어볼게요……,那我反过来问你吧……,那我反過來問你吧……,Kalau begitu izinkan aku bertanya balik padamu
+Text/1a2/text,…With semen?,……精液で？,……정액으로?,……用精液？,……用精液？,Dengan air mani?
+Text/1dd/text,…Looks like it's about time.,……そろそろ、時間ね,……슬슬 시간이네.,……差不多到时间了呢,……差不多到時間了呢,Sepertinya sudah waktunya.
+Text/287/text,"Are you still angry, mister…?",お兄さん、まだ怒ってます……？,"오빠, 아직 화난 거예요……?",哥哥，还在生气吗……？,哥哥，還在生氣嗎……？,"Apakah Anda masih marah, Tuan?"
+,,,,,,
+Text/1f4/text,…There's no way I'd agree to something like that so easily…,……そんなの、簡単に許すわけ……ないでしょ,……그런 걸 쉽게 허락할 리 없잖아……,……这种事，我怎么可能轻易答应啊……,……這種事，我怎麼可能輕易答應啊……,Mana mungkin aku menyetujui hal semacam itu semudah itu
+Text/2ba/text,"…As for Noa, she's already returned to the surface.",……ノアなら、もう地上に帰ってしまったよ,……노아라면 이미 지상으로 돌아갔어.,……诺亚的话，已经回地上去了哦,……諾亞的話，已經回地上去了喔,"Soal Noa, dia sudah kembali ke permukaan."
+Text/278/text,That's why I became curious… what kind of face would she make if I stole you away from her?,だから、気になっちゃったんです……お兄さんを奪ったら、あの子がどんな顔をするのかなって,그래서 궁금해졌어요…… 제가 오빠를 빼앗으면 그 아이가 어떤 표정을 지을까 하고.,所以我就想……如果我把哥哥抢走的话，她会露出什么样的表情呢,所以我就想……如果我把哥哥搶走的話，她會露出什麼樣的表情呢,Makanya aku jadi penasaran ekspresi seperti apa yang akan dia pasang kalau aku merebutmu darinya?
+Choice/311/text,…Is this really how it ends?,……これで終わりだっていうのか？,……이걸로 끝이라는 거야?,……难道这就结束了吗？,……難道這就結束了嗎？,Apakah semuanya benar-benar berakhir seperti ini?
+Text/307/text,And yet you're already here… which means the plan has failed.,それなのに今ここにいる……つまり、計画は失敗した、ということ,그런데 지금 네가 여기 있다는 건…… 계획이 실패했다는 뜻이야.,可你现在却已经来到这里……也就是说，计划失败了,可你現在卻已經來到這裡……也就是說，計畫失敗了,Namun kau sudah berada di sini yang berarti rencananya telah gagal.
+,,,,,,
+,,,,,,
+Text/11a/text,"Hehe… I've heard about you from Sui-chan, mister.",ふふっ……スイちゃんからお兄さんの話、聞いてますよ？,후훗…… 스이쨩한테 오빠 이야기 들었어요?,呵呵……我有听小翠提起过哥哥你的事哦？,呵呵……我有聽小翠提起過哥哥你的事喔？,"Hehe saya sudah mendengar tentang Anda dari Sui-chan, Tuan."
+Text/18d/text,I don't recognize your face. You don't seem to be a prisoner… so how did you get in here?,見ない顔ね。囚人じゃないみたいだけど……どうやってここに入ってきたの？,처음 보는 얼굴이네. 죄수는 아닌 것 같은데…… 어떻게 여기 들어온 거야?,没见过的面孔呢。看起来不像囚犯……你是怎么进到这里来的？,沒見過的面孔呢。看起來不像囚犯……你是怎麼進到這裡來的？,Aku tidak mengenali wajahmu. Kau tampaknya bukan tahanan lalu bagaimana kau bisa masuk ke sini?
+Text/24a/text,"Rudo, you've really… become much stronger.",ルド、あなた、本当に強くなってるわね,"루드, 너 정말…… 많이 강해졌네.",路德，你真的……变强了好多呢,路德，你真的……變強了好多呢,"Rudo, kau benar-benar sudah menjadi jauh lebih kuat."
+Choice/2e0/text,The Demon King…? Who are you talking about? Me?,魔王……？誰のことだ。俺か？,마왕……? 누구를 말하는 거지. 나인가?,魔王……？在说谁。是我吗？,魔王……？在說誰。是我嗎？,Raja Iblis? Siapa yang kau maksud? Aku?
+Text/f9/text,You'll take me with you?,わたしを連れていってくれるの？,나를 데려가 줄 거야?,你愿意带我一起走吗？,你願意帶我一起走嗎？,Kau mau membawaku bersamamu?
+Text/2a8/text,(T-This is… no way…),（こ、これは……まさか……）,"(이, 이건…… 설마……)",（这、这是……难道说……）,（這、這是……難道說……）,(I-Ini tidak mungkin)
+Text/24d/text,Fighting so hard so we could escape from here together…,わたしと一緒にここを出るために、必死に戦ってくれて……,"나와 함께 여기서 나가기 위해, 목숨 걸고 싸워 주고 있었고……",为了能和我一起离开这里，拼命地战斗着……,為了能和我一起離開這裡，拼命地戰鬥著……,Berjuang sekeras itu agar kita bisa kabur dari sini bersama
+Text/14a/text,"If you know anything, I want you to tell me.",知っていることがあるなら、教えてほしいわ,알고 있는 게 있다면 말해 줬으면 해.,如果你知道些什么，希望你能告诉我,如果你知道些什麼，希望你能告訴我,"Jika kau tahu sesuatu, aku ingin kau memberitahuku."
+Text/26e/text,"Besides… it felt good, didn't it?",それに……気持ちよかったんだから、別にいいじゃないですか？,게다가…… 기분 좋았잖아요?,而且……明明也很舒服，不是吗？,而且……明明也很舒服，不是嗎？,"Lagipula rasanya enak juga, kan?"
+,,,,,,
+Text/202/text,"To her, your magic is something she is ""strongly drawn toward""",君の魔力は、彼女にとって「強く引き寄せられるもの」なんだよ,너의 마력은 그녀에게 있어서 「강하게 끌리는 것」이거든.,你的魔力，对她而言，是一种「会被强烈吸引的东西」,你的魔力，對她而言，是一種「會被強烈吸引的東西」,"Baginya, sihirmu adalah sesuatu yang membuatnya ""sangat tertarik"""
+Text/213/text,…I see.,……なるほど,……그렇군.,……原来如此,……原來如此,Begitu ya.
+,,,,,,
+,,,,,,
+Text/2d1/text,I used to travel the world as a merchant.,昔はずっと商人として旅をしてた,예전에는 계속 상인으로 여행하고 다녔어.,以前我一直都是以商人的身份四处旅行,以前我一直都是以商人的身分四處旅行,Dulu aku berkelana mengelilingi dunia sebagai pedagang.
+Text/1fe/text,"For now, she still has magic remaining within her. So it shouldn't manifest anytime soon.",今のところ、彼女の魔力はまだ残っている。だから、そうすぐには発症しないはず,지금은 아직 그녀 안에 마력이 남아 있어. 그러니 당장 발병하진 않을 거야.,目前她体内还残留着魔力。所以，暂时应该还不会发作,目前她體內還殘留著魔力。所以，暫時應該還不會發作,"Untuk saat ini, dia masih memiliki sisa sihir di dalam tubuhnya. Jadi hal itu seharusnya belum akan terjadi dalam waktu dekat."
+Text/2de/text,…,……,……,……,……,
+Text/2be/text,"Without me knowing, the two of you became awfully close, didn't you?",私の知らないところで、ずいぶん深い関係になってたんだね,내가 모르는 사이에 꽤 깊은 관계가 되어 있었네.,在我不知道的地方，你们已经变成很深的关系了啊,在我不知道的地方，你們已經變成很深的關係了啊,"Tanpa sepengetahuanku, kalian berdua sudah menjadi akrab sekali, ya?"
+,,,,,,
+Text/189/text,"And it turns out, you're an even more wonderful person than I imagined.",思っていたより、ずっと素敵な人でした,생각했던 것보다 훨씬 멋진 사람이었네요.,结果发现，你比我想象中还要温柔得多,結果發現，你比我想像中還要溫柔得多,"Dan ternyata, kau orang yang jauh lebih luar biasa daripada yang kubayangkan."
+Choice/2cd/text,"I want to know more about you, Sui.",スイのことをもっと知りたい,스이에 대해 더 알고 싶어.,我想更多地了解翠,我想更多地了解翠,"Aku ingin tahu lebih banyak tentangmu, Sui."
+Text/1bd/text,"I see… no matter what world you're from, life seems difficult everywhere.",へぇ、そうなんだ。……どこの世界でも、大変なことはあるのね,그렇구나…… 어느 세계든 힘든 일은 있는 모양이네.,原来如此……不管在哪个世界，好像都有很多辛苦的事情呢,原來如此……不管在哪個世界，好像都有很多辛苦的事情呢,"Begitu ya dari dunia mana pun asalmu, hidup tampaknya memang berat di mana-mana."
+Text/2cf/text,There's nothing particularly interesting to tell.,別に、面白い話なんてないよ,딱히 재미있는 이야기는 없어.,也没什么有趣的故事啦,也沒什麼有趣的故事啦,Tidak ada hal menarik yang pantas diceritakan.
+Text/15e/text,"…Long black hair, red armor, wielding a spear… and using chain-like techniques to restrain her enemies…",……黒い髪に赤い鎧、槍を操って……鎖のような技で相手を拘束する……,"……검은 머리에 붉은 갑옷, 창을 다루고…… 사슬 같은 기술로 상대를 속박했어……",……黑色长发、红色铠甲、使用长枪……还能用类似锁链的招式束缚敌人……,……黑色長髮、紅色鎧甲、使用長槍……還能用類似鎖鏈的招式束縛敵人……,"Rambut hitam panjang, zirah merah, bersenjatakan tombak serta memakai teknik menyerupai rantai untuk mengikat lawannya"
+Text/124/text,"…May God's blessing be with you, mister…",……お兄さんに、神のご加護がありますように……,……오빠에게 신의 가호가 함께하길……,……愿神明的加护与哥哥同在……,……願神明的加護與哥哥同在……,"Semoga berkah Tuhan menyertai Anda, Tuan"
+Text/208/text,All phenomena follow a certain flow. I am merely an observer… I cannot involve myself too deeply.,全ての事象には流れがある。私はただの観測者……深く関わることはできない,모든 현상에는 흐름이 있다. 나는 그저 관측자일 뿐…… 깊게 관여할 수는 없어.,一切事象都有其流向。我不过只是个观测者……无法过度介入其中,一切事象都有其流向。我不過只是個觀測者……無法過度介入其中,Segala fenomena mengikuti aliran tertentu. Aku hanyalah pengamat aku tidak bisa melibatkan diri terlalu dalam.
+Text/169/text,…Need something?,……なにか用かい？,……무슨 일이지?,……有什么事吗？,……有什麼事嗎？,Butuh sesuatu?
+Text/281/text,See… you really can't refuse after all… how pathetic…,ほら……やっぱり拒めないじゃないですか……情けない……,봐요…… 결국 거부 못 하잖아요…… 한심해라……,你看……果然还是没办法拒绝吧……真丢脸……,你看……果然還是沒辦法拒絕吧……真丟臉……,Tuh kan pada akhirnya kau memang tidak sanggup menolak menyedihkan sekali
+Text/13a/text,I've never seen anyone like that before…,そんな人がいるなんて……初めて見ました,그런 사람이 있다니…… 처음 봤어요.,居然会有这样的人……我还是第一次见到,居然會有這樣的人……我還是第一次見到,Saya belum pernah melihat orang seperti itu sebelumnya
+Text/21d/text,What's with that look…? You look shocked and completely confused.,なんだい、その……ショックを受けて混乱しているみたいな顔は,뭐야 그 표정은…… 충격받고 혼란스러워하는 얼굴이네.,你那是什么表情……一副受到打击、脑子混乱了的样子,你那是什麼表情……一副受到打擊、腦子混亂了的樣子,Ada apa dengan tatapan itu? Kau terlihat kaget sekaligus kebingungan total.
+Text/305/text,"And your ""mission""… at this rate, it can no longer be fulfilled.",あなたの「使命」も……これでは果たせない,그리고 너의 「사명」도…… 이래서는 이룰 수 없어.,而你的「使命」……这样一来，也无法完成了,而你的「使命」……這樣一來，也無法完成了,"Dan ""misi""-mu jika terus begini, misi itu tidak akan bisa lagi dituntaskan."
+,,,,,,
+,,,,,,
+Text/145/text,"If you get hurt again, please come see me, okay?",また怪我をしたら、私のところに来てくださいね,또 다치게 되면 저를 찾아와 주세요.,下次再受伤的话，也请来找我哦,下次再受傷的話，也請來找我喔,"Jika Anda terluka lagi, silakan datang menemui saya, ya?"
+Text/1cc/text,"Even if you find one, I think it'll be difficult for you to leave this place.",出口を見つけたところで、ここから出るのは難しいと思うわよ,"설령 출구를 찾는다 해도, 여기서 나가는 건 쉽지 않을 거야.",就算找到了出口，我觉得你也很难从这里离开哦,就算找到了出口，我覺得你也很難從這裡離開喔,"Meskipun kau menemukannya, kurasa akan sulit bagimu meninggalkan tempat ini."
+Text/231/text,…But what about the truth?,……でも、本当はどうなの？,……하지만 사실은 어때?,……可是，你真正的想法呢？,……可是，你真正的想法呢？,Tapi bagaimana dengan kebenarannya?
+Text/197/text,If we happen to meet again… let's take our time and talk then.,もし、また会うことがあれば……そのときに、ゆっくり話しましょう,만약 다시 만나게 된다면…… 그때는 천천히 이야기하자.,如果还有机会再见的话……到时候，再慢慢聊吧,如果還有機會再見的話……到時候，再慢慢聊吧,Jika kita kebetulan bertemu lagi mari kita mengobrol santai saat itu.
+Text/207/text,…That's all I can tell you.,……私から言えるのは、ここまでだ,……내가 말할 수 있는 건 여기까지야.,……我能说的，就只有这些了,……我能說的，就只有這些了,Hanya itu yang bisa kuberitahukan padamu.
+Text/11d/text,"Ahaha, sorry, sorry.",あはは、ごめんごめん,"아하하, 미안 미안.",啊哈哈，抱歉抱歉,啊哈哈，抱歉抱歉,"Ahaha, maaf, maaf."
+,,,,,,
+,,,,,,
+Text/22b/text,"After all, this is a prison, isn't it? And she was chained up… normally, wouldn't people assume she must have committed some kind of crime?",だって、ここは牢獄よ？そして、彼女は鎖で繋がれていた……普通、なにか罪を背負っているからだと考えない？,여긴 감옥이잖아? 게다가 그녀는 사슬에 묶여 있었고…… 보통은 뭔가 죄를 지어서 그렇다고 생각하지 않아?,毕竟，这里可是牢狱哦？而且，她还被锁链束缚着……一般来说，不都会觉得她肯定背负着什么罪吗？,畢竟，這裡可是牢獄喔？而且，她還被鎖鏈束縛著……一般來說，不都會覺得她肯定背負著什麼罪嗎？,"Lagipula ini penjara, bukan? Dan dia terikat rantai normalnya orang pasti mengira dia telah melakukan suatu kejahatan, kan?"
+Text/1aa/text,Did something happen between you two?,君たち、何かあったのか？,"너희, 무슨 일 있었던 거야?",你们，发生什么事了吗？,你們，發生什麼事了嗎？,Apakah terjadi sesuatu di antara kalian berdua?
+Text/196/text,…It's already this late. I should be heading back soon.,……もうこんな時間。そろそろ戻らないと,……벌써 이런 시간이네. 슬슬 돌아가야겠어.,……已经这么晚了。差不多该回去了,……已經這麼晚了。差不多該回去了,Sudah selarut ini. Sebaiknya aku segera kembali.
+Text/315/text,That alone is more than enough. Thank you for everything until now.,それだけで十分よ。今まで、ありがとう,그것만으로도 충분해. 지금까지 고마웠어.,光是这样，就已经足够了。一直以来，谢谢你,光是這樣，就已經足夠了。一直以來，謝謝你,Itu saja sudah lebih dari cukup. Terima kasih untuk segalanya selama ini.

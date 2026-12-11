@@ -1,0 +1,10 @@
+[gd_resource type="StyleBoxTexture" load_steps=2 format=3 uid="uid://bwfk7u6anwjih"]
+
+[ext_resource type="Texture2D" uid="uid://dea3cgm53prcg" path="res://resources/UI/Inventory/Transparent center/panel-transparent-center-015.png" id="1"]
+
+[resource]
+texture = ExtResource("1")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0

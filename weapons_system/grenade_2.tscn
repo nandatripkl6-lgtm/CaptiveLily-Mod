@@ -1,0 +1,33 @@
+[gd_scene load_steps=5 format=3 uid="uid://cvuxu7hm3pvth"]
+
+[ext_resource type="Script" uid="uid://bo3ue01pt6c1k" path="res://scripts/weapons/grenade_2.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://cp0hanhw8d2ev" path="res://weapons_system/weapon_sprites/grenade2.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://46rkbxxgj75k" path="res://weapons_system/weapon_sprites/grenade_shadow.png" id="3"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_gyaty"]
+radius = 3.0
+height = 12.0
+
+[node name="Grenade2" type="RigidBody2D" node_paths=PackedStringArray("grenade_2")]
+process_mode = 3
+collision_layer = 0
+collision_mask = 2828
+gravity_scale = 0.0
+contact_monitor = true
+max_contacts_reported = 1
+script = ExtResource("1")
+grenade_2 = NodePath("Grenade2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_gyaty")
+
+[node name="Grenade2" type="Sprite2D" parent="."]
+position = Vector2(0, -42)
+texture = ExtResource("2")
+
+[node name="shadow" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

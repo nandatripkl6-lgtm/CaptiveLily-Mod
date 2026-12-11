@@ -1,0 +1,59 @@
+# Godot generated cache
+.godot/
+.import/
+
+# Exported builds
+/apk/
+/build/
+*.apk
+*.aab
+*.idsig
+*.pck
+
+# Backups
+/_backup*/
+/_backup*/
+.backup*/
+**/_backup*/
+**/.backup*/
+*.bak_*
+*.tmp
+
+# Diagnostic logs
+*.log
+/android_export_log.txt
+/core_*_check*.txt
+/core_*_final*.txt
+/core_*_restore*.txt
+/diag_*.txt
+/hasil_*.txt
+/noa_*.txt
+/*_check*.txt
+/debug_log.txt
+/log_box.txt
+/final_check.txt
+/restore_check.txt
+/spawn_test.txt
+/scripts.zip
+
+# Local signing and credentials
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+/export_presets.cfg
+# Generated converted scripts
+.autoconverted/
+**/.autoconverted/
+*.gdc
+
+# All backup variants
+*.bak*
+*.before_*
+*.step*

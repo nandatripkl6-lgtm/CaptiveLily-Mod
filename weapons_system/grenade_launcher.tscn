@@ -1,0 +1,25 @@
+[gd_scene load_steps=6 format=3 uid="uid://cuyibpm1n8su3"]
+
+[ext_resource type="PackedScene" uid="uid://crww7r7yivibf" path="res://weapons_system/rangedweapon.tscn" id="1"]
+[ext_resource type="Script" uid="uid://ceyjbxewqne60" path="res://scripts/weapons/grenade_launcher.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://nnmmxvgt0h87" path="res://weapons_system/weapon_sprites/weapons.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://cvuxu7hm3pvth" path="res://weapons_system/grenade_2.tscn" id="4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n3c5e"]
+atlas = ExtResource("3")
+region = Rect2(19, 149, 51, 23)
+
+[node name="GrenadeLauncher" instance=ExtResource("1")]
+script = ExtResource("2")
+weapon_type = "GrenadeLauncher"
+weapon_icon = SubResource("AtlasTexture_n3c5e")
+projectile_scene = ExtResource("4")
+
+[node name="WeaponSprite" parent="." index="0"]
+position = Vector2(16, 1)
+texture = ExtResource("3")
+region_enabled = true
+region_rect = Rect2(155, 152, 43, 19)
+
+[node name="Muzzle" parent="." index="1"]
+position = Vector2(37, 0)

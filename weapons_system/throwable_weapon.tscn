@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://cohkn2j2ku2q"]
+
+[ext_resource type="Script" uid="uid://gesruxjlx8dg" path="res://scripts/weapons/throwableweapon.gd" id="1"]
+
+[node name="ThrowableWeapon" type="Node2D"]
+process_mode = 3
+script = ExtResource("1")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+flip_h = true
+region_enabled = true
+
+[node name="ThrowPosition" type="Marker2D" parent="."]

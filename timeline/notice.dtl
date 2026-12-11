@@ -1,0 +1,37 @@
+label go_battle1 #id:71b
+join Lili1 (1) center
+[voice path="res://Voice/L039.ogg" volume="0.0" bus="Voice"]
+Lili1: 準備はいい？ #id:71c
+[voice path="res://Voice/L040.ogg" volume="0.0" bus="Voice"]
+Lili1: なら、出発しましょう #id:71d
+leave Lili1
+[signal arg="go_battle"]
+[end_timeline]
+label go_battle2 #id:71e
+join Lili1 (1c) center
+[voice path="res://Voice/L161.ogg" volume="0.0" bus="Voice"]
+Lili1: 準備はいい？ #id:71f
+[voice path="res://Voice/L162.ogg" volume="0.0" bus="Voice"]
+Lili1: なら、出発しましょう #id:720
+leave Lili1
+[signal arg="go_battle"]
+[end_timeline]
+label lili_room #id:721
+ここはリリの部屋だ #id:722
+[end_timeline]
+label liliane_room #id:723
+ここはリリアンヌの部屋だ #id:724
+[end_timeline]
+label not_prepared #id:725
+出発する前に、みんなと話しておこう #id:726
+[end_timeline]
+label 1-4-1 #id:727
+スイに聞いてみよう #id:728
+[end_timeline]
+label 1-4-2 #id:729
+準備ができたら出発しよう #id:72a
+[end_timeline]
+label 4-3-battle #id:72b
+仲間たちから力が流れ込んでくるのを感じる #id:72c
+すべてのスキルのチャージ効率が500％上昇した #id:72d
+[end_timeline]
