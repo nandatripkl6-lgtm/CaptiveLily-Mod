@@ -9,9 +9,16 @@ enum DamageType{
      Lili
 }
 
+enum Origin {
+    OTHER,
+    WEAPON,
+    CORE
+}
+
 
 var amount: int = 0
 var random_variation: float = 0.1
+var origin: Origin = Origin.OTHER
 
 var damage_type: DamageType = DamageType.BULLET
 

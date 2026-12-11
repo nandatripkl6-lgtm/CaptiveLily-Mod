@@ -46,6 +46,7 @@ func _ready():
 					final_bullet_dmg = maxi(1, int(round(float(damage_amount) * 1.15)))
 					break
 	damage.amount = final_bullet_dmg
+	damage.origin = Damage.Origin.WEAPON
 	damage.damage_type = Damage.DamageType.BULLET
 	damage.penetration = penetration
 	damage.knockback = knockback

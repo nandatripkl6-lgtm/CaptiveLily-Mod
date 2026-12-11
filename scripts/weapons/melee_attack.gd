@@ -54,6 +54,7 @@ func attack(weapon) -> void :
 
             damage = Damage.new()
             _assign_player_damage_source(damage, self)
+            damage.origin = Damage.Origin.WEAPON
             hitbox.damage = damage
             damage.amount = _apply_might_weapon_dmg(20)
             damage.damage_type = Damage.DamageType.MELEE
@@ -71,6 +72,7 @@ func attack(weapon) -> void :
             var k_bonus: int = (k_lv - 1) * 12
             damage = Damage.new()
             _assign_player_damage_source(damage, self)
+            damage.origin = Damage.Origin.WEAPON
             hitbox.damage = damage
             damage.amount = _apply_might_weapon_dmg(40 + k_bonus)
             damage.damage_type = Damage.DamageType.MELEE
@@ -99,6 +101,7 @@ func play_weak_slash_attack():
         dir = (get_global_mouse_position() - global_position).normalized()
     damage = Damage.new()
     _assign_player_damage_source(damage, self)
+    damage.origin = Damage.Origin.WEAPON
     hitbox.damage = damage
     var k_lv_w: int = maxi(1, int(Game.inventory_data.items.get("katana_level", 1)))
     for blessing in Game.inventory_data.items.get("noa_active_blessings", []):
@@ -125,6 +128,7 @@ func play_slash_attack(is_in_time_stop: bool):
         dir = (get_global_mouse_position() - global_position).normalized()
     damage = Damage.new()
     _assign_player_damage_source(damage, self)
+    damage.origin = Damage.Origin.WEAPON
     hitbox.damage = damage
     var k_lv_s: int = maxi(1, int(Game.inventory_data.items.get("katana_level", 1)))
     for blessing in Game.inventory_data.items.get("noa_active_blessings", []):
@@ -195,6 +199,7 @@ func _deal_katana_core_damage(enemy: Node2D, amount: int, kb_dir: Vector2 = Vect
     if hb != null:
         var dmg := Damage.new()
         _assign_player_damage_source(dmg, self)
+        dmg.origin = Damage.Origin.CORE
         dmg.amount = maxi(1, _apply_might_weapon_dmg(amount))
         dmg.damage_type = Damage.DamageType.MELEE
         dmg.knockback = kb_force

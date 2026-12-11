@@ -54,6 +54,10 @@ func take_damage(dmg: Damage) -> void:
 
 	health -= final_amount
 	creat_float_text(final_amount, amount[1])
+	if final_amount > 0 and player_originated and dmg.origin == Damage.Origin.WEAPON:
+		var player_node: Node = Game.player if Game != null else null
+		if player_node != null and is_instance_valid(player_node) and player_node.has_method("_on_weapon_hit_registered") and enemy is Node2D:
+			player_node.call_deferred("_on_weapon_hit_registered", enemy as Node2D)
 
 	if dmg.damage_type == Damage.DamageType.MELEE:
 		SoundManager.play_sfx("SlashHit")

@@ -1552,6 +1552,7 @@ func _apply_core_damage(target_enemy: Node2D, base_amount: int, dmg_type: int, k
 
     var dmg := Damage.new()
     dmg.amount = final_dmg
+    dmg.origin = Damage.Origin.CORE
     dmg.damage_type = dmg_type
     dmg.source = self
     dmg.direction = (target_enemy.global_position - global_position).normalized()
@@ -2946,33 +2947,55 @@ func _dispatch_single_core_fire(cid: String, target_enemy: Node2D) -> float:
         _:
             return 0.5
 
+const CORE_MODULE_WEAPON_HITS_PER_TRIGGER: int = 4
 var _core_module_timers: Dictionary = {}
+var _core_module_weapon_hit_charges: Dictionary = {}
 
 func _update_core_module_auto_attack(delta: float) -> void :
     var active_cores := _get_equipped_core_modules_safe()
     if active_cores.is_empty():
+        _core_module_timers.clear()
+        _core_module_weapon_hit_charges.clear()
         return
     if Game == null or Game.pause or Game.is_in_story:
         return
     if not Game.is_in_battle and not Game.is_endless_mode:
         return
 
+    for cid in _core_module_timers.keys():
+        if not active_cores.has(str(cid)):
+            _core_module_timers.erase(cid)
+            _core_module_weapon_hit_charges.erase(cid)
+            continue
+        _core_module_timers[cid] = maxf(0.0, float(_core_module_timers[cid]) - delta)
+
+func _on_weapon_hit_registered(hit_enemy: Node2D) -> void:
+    if Game == null or Game.pause or Game.is_in_story:
+        return
+    if not Game.is_in_battle and not Game.is_endless_mode:
+        return
+
+    var active_cores := _get_equipped_core_modules_safe()
+    if active_cores.is_empty():
+        return
+
+    var target_enemy: Node2D = hit_enemy if _nc_is_alive_enemy(hit_enemy) else _find_nearest_core_target(core_module_range)
+    if target_enemy == null:
+        return
+
     var avarice_cd_mult: float = 0.88 if (_has_noa_blessing("avarice") and active_cores.has("law_of_time_order")) else 1.0
     var chrono_cd_mult: float = NOA_CHRONO_CD_MULT if _has_noa_blessing("chrono") else 1.0
-    var target_enemy: Node2D = null
-    var searched_target: bool = false
-
     for cid in active_cores:
-        var t_rem: float = float(_core_module_timers.get(cid, 0.0)) - delta
-        if t_rem > 0.0:
-            _core_module_timers[cid] = t_rem
+        var hit_charge: int = int(_core_module_weapon_hit_charges.get(cid, 0)) + 1
+        if hit_charge < CORE_MODULE_WEAPON_HITS_PER_TRIGGER:
+            _core_module_weapon_hit_charges[cid] = hit_charge
             continue
-        if not searched_target:
-            target_enemy = _find_nearest_core_target(core_module_range)
-            searched_target = true
-        if target_enemy == null:
-            _core_module_timers[cid] = 0.25
+
+        if float(_core_module_timers.get(cid, 0.0)) > 0.0:
+            _core_module_weapon_hit_charges[cid] = CORE_MODULE_WEAPON_HITS_PER_TRIGGER
             continue
+
+        _core_module_weapon_hit_charges[cid] = 0
         var base_cd: float = _dispatch_single_core_fire(cid, target_enemy)
         _core_module_timers[cid] = maxf(0.20, base_cd * avarice_cd_mult * chrono_cd_mult)
 

@@ -36,6 +36,8 @@ func explode():
 		var distance = global_position.distance_to(enemy.global_position)
 		if distance <= range:
 			var dmg = Damage.new()
+			dmg.source = Game.player if Game != null else null
+			dmg.origin = Damage.Origin.WEAPON
 			dmg.amount = damage_amount
 			dmg.damage_type = Damage.DamageType.EXPLOSION
 			dmg.knockback = knockback

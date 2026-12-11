@@ -110,6 +110,8 @@ func _explode_once() -> void :
 			continue
 
 		var dmg: = Damage.new()
+		_assign_player_damage_source(dmg, self)
+		dmg.origin = Damage.Origin.WEAPON
 		dmg.amount = damage_amount
 		dmg.damage_type = Damage.DamageType.EXPLOSION
 		dmg.knockback = knockback
