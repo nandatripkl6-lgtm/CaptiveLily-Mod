@@ -590,7 +590,7 @@ func grant_noa_blessing(blessing_type: String) -> bool:
             Game.inventory_data.items["dark_crystal_core"] = core_cnt - 2
             if Game.player_stats != null:
                 Game.player_stats.add_noa_vitality_bonus(1)
-                Game.player_stats.heal(1)
+                # FIX AUDIT: vitality bonus already heals current HP
         "might":
             if soul_cnt < 2 or core_cnt < 1:
                 return false

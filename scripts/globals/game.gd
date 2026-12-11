@@ -218,6 +218,16 @@ func reset_game():
 	katana_core_module = ""
 	set_meta("katana_core_module", "")
 	unlocked_core_modules.clear()
+	# FIX AUDIT: clear stale equipped core state
+	if has_meta("equipped_core_modules"):
+		remove_meta("equipped_core_modules")
+	if is_instance_valid(player):
+		if "core_module_slot" in player:
+			player.core_module_slot = ""
+		if "_core_module_timers" in player:
+			var core_timers = player.get("_core_module_timers")
+			if core_timers is Dictionary:
+				core_timers.clear()
 	inventory_data.reset()
 	player_stats.reset()
 	cinema_mode.reset()
