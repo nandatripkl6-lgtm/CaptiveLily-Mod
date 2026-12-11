@@ -35,6 +35,8 @@ var is_endless_mode: = false
 var endless_wave: int = 0
 var endless_kills: int = 0
 var endless_in_shop: bool = false
+var endless_weapon_damage_bonus: float = 0.0
+var endless_weapon_fire_rate_bonus: float = 0.0
 var equipped_core_module: String = ""
 var katana_core_module: String = ""
 var unlocked_core_modules: Array[String] = []
@@ -242,6 +244,8 @@ func save_endless_checkpoint_snapshot(wave_num: int, kills_value: int) -> bool:
 		"total_kills": kills_value,
 		"items": _items,
 		"money": int(inventory_data.money),
+		"endless_weapon_damage_bonus": endless_weapon_damage_bonus,
+		"endless_weapon_fire_rate_bonus": endless_weapon_fire_rate_bonus,
 		"health": int(player_stats.health),
 		"max_health": int(player_stats.max_health),
 		"noa_bonus_max_health": int(player_stats.noa_bonus_max_health),
@@ -315,6 +319,8 @@ func reset_game():
 	endless_wave = 0
 	endless_kills = 0
 	endless_in_shop = false
+	endless_weapon_damage_bonus = 0.0
+	endless_weapon_fire_rate_bonus = 0.0
 	equipped_core_module = ""
 	katana_core_module = ""
 	set_meta("katana_core_module", "")
