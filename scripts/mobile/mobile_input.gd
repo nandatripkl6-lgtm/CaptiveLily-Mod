@@ -1234,6 +1234,10 @@ func _blocking_game_gui_root() -> Control:
 			return node as Control
 	var cur_scene := get_tree().current_scene
 	if cur_scene != null:
+		if _object_has_property(cur_scene, "game_over_panel"):
+			var endless_game_over = cur_scene.get("game_over_panel")
+			if endless_game_over is Control and endless_game_over.visible and endless_game_over.is_visible_in_tree():
+				return endless_game_over
 		var noa_gui := cur_scene.find_child("NoaBlessingShop", true, false) as Control
 		if noa_gui != null and noa_gui.visible and noa_gui.is_visible_in_tree():
 			return noa_gui
