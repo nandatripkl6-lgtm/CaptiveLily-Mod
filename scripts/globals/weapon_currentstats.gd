@@ -449,6 +449,10 @@ func update_stats():
 						w_stat["recoil_strength"] = w_base_stat["recoil_strength"] * 0.55
 					4:
 						w_stat["recoil_strength"] = w_base_stat["recoil_strength"] * 0.4
+		if Game != null and Game.inventory_data != null:
+			var _lilith_level: int = int(Game.inventory_data.items.get("lilith_wep_lv_%s" % str(weapon), 0))
+			if _lilith_level > 0:
+				w_stat["damage"] = float(w_stat.get("damage", w_base_stat.get("damage", 0.0))) * pow(1.15, _lilith_level)
 	stats_change.emit()
 
 

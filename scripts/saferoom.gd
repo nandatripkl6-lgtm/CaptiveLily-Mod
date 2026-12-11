@@ -1,4 +1,4 @@
-extends Node2D
+﻿extends Node2D
 
 @onready var ui: UIControler = $UI
 @onready var h_scene_controller: Node2D = $HSceneController
@@ -667,8 +667,7 @@ func upgrade_weapon_with_lilith(weapon_id: String) -> bool:
         Game.inventory_data.items["dark_crystal_core"] = core_cnt - core_cost
     var next_lv := cur_lv + 1
     Game.inventory_data.items[lv_key] = next_lv
-    var base_dmg := float(w_stat["damage"])
-    w_stat["damage"] = base_dmg * 1.15
+    Game.weapon_current_stats.update_stats()
     if Config != null and Config.has_method("ini_set_save_info"):
         Config.ini_set_save_info("LilithWep_%s" % weapon_id, next_lv)
     return true

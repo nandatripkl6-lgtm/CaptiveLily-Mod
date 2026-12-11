@@ -201,6 +201,107 @@ func _tick_global_cheat(delta: float) -> void :
 func _process(delta: float) -> void :
 	_tick_global_cheat(delta)
 
+func save_endless_checkpoint_snapshot(wave_num: int, kills_value: int) -> bool:
+	if not is_endless_mode or wave_num < 5 or Config == null:
+		return false
+	if inventory_data == null or weapon_current_stats == null or player_stats == null or player_skill == null:
+		return false
+	endless_kills = kills_value
+
+	var _items: Dictionary = inventory_data.items.duplicate(true)
+	var _core_ids: Array[String] = [
+		"red_chain", "law_of_time_order", "golem_core", "tempest_arc",
+		"abyssal_sovereign", "vital_ward", "gilded_surge", "crimson_eclipse",
+		"frost_monolith", "seraphic_rail", "bone_reaper", "warchief_totem",
+		"soul_lantern", "silver_waltz"
+	]
+	var _unlocked: Array[String] = []
+	for _core_variant in unlocked_core_modules:
+		var _core_id := str(_core_variant).strip_edges()
+		if _core_id != "" and not _unlocked.has(_core_id):
+			_unlocked.append(_core_id)
+	for _owned_core_id in _core_ids:
+		if int(_items.get(_owned_core_id, 0)) > 0 and not _unlocked.has(_owned_core_id):
+			_unlocked.append(_owned_core_id)
+
+	var _equipped: Array[String] = []
+	var _raw_equipped: Variant = get_meta("equipped_core_modules", [])
+	if _raw_equipped is Array:
+		for _equipped_variant in _raw_equipped:
+			var _equipped_id := str(_equipped_variant).strip_edges()
+			if _equipped_id != "" and not _equipped.has(_equipped_id):
+				_equipped.append(_equipped_id)
+	if _equipped.is_empty() and equipped_core_module != "":
+		_equipped.append(equipped_core_module)
+	if _equipped.size() > 2:
+		_equipped = _equipped.slice(_equipped.size() - 2)
+
+	var _snapshot: Dictionary = {
+		"schema_version": 2,
+		"wave": wave_num,
+		"total_kills": kills_value,
+		"items": _items,
+		"money": int(inventory_data.money),
+		"health": int(player_stats.health),
+		"max_health": int(player_stats.max_health),
+		"noa_bonus_max_health": int(player_stats.noa_bonus_max_health),
+		"quick_slots": [
+			weapon_current_stats.quick_slot_1,
+			weapon_current_stats.quick_slot_2,
+			weapon_current_stats.quick_slot_3,
+			weapon_current_stats.quick_slot_4,
+			weapon_current_stats.quick_slot_5
+		],
+		"attachment_data": weapon_current_stats.attachment_data.duplicate(true),
+		"weapon_data": weapon_current_stats.weapon_data.duplicate(true),
+		"weapon_stats": weapon_current_stats.weapon_stats.duplicate(true),
+		"skill_energy": [
+			player_skill.blessing_of_the_angel_current_energy,
+			player_skill.matter_creation_current_energy,
+			player_skill.law_of_time_current_energy,
+			player_skill.power_of_maou_current_energy
+		],
+		"unlocked_core_modules": _unlocked,
+		"equipped_core_modules": _equipped,
+		"equipped_core_module": equipped_core_module,
+		"katana_core_module": katana_core_module
+	}
+
+	Config.ini_set_save_info("EndlessCheckpointWave", wave_num)
+	Config.ini_set_save_info("EndlessCheckpointKills", kills_value)
+	Config.ini_set_save_info("EndlessCheckpointKatana", int(_items.get("katana_level", 0)))
+	Config.ini_set_save_info("EndlessCheckpointKatanaCore", katana_core_module)
+	var _legacy_core_pairs: Array = [
+		["EndlessCheckpointRedChain", "red_chain"],
+		["EndlessCheckpointLawOfTime", "law_of_time_order"],
+		["EndlessCheckpointGolemCore", "golem_core"],
+		["EndlessCheckpointTempestArc", "tempest_arc"],
+		["EndlessCheckpointAbyssalSovereign", "abyssal_sovereign"],
+		["EndlessCheckpointVitalWard", "vital_ward"],
+		["EndlessCheckpointGildedSurge", "gilded_surge"],
+		["EndlessCheckpointCrimsonEclipse", "crimson_eclipse"],
+		["EndlessCheckpointFrostMonolith", "frost_monolith"],
+		["EndlessCheckpointSeraphicRail", "seraphic_rail"],
+		["EndlessCheckpointBoneReaper", "bone_reaper"],
+		["EndlessCheckpointWarchiefTotem", "warchief_totem"],
+		["EndlessCheckpointSoulLantern", "soul_lantern"],
+		["EndlessCheckpointSilverWaltz", "silver_waltz"]
+	]
+	for _pair in _legacy_core_pairs:
+		Config.ini_set_save_info(str(_pair[0]), int(_items.get(str(_pair[1]), 0)))
+	Config.ini_set_save_info("EndlessCheckpointEquippedCore", ",".join(_equipped))
+	Config.ini_set_save_info("EndlessCheckpointSnapshotJSON", JSON.stringify(_snapshot))
+
+	var _old_info: Dictionary = Config.load_save_info()
+	if wave_num > int(_old_info.get("EndlessBestWave", 0)):
+		Config.ini_set_save_info("EndlessBestWave", wave_num)
+
+	print("[ENDLESS_SAVE] Complete snapshot saved. Wave=", wave_num,
+		" Items=", _items.size(),
+		" Weapons=", weapon_current_stats.weapon_data.size(),
+		" Money=", inventory_data.money,
+		" EquippedCores=", _equipped.size())
+	return true
 func reset_game():
 	current_chapter = 1
 	current_level = 9
@@ -389,6 +490,11 @@ func load_game():
 	weapon_current_stats.weapon_data = save_data.weapon_data
 	weapon_current_stats.weapon_stats = save_data.weapon_stats
 	flag_manager.is_Valette_saved = save_data.is_Valette_saved
+	# _resume_restore_default_sword_v1
+	if flag_manager.is_Valette_saved and weapon_current_stats.quick_slot_5 == "":
+		weapon_current_stats.quick_slot_5 = "Sword"
+		print("[RESUME_FIX] Long Sword dipulihkan karena slot melee kosong.")
+	print("[RESUME_LOAD] ranged_slots=", [weapon_current_stats.quick_slot_1, weapon_current_stats.quick_slot_2, weapon_current_stats.quick_slot_3, weapon_current_stats.quick_slot_4], " melee_slot=", weapon_current_stats.quick_slot_5)
 	flag_manager.choose_sui = save_data.choose_sui
 	dialogue_manager.seen_dialogues = save_data.seen_dialogues
 	player_skill.blessing_of_the_angel_current_energy = save_data.skill_energy[0]

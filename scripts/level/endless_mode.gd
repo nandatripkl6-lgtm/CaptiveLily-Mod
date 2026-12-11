@@ -1,4 +1,4 @@
-extends Level
+﻿extends Level
 
 const WAVE_TIER_1 := [
     "res://enemies/bat.tscn",
@@ -116,6 +116,7 @@ func _ready() -> void:
     best_wave = int(save_info.get("EndlessBestWave", 0))
 
     var saved_cp_wave := int(save_info.get("EndlessCheckpointWave", 0))
+    var _snapshot_restored: bool = false
     if saved_cp_wave >= 5 and Game.endless_wave <= 1:
         checkpoint_wave = saved_cp_wave
         current_wave = saved_cp_wave
@@ -175,6 +176,7 @@ func _ready() -> void:
                 Game.equip_core_module(_rc)
             if not _restored_cores.is_empty() and is_instance_valid(player) and "core_module_slot" in player:
                 player.core_module_slot = _restored_cores[_restored_cores.size() - 1]
+        _snapshot_restored = _restore_endless_checkpoint_snapshot(save_info)
     else:
         current_wave = Game.endless_wave
     total_kills = Game.endless_kills
@@ -182,8 +184,10 @@ func _ready() -> void:
     if current_wave <= 1 and checkpoint_wave < 5:
         _setup_endless_loadout()
     else:
-        Game.weapon_current_stats.full_reload_all_weapons()
         Game.weapon_current_stats.update_stats()
+        if not _snapshot_restored:
+            Game.weapon_current_stats.full_reload_all_weapons()
+            Game.weapon_current_stats.update_stats()
 
     _collect_valid_spawn_points()
     _build_endless_hud()
@@ -1246,40 +1250,15 @@ func _save_endless_checkpoint(wave_num: int, is_rest_save: bool = false) -> void
     if wave_num < 5:
         return
     checkpoint_wave = wave_num
-    Config.ini_set_save_info("EndlessCheckpointWave", wave_num)
-    Config.ini_set_save_info("EndlessCheckpointKills", total_kills)
-    Config.ini_set_save_info("EndlessCheckpointKatana", int(Game.inventory_data.items.get("katana_level", 0)))
-    Config.ini_set_save_info("EndlessCheckpointKatanaCore", str(Game.katana_core_module))
-    Config.ini_set_save_info("EndlessCheckpointRedChain", int(Game.inventory_data.items.get("red_chain", 0)))
-    Config.ini_set_save_info("EndlessCheckpointLawOfTime", int(Game.inventory_data.items.get("law_of_time_order", 0)))
-    Config.ini_set_save_info("EndlessCheckpointGolemCore", int(Game.inventory_data.items.get("golem_core", 0)))
-    Config.ini_set_save_info("EndlessCheckpointTempestArc", int(Game.inventory_data.items.get("tempest_arc", 0)))
-    Config.ini_set_save_info("EndlessCheckpointAbyssalSovereign", int(Game.inventory_data.items.get("abyssal_sovereign", 0)))
-    Config.ini_set_save_info("EndlessCheckpointVitalWard", int(Game.inventory_data.items.get("vital_ward", 0)))
-    Config.ini_set_save_info("EndlessCheckpointGildedSurge", int(Game.inventory_data.items.get("gilded_surge", 0)))
-    Config.ini_set_save_info("EndlessCheckpointCrimsonEclipse", int(Game.inventory_data.items.get("crimson_eclipse", 0)))
-    Config.ini_set_save_info("EndlessCheckpointFrostMonolith", int(Game.inventory_data.items.get("frost_monolith", 0)))
-    Config.ini_set_save_info("EndlessCheckpointSeraphicRail", int(Game.inventory_data.items.get("seraphic_rail", 0)))
-    Config.ini_set_save_info("EndlessCheckpointBoneReaper", int(Game.inventory_data.items.get("bone_reaper", 0)))
-    Config.ini_set_save_info("EndlessCheckpointWarchiefTotem", int(Game.inventory_data.items.get("warchief_totem", 0)))
-    Config.ini_set_save_info("EndlessCheckpointSoulLantern", int(Game.inventory_data.items.get("soul_lantern", 0)))
-    Config.ini_set_save_info("EndlessCheckpointSilverWaltz", int(Game.inventory_data.items.get("silver_waltz", 0)))
-    var _cp_eq_list: Array[String] = []
-    if Game.has_meta("equipped_core_modules") and Game.get_meta("equipped_core_modules") is Array:
-        for _c in Game.get_meta("equipped_core_modules"):
-            if str(_c) != "" and not _cp_eq_list.has(str(_c)):
-                _cp_eq_list.append(str(_c))
-    if _cp_eq_list.is_empty() and str(Game.equipped_core_module) != "":
-        _cp_eq_list.append(str(Game.equipped_core_module))
-    Config.ini_set_save_info("EndlessCheckpointEquippedCore", ",".join(_cp_eq_list))
-    if wave_num > best_wave:
-        best_wave = wave_num
-        Config.ini_set_save_info("EndlessBestWave", best_wave)
+    if Game == null or not Game.save_endless_checkpoint_snapshot(wave_num, total_kills):
+        push_error("[ENDLESS_SAVE] Gagal menyimpan snapshot checkpoint.")
+        return
+    var _saved_info: Dictionary = Config.load_save_info()
+    best_wave = int(_saved_info.get("EndlessBestWave", best_wave))
     if is_rest_save:
         _show_banner(_em_tr("CHECKPOINT & SAVE TERSIMPAN (GELOMBANG %d). Istirahat aman!", "CHECKPOINT & SAVE STORED (WAVE %d). Safe to rest!") % wave_num, 2.8)
     else:
         _show_banner(_em_tr("CHECKPOINT KELIPATAN 5 TERSIMPAN (GELOMBANG %d)!", "WAVE %d MULTI-5 CHECKPOINT SAVED!") % wave_num, 2.8)
-
 func save_and_rest_endless() -> void:
     var target_cp: int = current_wave if (current_wave % 5 == 0 and current_wave >= 5) else int(current_wave / 5) * 5
     if target_cp < 5:
@@ -1287,11 +1266,139 @@ func save_and_rest_endless() -> void:
         return
     _save_endless_checkpoint(target_cp, true)
 
+func _restore_endless_checkpoint_snapshot(save_info: Dictionary) -> bool:
+    var _raw_json: String = str(save_info.get("EndlessCheckpointSnapshotJSON", ""))
+    if _raw_json.is_empty():
+        print("[ENDLESS_SAVE] Snapshot belum ada. Menggunakan checkpoint lama.")
+        return false
+
+    var _parsed: Variant = JSON.parse_string(_raw_json)
+    if not (_parsed is Dictionary):
+        push_warning("[ENDLESS_SAVE] Snapshot JSON tidak valid.")
+        return false
+
+    var _snapshot: Dictionary = _parsed
+
+    var _saved_items: Variant = _snapshot.get("items", null)
+    if _saved_items is Dictionary:
+        Game.inventory_data.items = _saved_items.duplicate(true)
+
+    Game.inventory_data.money = int(_snapshot.get("money", Game.inventory_data.money))
+
+    Game.player_stats.max_health = int(_snapshot.get("max_health", Game.player_stats.max_health))
+    Game.player_stats.noa_bonus_max_health = int(
+        _snapshot.get("noa_bonus_max_health", Game.player_stats.noa_bonus_max_health)
+    )
+    Game.player_stats.health = int(_snapshot.get("health", Game.player_stats.health))
+
+    var _saved_slots: Variant = _snapshot.get("quick_slots", [])
+    if _saved_slots is Array and _saved_slots.size() >= 5:
+        Game.weapon_current_stats.quick_slot_1 = str(_saved_slots[0])
+        Game.weapon_current_stats.quick_slot_2 = str(_saved_slots[1])
+        Game.weapon_current_stats.quick_slot_3 = str(_saved_slots[2])
+        Game.weapon_current_stats.quick_slot_4 = str(_saved_slots[3])
+        Game.weapon_current_stats.quick_slot_5 = str(_saved_slots[4])
+
+    var _saved_attachments: Variant = _snapshot.get("attachment_data", null)
+    if _saved_attachments is Dictionary:
+        Game.weapon_current_stats.attachment_data = _saved_attachments.duplicate(true)
+
+    var _saved_weapons: Variant = _snapshot.get("weapon_data", null)
+    if _saved_weapons is Dictionary:
+        Game.weapon_current_stats.weapon_data = _saved_weapons.duplicate(true)
+
+    var _saved_weapon_stats: Variant = _snapshot.get("weapon_stats", null)
+    if _saved_weapon_stats is Dictionary:
+        Game.weapon_current_stats.weapon_stats = _saved_weapon_stats.duplicate(true)
+
+    var _saved_unlocked: Variant = _snapshot.get("unlocked_core_modules", [])
+    Game.unlocked_core_modules.clear()
+    if _saved_unlocked is Array:
+        for _core_id in _saved_unlocked:
+            var _core_name := str(_core_id)
+            if _core_name != "":
+                Game.unlock_core_module(_core_name, false)
+
+    var _saved_equipped: Variant = _snapshot.get("equipped_core_modules", null)
+    if _saved_equipped is Array:
+        var _restored_equipped: Array[String] = []
+        for _equipped_variant in _saved_equipped:
+            var _equipped_id := str(_equipped_variant).strip_edges()
+            if _equipped_id != "" and Game.unlocked_core_modules.has(_equipped_id) and not _restored_equipped.has(_equipped_id):
+                _restored_equipped.append(_equipped_id)
+        if _restored_equipped.size() > 2:
+            _restored_equipped = _restored_equipped.slice(_restored_equipped.size() - 2)
+        Game.equipped_core_module = ""
+        Game.set_meta("equipped_core_modules", _restored_equipped)
+        for _equipped_id in _restored_equipped:
+            Game.equip_core_module(_equipped_id)
+        if is_instance_valid(player) and "core_module_slot" in player:
+            player.core_module_slot = _restored_equipped[_restored_equipped.size() - 1] if not _restored_equipped.is_empty() else ""
+    if _snapshot.has("equipped_core_module"):
+        Game.equipped_core_module = str(_snapshot.get("equipped_core_module", ""))
+        if is_instance_valid(player) and "core_module_slot" in player:
+            player.core_module_slot = Game.equipped_core_module
+
+    var _known_core_ids: Array[String] = [
+        "red_chain", "law_of_time_order", "golem_core", "tempest_arc",
+        "abyssal_sovereign", "vital_ward", "gilded_surge", "crimson_eclipse",
+        "frost_monolith", "seraphic_rail", "bone_reaper", "warchief_totem",
+        "soul_lantern", "silver_waltz"
+    ]
+    for _known_core_id in _known_core_ids:
+        if int(Game.inventory_data.items.get(_known_core_id, 0)) > 0:
+            Game.unlock_core_module(_known_core_id, false)
+    var _saved_katana_core: String = str(_snapshot.get("katana_core_module", ""))
+    Game.set_katana_core_module(_saved_katana_core)
+
+
+    var _saved_energy: Variant = _snapshot.get("skill_energy", [])
+    if _saved_energy is Array and _saved_energy.size() >= 4:
+        Game.player_skill.blessing_of_the_angel_current_energy = int(_saved_energy[0])
+        Game.player_skill.matter_creation_current_energy = int(_saved_energy[1])
+        Game.player_skill.law_of_time_current_energy = int(_saved_energy[2])
+        Game.player_skill.power_of_maou_current_energy = int(_saved_energy[3])
+
+    total_kills = int(_snapshot.get("total_kills", total_kills))
+    Game.endless_kills = total_kills
+
+    Game.weapon_current_stats.update_stats()
+
+    print("[ENDLESS_SAVE] Snapshot restored. Wave=",
+        int(_snapshot.get("wave", current_wave)),
+        " Money=", Game.inventory_data.money,
+        " HP=", Game.player_stats.health,
+        "/", Game.player_stats.max_health)
+    return true
+
 func _tick_noa_blessings_wave() -> void:
     # Durasi Noa Blessing bertahan penuh hingga pemain kembali ke Safe Zone
     return
 
 
+
+
+func _is_endless_player_alive_for_wave_clear() -> bool:
+    if Game.player_stats == null or not Game.player_stats.is_alive():
+        return false
+    if not is_instance_valid(player) or player.limbo_hsm == null:
+        return false
+    return player.is_alive()
+
+
+func _wait_for_endless_player_recovery(timeout_seconds: float = 3.0) -> bool:
+    var deadline_msec: int = Time.get_ticks_msec() + int(maxf(0.0, timeout_seconds) * 1000.0)
+
+    while is_inside_tree() and not is_game_over:
+        if _is_endless_player_alive_for_wave_clear():
+            return true
+
+        if Time.get_ticks_msec() >= deadline_msec:
+            return false
+
+        await get_tree().process_frame
+
+    return false
 
 
 func _on_wave_cleared() -> void:
@@ -1313,7 +1420,8 @@ func _on_wave_cleared() -> void:
     if is_boss_wave:
         var boss_tier := int(current_wave / 5)
         Game.inventory_data.money += 200 * boss_tier
-        Game.player_stats.full_heal()
+        if _is_endless_player_alive_for_wave_clear():
+            Game.player_stats.full_heal()
         Game.player_skill.full_recharge_all_skill()
         Game.weapon_current_stats.full_reload_all_weapons()
         Game.weapon_current_stats.update_stats()
@@ -1328,13 +1436,15 @@ func _on_wave_cleared() -> void:
         boss_clear_message += "\n" + (_em_tr("CHECKPOINT GELOMBANG %d TERSIMPAN!", "WAVE %d CHECKPOINT SAVED!") % current_wave)
         _show_banner(boss_clear_message, 2.8)
         await get_tree().create_timer(2.8, false).timeout
-        if not is_game_over and is_inside_tree():
+        var can_enter_shop: bool = await _wait_for_endless_player_recovery(3.0)
+        if can_enter_shop and not is_game_over and is_inside_tree():
             Game.is_in_battle = false
             Game.endless_in_shop = true
             Game.change_scene("res://scenes/saferoom.tscn", 0.6)
         return
 
-    Game.player_stats.heal(1)
+    if _is_endless_player_alive_for_wave_clear():
+        Game.player_stats.heal(1)
     if Game.weapon_current_stats != null and Game.weapon_current_stats.has_method("full_reload_all_weapons"):
         Game.weapon_current_stats.full_reload_all_weapons()
     for w_name in Game.weapon_current_stats.maximum_ammo.keys():
@@ -1345,7 +1455,8 @@ func _on_wave_cleared() -> void:
 
     _show_banner(_em_tr("GELOMBANG %d SELESAI! (+1 HP & Amunisi Penuh)", "WAVE %d CLEARED! (+1 HP & Full Ammo)") % current_wave, 2.5)
     await get_tree().create_timer(3.2, false).timeout
-    if not is_game_over and is_inside_tree():
+    var can_start_next_wave: bool = await _wait_for_endless_player_recovery(3.0)
+    if can_start_next_wave and not is_game_over and is_inside_tree():
         _start_next_wave()
 
 func on_endless_player_died() -> void:

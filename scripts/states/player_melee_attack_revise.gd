@@ -67,6 +67,8 @@ func _enter() -> void :
 	charge_level = 0
 	force_strong_slash = false
 	current_weapon_name = Game.weapon_current_stats.quick_slot_5
+	if OS.is_debug_build():
+		print("[MELEE_TRACE] STATE_ENTER weapon=", current_weapon_name, " holding=", character.melee_holding, " can_input=", Game.can_player_input())
 	force_strong_slash = _should_force_strong_slash()
 
 	_clear_charge_outline()

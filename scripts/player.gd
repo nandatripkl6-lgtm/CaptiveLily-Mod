@@ -71,6 +71,8 @@ var _core_module_timer: float = 0.0
 var _cached_golem_stone_scene: PackedScene = null
 var _active_core_fx_count: int = 0
 var _noa_last_money_snapshot: int = 0
+var _resume_melee_trace_active_v3: bool = false
+var _resume_attack_diag_auto_elapsed: float = 0.0
 
 
 
@@ -93,6 +95,24 @@ func _ready() -> void :
     Game.player_skill.skill_signal.connect(_skill_on)
 
     Game.cursor.check_weapon_cursor()
+    if OS.is_debug_build():
+        var diag_layer := CanvasLayer.new()
+        diag_layer.name = "ResumeAttackDiagnostics"
+        diag_layer.layer = 100
+        diag_layer.process_mode = Node.PROCESS_MODE_ALWAYS
+        var diag_button := Button.new()
+        diag_button.name = "ResumeAttackDiagnosticButton"
+        diag_button.text = "DIAG - ATTACK"
+        diag_button.position = Vector2(24.0, 110.0)
+        diag_button.custom_minimum_size = Vector2(140.0, 72.0)
+        diag_button.focus_mode = Control.FOCUS_NONE
+        diag_button.pressed.connect(_debug_print_resume_attack_state)
+        diag_layer.add_child(diag_button)
+        var diag_host: Node = get_tree().current_scene
+        if diag_host == null:
+            diag_host = get_tree().root
+        diag_host.add_child(diag_layer)
+        print("[RESUME_DIAG] Overlay created on ", OS.get_name(), " debug=", OS.is_debug_build())
     if Game.dialogue_manager.has_seen("3-0-Lili1") and Game.current_chapter == 3:
         $Sprite2D.self_modulate.a = 0.6
 
@@ -272,6 +292,95 @@ func cancel_reload():
         c_weapon.cancel_reload()
 
 
+func _input(event: InputEvent) -> void:
+    if not (event is InputEventKey):
+        return
+
+    var key_event := event as InputEventKey
+    if not key_event.pressed or key_event.echo or key_event.keycode != KEY_F10:
+        return
+
+    _debug_print_resume_attack_state()
+
+
+func _debug_print_resume_attack_state() -> void:
+    print("")
+    print("========== RESUME ATTACK DIAGNOSTIC ==========")
+
+    var state_name := "<null>"
+    var active_state: Variant = null
+
+    if is_instance_valid(limbo_hsm):
+        active_state = limbo_hsm.get_active_state()
+        if active_state != null:
+            state_name = str(active_state.name)
+
+    var controllable := (
+        active_state != null
+        and not state_name in ["RollState", "DeadState", "HurtState", "PerfectRoll"]
+    )
+
+    var ui_clear := false
+    var ui_details: Array[String] = []
+
+    if is_instance_valid(Game.UI):
+        if Game.UI.has_method("is_ui_clear"):
+            ui_clear = bool(Game.UI.call("is_ui_clear"))
+
+        for panel_name in ["shop", "weapon_box", "pause_menu", "recollection_panel", "cg_gallery_panel"]:
+            if panel_name in Game.UI:
+                var panel_value: Variant = Game.UI.get(panel_name)
+
+                if panel_value is CanvasItem:
+                    ui_details.append("%s.visible=%s" % [panel_name, str(panel_value.visible)])
+                else:
+                    ui_details.append("%s.valid=%s" % [panel_name, str(is_instance_valid(panel_value))])
+
+    var can_input := false
+    if is_instance_valid(Game.UI):
+        can_input = Game.can_player_input()
+
+    var weapon_name := "<null>"
+    var current_slot := -1
+
+    if is_instance_valid(weapon_manager):
+        current_slot = weapon_manager.current_slot
+        if is_instance_valid(weapon_manager.current_weapon):
+            weapon_name = weapon_manager.current_weapon.get_class()
+
+    var quick_slots: Array[String] = [
+        str(Game.weapon_current_stats.quick_slot_1),
+        str(Game.weapon_current_stats.quick_slot_2),
+        str(Game.weapon_current_stats.quick_slot_3),
+        str(Game.weapon_current_stats.quick_slot_4),
+        str(Game.weapon_current_stats.quick_slot_5)
+    ]
+
+    var health_value := -1
+    if Game.player_stats != null:
+        health_value = Game.player_stats.health
+
+    print("SCENE=", get_tree().current_scene.name if get_tree().current_scene != null else "<null>")
+    print("CAN_PLAYER_INPUT=", can_input)
+    print("UI_IS_CLEAR=", ui_clear)
+    print("UI_PANELS=", ", ".join(ui_details))
+    print("GAME_PAUSE=", Game.pause)
+    print("GAME_IS_IN_STORY=", Game.is_in_story)
+    print("GAME_IS_IN_BATTLE=", Game.is_in_battle)
+    print("PLAYER_STATE=", state_name)
+    print("PLAYER_CONTROLLABLE=", controllable)
+    print("PLAYER_HEALTH=", health_value)
+    print("CURRENT_WEAPON=", weapon_name)
+    print("CURRENT_SLOT=", current_slot)
+    print("QUICK_SLOTS=", quick_slots)
+    print("MELEE_HOLDING=", melee_holding)
+    print("SHOOT_INPUT=", Input.is_action_pressed("shoot"))
+    print("MELEE_INPUT=", Input.is_action_pressed("melee_attack"))
+    print("EQUIPPED_CORES=", _get_equipped_core_modules_safe())
+    print("CORE_MODULE_SLOT=", core_module_slot)
+    print("GAME_EQUIPPED_CORE=", Game.equipped_core_module)
+    print("========== END DIAGNOSTIC ==========")
+
 func _unhandled_input(event):
     if not is_controllable() or not Game.can_player_input():
         return
@@ -327,6 +436,54 @@ func _unhandled_input(event):
 
 
 func _process(delta: float) -> void :
+    if OS.is_debug_build():
+        var trace_pressed: bool = Input.is_action_pressed("melee_attack")
+
+        if trace_pressed and not _resume_melee_trace_active_v3:
+            var trace_state: String = "<invalid>"
+            if is_instance_valid(limbo_hsm):
+                var trace_active = limbo_hsm.get_active_state()
+                if is_instance_valid(trace_active):
+                    trace_state = str(trace_active.name)
+
+            var trace_can_input: bool = false
+            if Game != null:
+                trace_can_input = Game.can_player_input()
+
+            var trace_slot5: String = "<invalid>"
+            if Game != null and is_instance_valid(Game.weapon_current_stats):
+                trace_slot5 = str(Game.weapon_current_stats.quick_slot_5)
+
+            var trace_weapon: String = "<null>"
+            if is_instance_valid(weapon_manager) and is_instance_valid(weapon_manager.current_weapon):
+                trace_weapon = str(weapon_manager.current_weapon.name)
+
+            print(
+                "[MELEE_TRACE] DOWN",
+                " can_input=", trace_can_input,
+                " state=", trace_state,
+                " controllable=", is_controllable(),
+                " quick_slot_5=", trace_slot5,
+                " holding_before=", melee_holding,
+                " current_weapon=", trace_weapon
+            )
+
+        elif not trace_pressed and _resume_melee_trace_active_v3:
+            print(
+                "[MELEE_TRACE] UP",
+                " state=", limbo_hsm.get_active_state().name,
+                " quick_slot_5=", Game.weapon_current_stats.quick_slot_5,
+                " holding=", melee_holding
+            )
+
+        _resume_melee_trace_active_v3 = trace_pressed
+    if OS.is_debug_build() and Game != null and (Game.is_in_battle or Game.is_endless_mode):
+        _resume_attack_diag_auto_elapsed += delta
+        if _resume_attack_diag_auto_elapsed >= 2.0:
+            _resume_attack_diag_auto_elapsed = 0.0
+            _debug_print_resume_attack_state()
+    else:
+        _resume_attack_diag_auto_elapsed = 0.0
     if roll_timer.is_stopped():
         stamina = clampf(stamina + stamina_regen * delta, 0, max_stamina)
 
@@ -1490,6 +1647,48 @@ func _spawn_mini_crimson_slash(center_pos: Vector2, slash_dmg: int) -> void:
         if e2d.global_position.distance_to(center_pos) <= 68.0:
             _apply_core_damage(e2d, slash_dmg, Damage.DamageType.MELEE, 95.0)
 
+func _spawn_red_valkyrie_chain(center: Vector2, angle: float, delay: float = 0.0) -> void:
+    if _active_core_fx_count >= 8 or not is_inside_tree():
+        return
+
+    var chain_texture := load("res://characters/7th/valkyrie7th skill4 chain/chain.png") as Texture2D
+    if chain_texture == null:
+        return
+
+    _active_core_fx_count += 1
+
+    var host: Node = get_parent() if get_parent() != null else self
+    var chain := Sprite2D.new()
+    chain.texture = chain_texture
+    chain.centered = true
+    chain.z_index = 26
+    chain.modulate = Color(1.0, 0.22, 0.28, 0.96)
+    host.add_child(chain)
+
+    var spawn_offset: Vector2 = Vector2.RIGHT.rotated(angle) * 4000.0
+    chain.global_position = center + spawn_offset
+    chain.rotation = (-spawn_offset).angle()
+
+    var move_chain: Callable = func(t: float) -> void:
+        if not is_instance_valid(chain):
+            return
+        var eased: float = 1.0 - pow(1.0 - t, 3.0)
+        chain.global_position = center + spawn_offset.lerp(Vector2.ZERO, eased)
+
+    var tw := chain.create_tween()
+    if delay > 0.0:
+        tw.tween_interval(delay)
+
+    tw.tween_method(move_chain, 0.0, 1.0, 0.60)
+    tw.tween_interval(0.08)
+    tw.tween_property(chain, "modulate:a", 0.0, 0.20)
+    tw.tween_callback(func() -> void:
+        _active_core_fx_count = maxi(0, _active_core_fx_count - 1)
+        if is_instance_valid(chain):
+            chain.queue_free()
+    )
+
+
 func _fire_red_chain_core(target_enemy: Node2D) -> void:
     if not is_instance_valid(target_enemy):
         return
@@ -1515,18 +1714,14 @@ func _fire_red_chain_core(target_enemy: Node2D) -> void:
     for i in range(mini(2, extra.size())):
         targets.append(extra[i][1])
 
-    var host: Node = get_parent() if get_parent() != null else self
     var main_pos: Vector2 = target_enemy.global_position
     for idx in range(targets.size()):
         var tgt: Node2D = targets[idx]
-        var chain_line := Line2D.new()
-        chain_line.width = 5.5 if idx == 0 else 3.5
-        chain_line.default_color = Color(1.0, 0.12, 0.18, 0.96)
-        chain_line.points = PackedVector2Array([global_position, tgt.global_position])
-        host.add_child(chain_line)
-        var ctw := chain_line.create_tween()
-        ctw.tween_property(chain_line, "modulate:a", 0.0, 0.24)
-        ctw.tween_callback(chain_line.queue_free)
+        _spawn_red_valkyrie_chain(
+            tgt.global_position,
+            randf_range(0.0, TAU),
+            float(idx) * 0.035
+        )
         var dmg_i: int = total_dmg if idx == 0 else int(round(float(total_dmg) * 0.70))
         _apply_core_damage(tgt, dmg_i, Damage.DamageType.PROJECTILE, 70.0)
         _rc_bind(tgt)
@@ -1580,18 +1775,7 @@ func _rc_chain_barrage(center: Vector2, base_dmg: int) -> void:
     var base_ang: float = randf() * TAU
     for i in range(6):
         var ang: float = base_ang + (float(i) / 6.0) * TAU
-        var far: Vector2 = center + Vector2.RIGHT.rotated(ang) * 420.0
-        var ln := Line2D.new()
-        ln.width = 6.0
-        ln.default_color = Color(1.0, 0.10, 0.16, 0.95)
-        ln.points = PackedVector2Array([far, far])
-        fx_root.add_child(ln)
-        var fly: Callable = func(t: float) -> void:
-            if is_instance_valid(ln):
-                ln.points = PackedVector2Array([far, far.lerp(center, t)])
-        var ltw := ln.create_tween()
-        ltw.tween_interval(0.04 * float(i))
-        ltw.tween_method(fly, 0.0, 1.0, 0.18)
+        _spawn_red_valkyrie_chain(center, ang, 0.03 * float(i))
     var ring := Line2D.new()
     ring.width = 4.0
     ring.closed = true
@@ -1600,7 +1784,7 @@ func _rc_chain_barrage(center: Vector2, base_dmg: int) -> void:
     ring.position = center
     fx_root.add_child(ring)
     var tw := create_tween()
-    tw.tween_interval(0.26)
+    tw.tween_interval(0.76)
     tw.tween_callback(_rc_barrage_hit.bind(center, dmg, radius))
     tw.tween_property(fx_root, "modulate:a", 0.0, 0.25)
     tw.tween_callback(func() -> void:
@@ -2036,6 +2220,39 @@ func _fire_law_of_time_order_core(target_enemy: Node2D) -> void :
         inner_ring.points = _nc_circle(area_radius * 0.54, 24)
         fx_root.add_child(inner_ring)
 
+        # Jarum jam Evelyn di pusat segel waktu.
+        var clock_hands := Node2D.new()
+        clock_hands.z_index = 2
+        fx_root.add_child(clock_hands)
+
+        var hour_hand := Line2D.new()
+        hour_hand.width = 3.4
+        hour_hand.default_color = Color(1.0, 0.86, 0.36, 1.0)
+        hour_hand.points = PackedVector2Array([
+            Vector2(0.0, 4.0),
+            Vector2(-area_radius * 0.025, -area_radius * 0.30)
+        ])
+        clock_hands.add_child(hour_hand)
+
+        var minute_hand := Line2D.new()
+        minute_hand.width = 2.5
+        minute_hand.default_color = Color(0.92, 0.78, 1.0, 0.98)
+        minute_hand.points = PackedVector2Array([
+            Vector2.ZERO,
+            Vector2(area_radius * 0.34, area_radius * 0.08)
+        ])
+        clock_hands.add_child(minute_hand)
+
+        var clock_pin := Polygon2D.new()
+        clock_pin.polygon = PackedVector2Array([
+            Vector2(0.0, -7.0),
+            Vector2(7.0, 0.0),
+            Vector2(0.0, 7.0),
+            Vector2(-7.0, 0.0)
+        ])
+        clock_pin.color = Color(1.0, 0.94, 0.58, 1.0)
+        clock_hands.add_child(clock_pin)
+
         for h in range(12):
             var hang: float = (TAU / 12.0) * float(h)
             var tick := Line2D.new()
@@ -2210,6 +2427,22 @@ func _lot_clockwork_laser_sweep(center: Vector2, laser_dmg: int, has_might: bool
     tower_fx.global_position = center
     tower_fx.z_index = 26
     host.add_child(tower_fx)
+
+    var tower_clock_ring := Line2D.new()
+    tower_clock_ring.width = 2.4
+    tower_clock_ring.closed = true
+    tower_clock_ring.default_color = Color(1.0, 0.84, 0.38, 0.92)
+    tower_clock_ring.points = _nc_circle(42.0, 20)
+    tower_fx.add_child(tower_clock_ring)
+
+    var tower_clock_hand := Line2D.new()
+    tower_clock_hand.width = 2.8
+    tower_clock_hand.default_color = Color(1.0, 0.96, 0.72, 1.0)
+    tower_clock_hand.points = PackedVector2Array([
+        Vector2.ZERO,
+        Vector2(0.0, -35.0)
+    ])
+    tower_fx.add_child(tower_clock_hand)
 
     var spire := Polygon2D.new()
     spire.polygon = PackedVector2Array([Vector2(0.0, -34.0), Vector2(12.0, 0.0), Vector2(0.0, 14.0), Vector2(-12.0, 0.0)])
@@ -3054,15 +3287,35 @@ func _sw_ninefold_judgment(center: Vector2, multi_dmg: int, bolt_dmg: int, has_m
     var bolt_rad: float = 175.0 * (1.25 if has_might else 1.0)
     var hit_tally := [0]
 
+    # Garis fokus Iaido dari posisi Player menuju titik eksekusi.
+    var lock_line := Line2D.new()
+    lock_line.top_level = true
+    lock_line.z_index = 26
+    lock_line.width = 6.0
+    lock_line.default_color = Color(0.84, 0.94, 1.0, 0.96)
+    lock_line.points = PackedVector2Array([
+        global_position + Vector2(0.0, -14.0),
+        center
+    ])
+    host.add_child(lock_line)
+
+    var lock_tw := lock_line.create_tween()
+    lock_tw.tween_property(lock_line, "modulate:a", 0.0, 0.24)
+    lock_tw.tween_callback(func() -> void:
+        if is_instance_valid(lock_line):
+            lock_line.queue_free()
+    )
+
     for i in range(9):
         var tm := get_tree().create_timer(0.05 * float(i), false)
         tm.timeout.connect(func() -> void:
             if not is_inside_tree():
                 return
-            var off := Vector2(randf_range(-52.0, 52.0), randf_range(-52.0, 52.0))
-            var p: Vector2 = center + off
-            var ang: float = randf() * PI
+            var slash_step: float = (float(i) - 4.0) / 4.0
+            var ang: float = slash_step * PI * 0.34
             var dir_v := Vector2.RIGHT.rotated(ang)
+            var side_offset: float = float((i % 3) - 1) * 16.0
+            var p: Vector2 = center + dir_v.orthogonal() * side_offset
             var ln := Line2D.new()
             ln.z_index = 26
             ln.width = 5.0
@@ -3101,7 +3354,14 @@ func _sw_ninefold_judgment(center: Vector2, multi_dmg: int, bolt_dmg: int, has_m
         var sky_bolt := Line2D.new()
         sky_bolt.width = 16.0
         sky_bolt.default_color = Color(0.72, 0.90, 1.0, 0.95)
-        sky_bolt.points = PackedVector2Array([Vector2(0.0, -340.0), Vector2.ZERO])
+        sky_bolt.points = PackedVector2Array([
+            Vector2(-12.0, -340.0),
+            Vector2(8.0, -280.0),
+            Vector2(-7.0, -220.0),
+            Vector2(10.0, -160.0),
+            Vector2(-5.0, -95.0),
+            Vector2.ZERO
+        ])
         fx.add_child(sky_bolt)
 
         var core_bolt := Line2D.new()

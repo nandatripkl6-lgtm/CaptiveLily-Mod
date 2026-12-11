@@ -17,9 +17,10 @@ const MAX_MAX_HEALTH: int = 10
 
 @export var health: int = 3:
     set(value):
+        var previous_health: int = health
         health = clampi(value, 0, effective_max_health)
         health_changed.emit(health, effective_max_health)
-        if health == 0:
+        if previous_health > 0 and health == 0:
             died.emit()
 
 var noa_bonus_max_health: int = 0

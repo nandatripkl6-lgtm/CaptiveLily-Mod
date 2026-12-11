@@ -377,6 +377,12 @@ func _handle_touch(event: InputEventScreenTouch, pos: Vector2) -> void:
 		get_viewport().set_input_as_handled()
 		return
 	if event.pressed and (_is_option_menu_visible() or blocking_input_root != null):
+		var blocker_info: String = "<none>"
+		if is_instance_valid(blocking_input_root):
+			blocker_info = str(blocking_input_root.get_path()) + " [" + blocking_input_root.get_class() + "]"
+		elif blocking_input_root != null:
+			blocker_info = "<stale_reference>"
+		_log_input_route("gui touch gate option_menu=" + str(_is_option_menu_visible()) + " blocker=" + blocker_info, false)
 		_record_virtual_ui_touch()
 		if _gui_touch == -1:
 			_gui_touch = event.index

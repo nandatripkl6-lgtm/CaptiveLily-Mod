@@ -33,23 +33,25 @@ func _ready() -> void :
 func refresh():
 	if weapon_type == "Melee":
 		button.disabled = !Game.flag_manager.is_Valette_saved
-		if Game.weapon_current_stats.quick_slot_5 == "Katana":
-			weapon_sprite.texture = load("res://weapons_system/weapon_sprites/Katana.png")
-		else:
-			weapon_sprite.texture = load("res://weapons_system/weapon_sprites/Sword.png")
+		var melee_slot: String = Game.weapon_current_stats.quick_slot_5
+		match melee_slot:
+			"Katana":
+				weapon_sprite.texture = load("res://weapons_system/weapon_sprites/Katana.png")
+				button.text = "SWITCH"
+			"Sword":
+				weapon_sprite.texture = load("res://weapons_system/weapon_sprites/Sword.png")
+				button.text = "SWITCH"
+			_: # EMPTY_MELEE_SLOT_EQUIP_FIX
+				weapon_sprite.texture = load("res://weapons_system/weapon_sprites/Sword.png")
+				button.text = "EQUIP"
+		return
+	var all_w_data: Dictionary = Game.weapon_current_stats.weapon_data
+	var w_data: Dictionary = all_w_data[weapon_type]
+	if w_data["is_obtained"] == 0:
+		hide()
 	else:
-		var all_w_data: Dictionary = Game.weapon_current_stats.weapon_data
-		var w_data: Dictionary = all_w_data[weapon_type]
-
-		if w_data["is_obtained"] == 0:
-			hide()
-		else:
-			show()
-			check_is_equiped()
-
-
-
-
+		show()
+		check_is_equiped()
 func check_is_equiped():
 	button.text = "REMOVE"
 	match weapon_type:
@@ -75,24 +77,26 @@ func check_is_equiped():
 
 func _on_button_pressed() -> void :
 	if weapon_type == "Melee":
-		if Game.weapon_current_stats.quick_slot_5 == "Katana":
-			Game.weapon_current_stats.quick_slot_5 = "Sword"
-		elif Game.weapon_current_stats.quick_slot_5 == "Sword":
-			Game.weapon_current_stats.quick_slot_5 = "Katana"
+		if not Game.flag_manager.is_Valette_saved:
+			return
+		match Game.weapon_current_stats.quick_slot_5:
+			"Katana":
+				Game.weapon_current_stats.quick_slot_5 = "Sword"
+			"Sword":
+				Game.weapon_current_stats.quick_slot_5 = "Katana"
+			_:
+				Game.weapon_current_stats.quick_slot_5 = "Sword"
 		SoundManager.play_sfx("EquipWeapon")
 	else:
-
 		if equiped_slot == 0:
 			Game.weapon_current_stats.equip_to_first_empty_slot(weapon_type)
 			SoundManager.play_sfx("EquipWeapon")
-
 		else:
 			Game.weapon_current_stats.unequip_slot(equiped_slot)
 			SoundManager.play_sfx("UnequipWeapon")
+
 	b_pressed.emit()
 	show_box_description.emit(weapon_type)
-
-
 func _gui_input(event: InputEvent) -> void :
 	if event is InputEventMouseButton and event.pressed:
 		if event.button_index == MOUSE_BUTTON_LEFT:

@@ -1,4 +1,4 @@
-extends Control
+﻿extends Control
 
 
 @onready var sfx: HSlider = $SettingMenu / GridContainer / SFX
@@ -146,13 +146,23 @@ func _on_button_pressed() -> void :
 
 func _on_endless_save_and_rest_pressed() -> void:
     var lvl := get_tree().current_scene
+    var saved: bool = false
     if lvl != null and lvl.has_method("save_and_rest_endless"):
         lvl.call("save_and_rest_endless")
+        saved = true
+    elif Game != null and Game.is_endless_mode and Game.has_method("save_endless_checkpoint_snapshot"):
+        var active_wave: int = int(Game.endless_wave)
+        var target_cp: int = active_wave if (active_wave >= 5 and active_wave % 5 == 0) else int(active_wave / 5) * 5
+        if target_cp >= 5:
+            saved = Game.save_endless_checkpoint_snapshot(target_cp, int(Game.endless_kills))
+        if saved and has_method("_refresh_endless_status_info"):
+            _refresh_endless_status_info()
+    if not saved:
+        push_warning("[ENDLESS_SAVE] Save & Rest tidak menemukan checkpoint aktif atau gagal menyimpan.")
     visible = false
     get_tree().paused = false
     if Game != null:
         Game.pause = false
-
 func _refresh_endless_status_info() -> void:
     var st_lbl := $Menu.get_node_or_null("EndlessStatusLabel") as Label
     if st_lbl == null or Game == null or Game.inventory_data == null:

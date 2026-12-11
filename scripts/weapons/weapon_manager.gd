@@ -32,10 +32,21 @@ func get_weapon():
     quick_slots[3] = find_weapon_scene(Game.weapon_current_stats.quick_slot_3)
     quick_slots[4] = find_weapon_scene(Game.weapon_current_stats.quick_slot_4)
 
-    if not current_weapon:
-        switch_to_slot(1)
+    if is_instance_valid(current_weapon):
+        if quick_slots.get(current_slot, null) != null:
+            return
+        unequip_weapon()
+    else:
+        current_weapon = null
 
+    # Pertahankan slot aktif jika masih terisi.
+    # Jika kosong, cari slot lain yang memiliki senjata.
+    var slot_order: Array[int] = [current_slot, 1, 2, 3, 4]
 
+    for slot in slot_order:
+        if quick_slots.get(slot, null) != null:
+            switch_to_slot(slot)
+            return
 func equip_weapon(weapon_scene: PackedScene):
     unequip_weapon()
     current_weapon = weapon_scene.instantiate()
