@@ -1,5 +1,7 @@
 ﻿extends Level
 
+signal endless_milestone_reward_selected(reward_id: String)
+
 const WAVE_TIER_1 := [
     "res://enemies/bat.tscn",
     "res://enemies/rat.tscn",
@@ -1284,6 +1286,8 @@ func _restore_endless_checkpoint_snapshot(save_info: Dictionary) -> bool:
         Game.inventory_data.items = _saved_items.duplicate(true)
 
     Game.inventory_data.money = int(_snapshot.get("money", Game.inventory_data.money))
+    Game.endless_weapon_damage_bonus = maxf(0.0, float(_snapshot.get("endless_weapon_damage_bonus", 0.0)))
+    Game.endless_weapon_fire_rate_bonus = maxf(0.0, float(_snapshot.get("endless_weapon_fire_rate_bonus", 0.0)))
 
     Game.player_stats.max_health = int(_snapshot.get("max_health", Game.player_stats.max_health))
     Game.player_stats.noa_bonus_max_health = int(
@@ -1432,12 +1436,20 @@ func _on_wave_cleared() -> void:
             if Game.inventory_data != null and "money" in Game.inventory_data:
                 Game.inventory_data.money += bonus_gold
             boss_clear_message += "\n" + (_em_tr("MILESTONE GELOMBANG %d! Bonus +%d Money!", "WAVE %d MILESTONE! +%d Bonus Money!") % [current_wave, bonus_gold])
-        _save_endless_checkpoint(current_wave, false)
-        boss_clear_message += "\n" + (_em_tr("CHECKPOINT GELOMBANG %d TERSIMPAN!", "WAVE %d CHECKPOINT SAVED!") % current_wave)
         _show_banner(boss_clear_message, 2.8)
         await get_tree().create_timer(2.8, false).timeout
         var can_enter_shop: bool = await _wait_for_endless_player_recovery(3.0)
-        if can_enter_shop and not is_game_over and is_inside_tree():
+        if not can_enter_shop or is_game_over or not is_inside_tree():
+            return
+
+        await _show_endless_milestone_reward()
+        if is_game_over or not is_inside_tree():
+            return
+
+        _save_endless_checkpoint(current_wave, false)
+        _show_banner(_em_tr("CHECKPOINT GELOMBANG %d TERSIMPAN!", "WAVE %d CHECKPOINT SAVED!") % current_wave, 1.8)
+        await get_tree().create_timer(1.8, false).timeout
+        if not is_game_over and is_inside_tree():
             Game.is_in_battle = false
             Game.endless_in_shop = true
             Game.change_scene("res://scenes/saferoom.tscn", 0.6)
@@ -1458,6 +1470,138 @@ func _on_wave_cleared() -> void:
     var can_start_next_wave: bool = await _wait_for_endless_player_recovery(3.0)
     if can_start_next_wave and not is_game_over and is_inside_tree():
         _start_next_wave()
+
+func _show_endless_milestone_reward() -> void:
+    var options: Array[Dictionary] = [
+        {
+            "id": "weapon_damage",
+            "title_id": "Daya Senjata",
+            "title_en": "Weapon Power",
+            "description_id": "+8% damage semua senjata selama Endless ini.",
+            "description_en": "+8% damage for all weapons this Endless run."
+        },
+        {
+            "id": "weapon_fire_rate",
+            "title_id": "Pemicu Cepat",
+            "title_en": "Quick Trigger",
+            "description_id": "+6% kecepatan tembak semua senjata selama Endless ini.",
+            "description_en": "+6% fire rate for all weapons this Endless run."
+        },
+        {
+            "id": "max_health",
+            "title_id": "Vitalitas",
+            "title_en": "Vitality",
+            "description_id": "+1 HP maksimum dan langsung memulihkan 1 HP.",
+            "description_en": "+1 maximum HP and immediately restore 1 HP."
+        },
+        {
+            "id": "money",
+            "title_id": "Dana Arsenal",
+            "title_en": "Arsenal Fund",
+            "description_id": "+350 koin untuk dibelanjakan di toko Sui.",
+            "description_en": "+350 coins to spend at Sui's shop."
+        }
+    ]
+    if Game.player_stats.max_health >= 10:
+        options = options.filter(func(option: Dictionary) -> bool: return str(option.get("id", "")) != "max_health")
+    options.shuffle()
+    var offered: Array = options.slice(0, mini(3, options.size()))
+
+    Game.is_in_battle = false
+    Game.pause = true
+
+    var reward_layer := CanvasLayer.new()
+    reward_layer.name = "EndlessMilestoneReward"
+    reward_layer.layer = 40
+    reward_layer.process_mode = Node.PROCESS_MODE_ALWAYS
+    hud_layer.add_child(reward_layer)
+
+    var overlay := Control.new()
+    overlay.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+    overlay.mouse_filter = Control.MOUSE_FILTER_STOP
+    overlay.process_mode = Node.PROCESS_MODE_ALWAYS
+    reward_layer.add_child(overlay)
+
+    var shade := ColorRect.new()
+    shade.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+    shade.color = Color(0.0, 0.0, 0.0, 0.78)
+    shade.mouse_filter = Control.MOUSE_FILTER_STOP
+    overlay.add_child(shade)
+
+    var panel := PanelContainer.new()
+    panel.set_anchors_preset(Control.PRESET_CENTER)
+    panel.offset_left = -340
+    panel.offset_top = -245
+    panel.offset_right = 340
+    panel.offset_bottom = 245
+    panel.process_mode = Node.PROCESS_MODE_ALWAYS
+    overlay.add_child(panel)
+
+    var content := VBoxContainer.new()
+    content.alignment = BoxContainer.ALIGNMENT_CENTER
+    content.add_theme_constant_override("separation", 14)
+    panel.add_child(content)
+
+    var title := Label.new()
+    title.text = _em_tr("HADIAH GELOMBANG %d" % current_wave, "WAVE %d REWARD" % current_wave)
+    title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+    title.add_theme_font_size_override("font_size", 30)
+    title.add_theme_color_override("font_color", Color(1.0, 0.84, 0.28))
+    content.add_child(title)
+
+    var instruction := Label.new()
+    instruction.text = _em_tr("Pilih satu penguatan sebelum menuju toko Sui.", "Choose one upgrade before visiting Sui's shop.")
+    instruction.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+    instruction.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+    instruction.add_theme_font_size_override("font_size", 18)
+    content.add_child(instruction)
+
+    var first_button: Button = null
+    for option in offered:
+        var reward_id: String = str(option["id"])
+        var option_title: String = str(option["title_en"] if _em_is_en() else option["title_id"])
+        var option_description: String = str(option["description_en"] if _em_is_en() else option["description_id"])
+        var button := Button.new()
+        button.custom_minimum_size = Vector2(610, 82)
+        button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+        button.text = "%s\n%s" % [option_title, option_description]
+        button.add_theme_font_size_override("font_size", 19)
+        button.process_mode = Node.PROCESS_MODE_ALWAYS
+        button.pressed.connect(_on_endless_milestone_reward_pressed.bind(reward_id))
+        content.add_child(button)
+        if first_button == null:
+            first_button = button
+
+    if first_button != null:
+        first_button.grab_focus()
+
+    var selected_reward: String = await endless_milestone_reward_selected
+    if is_instance_valid(reward_layer):
+        reward_layer.queue_free()
+    Game.pause = false
+    Game.is_in_battle = true
+    _apply_endless_milestone_reward(selected_reward)
+
+func _on_endless_milestone_reward_pressed(reward_id: String) -> void:
+    endless_milestone_reward_selected.emit(reward_id)
+
+func _apply_endless_milestone_reward(reward_id: String) -> void:
+    match reward_id:
+        "weapon_damage":
+            Game.endless_weapon_damage_bonus += 0.08
+            Game.weapon_current_stats.update_stats()
+            _show_banner(_em_tr("Semua senjata mendapat +8% damage!", "All weapons gain +8% damage!"), 2.0)
+        "weapon_fire_rate":
+            Game.endless_weapon_fire_rate_bonus += 0.06
+            Game.weapon_current_stats.update_stats()
+            _show_banner(_em_tr("Semua senjata menembak 6% lebih cepat!", "All weapons fire 6% faster!"), 2.0)
+        "max_health":
+            Game.player_stats.max_health_increase(1)
+            _show_banner(_em_tr("HP maksimum bertambah 1!", "Maximum HP increased by 1!"), 2.0)
+        "money":
+            Game.inventory_data.money += 350
+            _show_banner(_em_tr("Dana Arsenal bertambah 350 koin!", "Arsenal Fund gained 350 coins!"), 2.0)
+
 
 func on_endless_player_died() -> void:
     if is_game_over:
