@@ -232,6 +232,16 @@ func _get_owned_core_modules() -> Array[String] :
     var eq_id: String = str(Game.equipped_core_module)
     if eq_id != "" and not owned.has(eq_id):
         owned.append(eq_id)
+    if Game.has_meta("equipped_core_modules"):
+        var equipped_modules: Variant = Game.get_meta("equipped_core_modules", [])
+        if equipped_modules is Array:
+            for raw_equipped in equipped_modules:
+                var equipped_id: String = str(raw_equipped).strip_edges()
+                if equipped_id != "" and not owned.has(equipped_id):
+                    owned.append(equipped_id)
+    var katana_id: String = str(Game.katana_core_module).strip_edges()
+    if katana_id != "" and not owned.has(katana_id):
+        owned.append(katana_id)
     return owned
 
 
@@ -357,6 +367,7 @@ func _refresh_core_module_box_row() -> void :
         return
 
     for ch in _core_rows_box.get_children():
+        _core_rows_box.remove_child(ch)
         ch.queue_free()
 
     var owned := _get_owned_core_modules()
