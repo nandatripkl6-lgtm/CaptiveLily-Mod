@@ -429,9 +429,12 @@ layout_mode = 2
 alignment = 1
 
 [node name="ScrollContainer" type="ScrollContainer" parent="WeaponBox/MarginContainer/PanelContainer/HBoxContainer"]
+custom_minimum_size = Vector2(380, 464)
 layout_mode = 2
 follow_focus = true
 horizontal_scroll_mode = 0
+vertical_scroll_mode = 1
+scroll_deadzone = 12
 
 [node name="WeaponSlotContainer" type="VBoxContainer" parent="WeaponBox/MarginContainer/PanelContainer/HBoxContainer/ScrollContainer"]
 unique_name_in_owner = true
