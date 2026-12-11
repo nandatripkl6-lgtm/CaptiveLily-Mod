@@ -613,7 +613,7 @@ func _spawn_evelyn_rare_boss() -> void :
         return
     var boss_unit: Node = packed.instantiate()
     boss_unit.name = "EvelynRareBoss"
-    var arena_center: Vector2 = _pick_spawn_pos()
+    var arena_center: Vector2 = _arena_center_pos()
 
 
     var facing_node: CanvasItem = boss_unit.get_node_or_null("Facing") as CanvasItem
@@ -807,7 +807,7 @@ func _spawn_valette_boss() -> void :
         return
     var boss_unit := packed.instantiate()
     boss_unit.name = "ValetteBoss"
-    boss_unit.global_position = _pick_spawn_pos()
+    boss_unit.global_position = _arena_center_pos()
 
     var container := get_node_or_null("Enemies")
     if container != null:
@@ -1001,6 +1001,9 @@ func _try_drop_boss_heart_container(drop_pos: Vector2) -> void :
             add_child(info_inst)
             _show_banner(_em_tr("BOS MENJATUHKAN HEART CONTAINER! (Peluang 10%)", "BOSS DROPPED HEART CONTAINER! (10% Chance)"), 2.4)
 
+func _arena_center_pos() -> Vector2:
+    return Vector2((ARENA_MIN.x + ARENA_MAX.x) * 0.5, (ARENA_MIN.y + ARENA_MAX.y) * 0.5)
+
 func _pick_spawn_pos() -> Vector2:
     var p_pos: Vector2 = player.global_position if is_instance_valid(player) else Vector2(0, 60)
     var far_points: Array[Vector2] = []
@@ -1096,7 +1099,7 @@ func _spawn_unit(scene_path: String, is_boss: bool) -> void:
     if packed == null:
         return
     var unit := packed.instantiate()
-    var spawn_pos: Vector2 = _pick_spawn_pos()
+    var spawn_pos: Vector2 = _arena_center_pos() if is_boss else _pick_spawn_pos()
     var container := get_node_or_null("Enemies")
     if container != null:
         container.add_child(unit)
