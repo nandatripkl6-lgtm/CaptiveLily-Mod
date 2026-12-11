@@ -47,7 +47,6 @@
 *.key
 id_rsa*
 id_ed25519*
-/export_presets.cfg
 # Generated converted scripts
 .autoconverted/
 **/.autoconverted/
