@@ -453,6 +453,9 @@ func update_stats():
 			var _lilith_level: int = int(Game.inventory_data.items.get("lilith_wep_lv_%s" % str(weapon), 0))
 			if _lilith_level > 0:
 				w_stat["damage"] = float(w_stat.get("damage", w_base_stat.get("damage", 0.0))) * pow(1.15, _lilith_level)
+		if Game != null and Game.is_endless_mode:
+			w_stat["damage"] = float(w_stat.get("damage", 0.0)) * (1.0 + Game.endless_weapon_damage_bonus)
+			w_stat["fire_rate"] = float(w_stat.get("fire_rate", 0.0)) * (1.0 + Game.endless_weapon_fire_rate_bonus)
 	stats_change.emit()
 
 
